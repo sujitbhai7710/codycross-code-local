@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T01:32:05.870Z",
+  "generatedAt": "2026-11-28T23:49:17.288Z",
   "today": {
     "year": 2026,
     "month": 11,
-    "day": 28
+    "day": 29
   },
   "crossword": {
     "archive": [
@@ -81437,7 +81437,7 @@
             },
             {
               "id": "27024cb9-5cfa-401a-9916-d07aad269723",
-              "clue": "Edible Japanese mushroom also called velvet shank",
+              "clue": "Wild Japanese mushroom also called velvet shank",
               "answer": "enoki",
               "normalized": "enoki"
             },
@@ -106285,7 +106285,7 @@
             },
             {
               "id": "3a323b92-88d9-4bd4-b91f-e6eaf823d7a1",
-              "clue": "Stared at grossly",
+              "clue": "Stared at greedily",
               "answer": "ogled",
               "normalized": "ogled"
             },
@@ -165729,7 +165729,7 @@
             },
             {
               "id": "3a323b92-88d9-4bd4-b91f-e6eaf823d7a1",
-              "clue": "Stared at grossly",
+              "clue": "Stared at greedily",
               "answer": "ogled",
               "normalized": "ogled"
             },
@@ -200695,7 +200695,7 @@
             },
             {
               "id": "230c377b-364a-4409-9066-680248c23936",
-              "clue": "Enters a place uninvited, attacks with an army",
+              "clue": "Enters a place uninvited, like personal space",
               "answer": "invades",
               "normalized": "invades"
             },
@@ -206837,7 +206837,7 @@
             },
             {
               "id": "3a323b92-88d9-4bd4-b91f-e6eaf823d7a1",
-              "clue": "Stared at grossly",
+              "clue": "Stared at greedily",
               "answer": "ogled",
               "normalized": "ogled"
             },
@@ -212409,7 +212409,7 @@
             },
             {
               "id": "27024cb9-5cfa-401a-9916-d07aad269723",
-              "clue": "Edible Japanese mushroom also called velvet shank",
+              "clue": "Wild Japanese mushroom also called velvet shank",
               "answer": "enoki",
               "normalized": "enoki"
             },
@@ -262925,7 +262925,7 @@
             },
             {
               "id": "06ca80cc-f69f-4348-a320-077d979f6601",
-              "clue": "In great danger or at grave risk",
+              "clue": "Great danger, grave risk",
               "answer": "peril",
               "normalized": "peril"
             },
@@ -299207,7 +299207,7 @@
             },
             {
               "id": "27024cb9-5cfa-401a-9916-d07aad269723",
-              "clue": "Edible Japanese mushroom also called velvet shank",
+              "clue": "Wild Japanese mushroom also called velvet shank",
               "answer": "enoki",
               "normalized": "enoki"
             },
@@ -304241,7 +304241,7 @@
           "answers": [
             {
               "id": "6bd3dc9b-a793-4383-9be1-0c7c94c63a6d",
-              "clue": "Acronym for the Order of St. Augustine",
+              "clue": "Initialism for the Order of St. Augustine",
               "answer": "osa",
               "normalized": "osa"
             },
@@ -377161,7 +377161,7 @@
             },
             {
               "id": "c87ee847-24d0-489e-97b8-aa0d6ffc9188",
-              "clue": "Heads __; outcome of a coin toss",
+              "clue": "Heads __, outcome of a coin toss",
               "answer": "or tails",
               "normalized": "ortails"
             },
@@ -388113,355 +388113,367 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-11-28",
+      "key": "2026-11-29",
       "year": 2026,
       "month": 11,
-      "day": 28,
+      "day": 29,
       "small": {
-        "puzzleId": "c3b86b20-67cc-4dde-aa0d-6318e15b4b16",
+        "puzzleId": "b389a29d-ea43-462e-b082-de79faad6670",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "30976ca4-e2f9-4927-a790-cb38eb5ddc53",
-            "clue": "Abbreviation for docosahexaenoic acid",
-            "answer": "dha",
-            "normalized": "dha"
+            "id": "e2d2e0e7-2be6-48a0-aaf5-035d11a04d68",
+            "clue": "Three letters to denote a postgrad in science",
+            "answer": "msc",
+            "normalized": "msc"
           },
           {
-            "id": "2aafcc67-f8cd-4ef6-85d6-b2dfc3d9dfe8",
-            "clue": "Long sticks to steer or propel a boat",
-            "answer": "oars",
-            "normalized": "oars"
+            "id": "93bce398-a15d-41e6-8495-3638c4080ae6",
+            "clue": "Snow White's seven roommates",
+            "answer": "dwarfs",
+            "normalized": "dwarfs"
           },
           {
-            "id": "5b44b409-82da-492e-972d-7daaef92a0da",
-            "clue": "Instrument made from Indian Mahogany wood",
-            "answer": "sitar",
-            "normalized": "sitar"
+            "id": "c3b13ed5-9d90-4e83-adaa-e1123b2ecf08",
+            "clue": "Oxide found in quartz and used as a flow agent",
+            "answer": "silica",
+            "normalized": "silica"
           },
           {
-            "id": "9b51759a-874e-4587-bb77-0b7acbfe9e15",
-            "clue": "Noise like a bird's warble",
-            "answer": "trill",
-            "normalized": "trill"
+            "id": "b7d8f3fc-c0e7-41f7-bc16-89a9ee7a3011",
+            "clue": "A clay penguin from a 90's kids show",
+            "answer": "pingu",
+            "normalized": "pingu"
           },
           {
-            "id": "e417b81e-6f1f-4c55-94c4-142c69eaad42",
-            "clue": "Long, slippery, snake-like fish",
-            "answer": "eels",
-            "normalized": "eels"
+            "id": "d35208d6-7240-440e-af55-ef68c725fd23",
+            "clue": "Japanese electronics firm that makes printers",
+            "answer": "epson",
+            "normalized": "epson"
           },
           {
-            "id": "2f474a97-4ac8-4cf7-9ecd-dda7d87d1f71",
-            "clue": "To remove moisture",
-            "answer": "dry",
-            "normalized": "dry"
+            "id": "f734ee13-0169-4896-96a2-787811b358b3",
+            "clue": "Bundle of stalks tied together after reaping",
+            "answer": "sheaf",
+            "normalized": "sheaf"
           },
           {
-            "id": "9a78deab-79d7-4688-ac5b-4f2902b74523",
-            "clue": "A common Hindi word for a close 'yaar'",
-            "answer": "dost",
-            "normalized": "dost"
+            "id": "1cad4346-5c16-4592-be26-4c6de77a664e",
+            "clue": "Medical doctors, abbreviated",
+            "answer": "mds",
+            "normalized": "mds"
           },
           {
-            "id": "42b4179a-39eb-43c2-a694-4d6fa1f9de40",
-            "clue": "Not bald",
-            "answer": "haired",
-            "normalized": "haired"
+            "id": "183a48e5-547c-4ad2-86ed-036fa3fff7b8",
+            "clue": "Finger slide movements on a touchscreen",
+            "answer": "swipes",
+            "normalized": "swipes"
           },
           {
-            "id": "a2f646d6-c58e-4af9-bdb1-abfdaf151b72",
-            "clue": "More creative",
-            "answer": "artier",
-            "normalized": "artier"
+            "id": "5d009eec-9f09-4267-b09a-bd022f78eee5",
+            "clue": "Arab ruler, title assumed by Ottoman rulers",
+            "answer": "caliph",
+            "normalized": "caliph"
           },
           {
-            "id": "47c98ac5-4889-42c1-a819-5deb0e282a79",
-            "clue": "1989 Meg Ryan film, When Harry Met __",
-            "answer": "sally",
-            "normalized": "sally"
+            "id": "8b4a35cb-60fc-4200-82c2-6115a463f7dd",
+            "clue": "To wash out soap with water",
+            "answer": "rinse",
+            "normalized": "rinse"
           },
           {
-            "id": "f7eff1fc-1795-41c6-86a0-42a675e0d4b8",
-            "clue": "Restless leg syndrome for short",
-            "answer": "rls",
-            "normalized": "rls"
+            "id": "66435f80-8e32-48d2-b5a3-b2551e520504",
+            "clue": "The 'Gaurs' of the Indian Super League",
+            "answer": "fc goa",
+            "normalized": "fcgoa"
+          },
+          {
+            "id": "3742083b-decb-4bbe-ad76-2c365223053b",
+            "clue": "Hindi name for fennel seeds",
+            "answer": "saunf",
+            "normalized": "saunf"
           }
         ],
-        "track": "PC|LenCinY2026M11D28F0V000"
+        "track": "PC|LenCinY2026M11D29F0V000"
       },
       "mid": {
-        "puzzleId": "95a4657b-b6b7-4c65-9349-f7a335c6da61",
+        "puzzleId": "2ab7f303-e190-4097-b376-91dbbeefaa25",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "c850989b-99e7-4dcc-9915-e4c54a4a8d9e",
-            "clue": "Just about acceptable",
-            "answer": "so so",
-            "normalized": "soso"
+            "id": "9784fcbb-5573-42d3-9feb-b08bf29d09b3",
+            "clue": "What you attend when you're in school",
+            "answer": "class",
+            "normalized": "class"
           },
           {
-            "id": "86d267ba-71bb-4266-9f17-73e3dca16dfc",
-            "clue": "Clumsy stumble causing a near fall",
-            "answer": "trip",
-            "normalized": "trip"
+            "id": "bd2c80b3-ba74-4169-9d93-f44c2589fd52",
+            "clue": "You had me at __",
+            "answer": "hello",
+            "normalized": "hello"
           },
           {
-            "id": "8ef0dfd6-bbfe-4529-a80d-34533ad1621e",
-            "clue": "Device used to start a fuel mixture in an engine",
-            "answer": "igniter",
-            "normalized": "igniter"
+            "id": "dcd30ae6-0a77-4556-b6fd-beade49f10eb",
+            "clue": "Dome-shaped shelter built with ice blocks",
+            "answer": "igloo",
+            "normalized": "igloo"
           },
           {
-            "id": "2a4e80bb-288e-48be-9780-9d09ef43cf2e",
-            "clue": "Cream filled tubular pastry from Sicily",
-            "answer": "cannoli",
-            "normalized": "cannoli"
+            "id": "268b5349-fa90-48d5-95f9-fa6e49f5fc5a",
+            "clue": "Young bicycling companion of ET",
+            "answer": "elliott",
+            "normalized": "elliott"
           },
           {
-            "id": "e0068976-3a31-4eaf-85a9-f106bbbd0af3",
-            "clue": "Protective leg covering in sport or used in DIY",
-            "answer": "kneepad",
-            "normalized": "kneepad"
+            "id": "c91ed7db-c650-448a-9748-bc1ca1f8e33a",
+            "clue": "Surround-sound audio technology",
+            "answer": "dolby",
+            "normalized": "dolby"
           },
           {
-            "id": "e876d1b1-38ee-41cf-87f7-7552fa51689f",
-            "clue": "One small oily fish, often a kind of herring",
-            "answer": "sardine",
-            "normalized": "sardine"
+            "id": "017b5730-37ef-4cc1-935e-d35dd987d3ef",
+            "clue": "British singer of Hello, Rolling in the Deep",
+            "answer": "adele",
+            "normalized": "adele"
           },
           {
-            "id": "0d5416d5-a593-4b4f-ab3d-7b60d6b62827",
-            "clue": "__ anglais, English horn that's actually woodwind",
-            "answer": "cor",
-            "normalized": "cor"
+            "id": "2549dde4-6900-432d-9224-cf9a0bf98491",
+            "clue": "Bogged down",
+            "answer": "mired",
+            "normalized": "mired"
           },
           {
-            "id": "89a9d28c-16ca-4238-9ec4-421ff118dfae",
-            "clue": "Five, six, pick up __",
-            "answer": "sticks",
-            "normalized": "sticks"
+            "id": "f57463ed-f448-49ab-8225-7c61b3080192",
+            "clue": "Cooler that makes tank water less warm",
+            "answer": "chiller",
+            "normalized": "chiller"
           },
           {
-            "id": "dafaf5a9-af1f-455a-83cd-b8cbc92ee4b7",
-            "clue": "Princess Leia's rarely known last name",
-            "answer": "organa",
-            "normalized": "organa"
+            "id": "c9e478e3-0146-4603-9a99-0b470a6f8ae7",
+            "clue": "Written text that can be read",
+            "answer": "legible",
+            "normalized": "legible"
           },
           {
-            "id": "4779900a-049a-4aee-a8fb-ed7cee3b4e67",
-            "clue": "The __, crime series with Detective Harry Ambrose",
-            "answer": "sinner",
-            "normalized": "sinner"
+            "id": "1dda7338-fee8-4123-a97e-3992a09732dc",
+            "clue": "Containing two or more metals, past tense",
+            "answer": "alloyed",
+            "normalized": "alloyed"
           },
           {
-            "id": "ff133c6b-6ab0-4b53-a565-fbd8db70afb4",
-            "clue": "Held as one's opinion",
-            "answer": "opined",
-            "normalized": "opined"
+            "id": "3394dcaa-6661-4250-9150-bcb85aaddaa5",
+            "clue": "Slit or groove",
+            "answer": "slot",
+            "normalized": "slot"
           },
           {
-            "id": "c238f564-a1f6-4a19-ab32-c707ac80a2aa",
-            "clue": "Subject or theme studied in detail",
-            "answer": "topic",
-            "normalized": "topic"
+            "id": "a4ae1458-f1ad-45f5-89b5-4c1339ad3e64",
+            "clue": "Black residue found up a chimney",
+            "answer": "soot",
+            "normalized": "soot"
           },
           {
-            "id": "5bb71528-7324-4d6c-b9cd-404465e763f6",
-            "clue": "Brazilian star who played for Chennaiyin FC",
-            "answer": "elano",
-            "normalized": "elano"
+            "id": "25f1691a-5add-4b9a-9e3e-f0f22afd3881",
+            "clue": "Round Dutch cheese, anagram of dame",
+            "answer": "edam",
+            "normalized": "edam"
           },
           {
-            "id": "42bafbe5-735f-4f2b-a5ec-afbe6628336f",
-            "clue": "Anthony Horowitz spy series, Alex __",
-            "answer": "rider",
-            "normalized": "rider"
+            "id": "2712e6bc-7d78-4a47-be03-d99ee060677d",
+            "clue": "Famous Lohri celebration song in Veer-Zaara",
+            "answer": "lodi",
+            "normalized": "lodi"
           }
         ],
-        "track": "PC|LenCinY2026M11D28F1V000"
+        "track": "PC|LenCinY2026M11D29F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-11-28",
+      "key": "2026-11-29",
       "year": 2026,
       "month": 11,
-      "day": 28,
+      "day": 29,
       "small": {
-        "puzzleId": "c3b86b20-67cc-4dde-aa0d-6318e15b4b16",
+        "puzzleId": "b389a29d-ea43-462e-b082-de79faad6670",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "30976ca4-e2f9-4927-a790-cb38eb5ddc53",
-            "clue": "Abbreviation for docosahexaenoic acid",
-            "answer": "dha",
-            "normalized": "dha"
+            "id": "e2d2e0e7-2be6-48a0-aaf5-035d11a04d68",
+            "clue": "Three letters to denote a postgrad in science",
+            "answer": "msc",
+            "normalized": "msc"
           },
           {
-            "id": "2aafcc67-f8cd-4ef6-85d6-b2dfc3d9dfe8",
-            "clue": "Long sticks to steer or propel a boat",
-            "answer": "oars",
-            "normalized": "oars"
+            "id": "93bce398-a15d-41e6-8495-3638c4080ae6",
+            "clue": "Snow White's seven roommates",
+            "answer": "dwarfs",
+            "normalized": "dwarfs"
           },
           {
-            "id": "5b44b409-82da-492e-972d-7daaef92a0da",
-            "clue": "Instrument made from Indian Mahogany wood",
-            "answer": "sitar",
-            "normalized": "sitar"
+            "id": "c3b13ed5-9d90-4e83-adaa-e1123b2ecf08",
+            "clue": "Oxide found in quartz and used as a flow agent",
+            "answer": "silica",
+            "normalized": "silica"
           },
           {
-            "id": "9b51759a-874e-4587-bb77-0b7acbfe9e15",
-            "clue": "Noise like a bird's warble",
-            "answer": "trill",
-            "normalized": "trill"
+            "id": "b7d8f3fc-c0e7-41f7-bc16-89a9ee7a3011",
+            "clue": "A clay penguin from a 90's kids show",
+            "answer": "pingu",
+            "normalized": "pingu"
           },
           {
-            "id": "e417b81e-6f1f-4c55-94c4-142c69eaad42",
-            "clue": "Long, slippery, snake-like fish",
-            "answer": "eels",
-            "normalized": "eels"
+            "id": "d35208d6-7240-440e-af55-ef68c725fd23",
+            "clue": "Japanese electronics firm that makes printers",
+            "answer": "epson",
+            "normalized": "epson"
           },
           {
-            "id": "2f474a97-4ac8-4cf7-9ecd-dda7d87d1f71",
-            "clue": "To remove moisture",
-            "answer": "dry",
-            "normalized": "dry"
+            "id": "f734ee13-0169-4896-96a2-787811b358b3",
+            "clue": "Bundle of stalks tied together after reaping",
+            "answer": "sheaf",
+            "normalized": "sheaf"
           },
           {
-            "id": "9a78deab-79d7-4688-ac5b-4f2902b74523",
-            "clue": "A common Hindi word for a close 'yaar'",
-            "answer": "dost",
-            "normalized": "dost"
+            "id": "1cad4346-5c16-4592-be26-4c6de77a664e",
+            "clue": "Medical doctors, abbreviated",
+            "answer": "mds",
+            "normalized": "mds"
           },
           {
-            "id": "42b4179a-39eb-43c2-a694-4d6fa1f9de40",
-            "clue": "Not bald",
-            "answer": "haired",
-            "normalized": "haired"
+            "id": "183a48e5-547c-4ad2-86ed-036fa3fff7b8",
+            "clue": "Finger slide movements on a touchscreen",
+            "answer": "swipes",
+            "normalized": "swipes"
           },
           {
-            "id": "a2f646d6-c58e-4af9-bdb1-abfdaf151b72",
-            "clue": "More creative",
-            "answer": "artier",
-            "normalized": "artier"
+            "id": "5d009eec-9f09-4267-b09a-bd022f78eee5",
+            "clue": "Arab ruler, title assumed by Ottoman rulers",
+            "answer": "caliph",
+            "normalized": "caliph"
           },
           {
-            "id": "47c98ac5-4889-42c1-a819-5deb0e282a79",
-            "clue": "1989 Meg Ryan film, When Harry Met __",
-            "answer": "sally",
-            "normalized": "sally"
+            "id": "8b4a35cb-60fc-4200-82c2-6115a463f7dd",
+            "clue": "To wash out soap with water",
+            "answer": "rinse",
+            "normalized": "rinse"
           },
           {
-            "id": "f7eff1fc-1795-41c6-86a0-42a675e0d4b8",
-            "clue": "Restless leg syndrome for short",
-            "answer": "rls",
-            "normalized": "rls"
+            "id": "66435f80-8e32-48d2-b5a3-b2551e520504",
+            "clue": "The 'Gaurs' of the Indian Super League",
+            "answer": "fc goa",
+            "normalized": "fcgoa"
+          },
+          {
+            "id": "3742083b-decb-4bbe-ad76-2c365223053b",
+            "clue": "Hindi name for fennel seeds",
+            "answer": "saunf",
+            "normalized": "saunf"
           }
         ],
-        "track": "PC|LenCinY2026M11D28F0V000"
+        "track": "PC|LenCinY2026M11D29F0V000"
       },
       "mid": {
-        "puzzleId": "95a4657b-b6b7-4c65-9349-f7a335c6da61",
+        "puzzleId": "2ab7f303-e190-4097-b376-91dbbeefaa25",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "c850989b-99e7-4dcc-9915-e4c54a4a8d9e",
-            "clue": "Just about acceptable",
-            "answer": "so so",
-            "normalized": "soso"
+            "id": "9784fcbb-5573-42d3-9feb-b08bf29d09b3",
+            "clue": "What you attend when you're in school",
+            "answer": "class",
+            "normalized": "class"
           },
           {
-            "id": "86d267ba-71bb-4266-9f17-73e3dca16dfc",
-            "clue": "Clumsy stumble causing a near fall",
-            "answer": "trip",
-            "normalized": "trip"
+            "id": "bd2c80b3-ba74-4169-9d93-f44c2589fd52",
+            "clue": "You had me at __",
+            "answer": "hello",
+            "normalized": "hello"
           },
           {
-            "id": "8ef0dfd6-bbfe-4529-a80d-34533ad1621e",
-            "clue": "Device used to start a fuel mixture in an engine",
-            "answer": "igniter",
-            "normalized": "igniter"
+            "id": "dcd30ae6-0a77-4556-b6fd-beade49f10eb",
+            "clue": "Dome-shaped shelter built with ice blocks",
+            "answer": "igloo",
+            "normalized": "igloo"
           },
           {
-            "id": "2a4e80bb-288e-48be-9780-9d09ef43cf2e",
-            "clue": "Cream filled tubular pastry from Sicily",
-            "answer": "cannoli",
-            "normalized": "cannoli"
+            "id": "268b5349-fa90-48d5-95f9-fa6e49f5fc5a",
+            "clue": "Young bicycling companion of ET",
+            "answer": "elliott",
+            "normalized": "elliott"
           },
           {
-            "id": "e0068976-3a31-4eaf-85a9-f106bbbd0af3",
-            "clue": "Protective leg covering in sport or used in DIY",
-            "answer": "kneepad",
-            "normalized": "kneepad"
+            "id": "c91ed7db-c650-448a-9748-bc1ca1f8e33a",
+            "clue": "Surround-sound audio technology",
+            "answer": "dolby",
+            "normalized": "dolby"
           },
           {
-            "id": "e876d1b1-38ee-41cf-87f7-7552fa51689f",
-            "clue": "One small oily fish, often a kind of herring",
-            "answer": "sardine",
-            "normalized": "sardine"
+            "id": "017b5730-37ef-4cc1-935e-d35dd987d3ef",
+            "clue": "British singer of Hello, Rolling in the Deep",
+            "answer": "adele",
+            "normalized": "adele"
           },
           {
-            "id": "0d5416d5-a593-4b4f-ab3d-7b60d6b62827",
-            "clue": "__ anglais, English horn that's actually woodwind",
-            "answer": "cor",
-            "normalized": "cor"
+            "id": "2549dde4-6900-432d-9224-cf9a0bf98491",
+            "clue": "Bogged down",
+            "answer": "mired",
+            "normalized": "mired"
           },
           {
-            "id": "89a9d28c-16ca-4238-9ec4-421ff118dfae",
-            "clue": "Five, six, pick up __",
-            "answer": "sticks",
-            "normalized": "sticks"
+            "id": "f57463ed-f448-49ab-8225-7c61b3080192",
+            "clue": "Cooler that makes tank water less warm",
+            "answer": "chiller",
+            "normalized": "chiller"
           },
           {
-            "id": "dafaf5a9-af1f-455a-83cd-b8cbc92ee4b7",
-            "clue": "Princess Leia's rarely known last name",
-            "answer": "organa",
-            "normalized": "organa"
+            "id": "c9e478e3-0146-4603-9a99-0b470a6f8ae7",
+            "clue": "Written text that can be read",
+            "answer": "legible",
+            "normalized": "legible"
           },
           {
-            "id": "4779900a-049a-4aee-a8fb-ed7cee3b4e67",
-            "clue": "The __, crime series with Detective Harry Ambrose",
-            "answer": "sinner",
-            "normalized": "sinner"
+            "id": "1dda7338-fee8-4123-a97e-3992a09732dc",
+            "clue": "Containing two or more metals, past tense",
+            "answer": "alloyed",
+            "normalized": "alloyed"
           },
           {
-            "id": "ff133c6b-6ab0-4b53-a565-fbd8db70afb4",
-            "clue": "Held as one's opinion",
-            "answer": "opined",
-            "normalized": "opined"
+            "id": "3394dcaa-6661-4250-9150-bcb85aaddaa5",
+            "clue": "Slit or groove",
+            "answer": "slot",
+            "normalized": "slot"
           },
           {
-            "id": "c238f564-a1f6-4a19-ab32-c707ac80a2aa",
-            "clue": "Subject or theme studied in detail",
-            "answer": "topic",
-            "normalized": "topic"
+            "id": "a4ae1458-f1ad-45f5-89b5-4c1339ad3e64",
+            "clue": "Black residue found up a chimney",
+            "answer": "soot",
+            "normalized": "soot"
           },
           {
-            "id": "5bb71528-7324-4d6c-b9cd-404465e763f6",
-            "clue": "Brazilian star who played for Chennaiyin FC",
-            "answer": "elano",
-            "normalized": "elano"
+            "id": "25f1691a-5add-4b9a-9e3e-f0f22afd3881",
+            "clue": "Round Dutch cheese, anagram of dame",
+            "answer": "edam",
+            "normalized": "edam"
           },
           {
-            "id": "42bafbe5-735f-4f2b-a5ec-afbe6628336f",
-            "clue": "Anthony Horowitz spy series, Alex __",
-            "answer": "rider",
-            "normalized": "rider"
+            "id": "2712e6bc-7d78-4a47-be03-d99ee060677d",
+            "clue": "Famous Lohri celebration song in Veer-Zaara",
+            "answer": "lodi",
+            "normalized": "lodi"
           }
         ],
-        "track": "PC|LenCinY2026M11D28F1V000"
+        "track": "PC|LenCinY2026M11D29F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -388649,21 +388661,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "a+kQrPkzP3iPJ+72hsD30MAdqMLQ58lDBr/Y7rdUOy/PQBQFmqefhrgvRG6B2QchMi7YyhDkgMyRNpYM3Ec84eLEcsfOOzuWFTqE2tRXINI1jcEr0SaVKbUnG6lvvBm/p6y7EZIWFyfa9iWmcPOAHGKBa/d01gq4X10bBdcEhV+p5e4F9FgrU//QsEERP3L/wMkxVeF5PFXfhSyBHn+BpfIkEoFKcyLweqtSkcPzpCR2JdpU/FNnuyg23M2Y8ezztvkVQa8NIuFum3SGKve7NKjDt4eoo27ZGpiddAIF1DQ="
+        "dERlbNw1lbF4y6dZuotW56ioRUOQwZyLwOr8dWGgkw1xKIrWG2yWxvBSXBJy0JMJPgFeQfbMtTyrb1kdAcNEwwbP5N5+RH41dfcSKRWh/NjhY3KUbKwe5S4D79IdTS/Er1hrs3qDbXOBX+bUA47NENVZsY5HaOriiOfLQAy9rhyuenbrJEJs/RW51Ft+D8C0bpoOJKzJngzrvkukS5wePOfssi2tJhaVZCBjG8uP22VdbiQRxHYap4UR2q5uCfmPg504xqS8owSlkPzJBpWTMn0S0R74k5VasMWDzh3Lf7Q="
       ]
     },
     "decrypted": {
-      "Id": "73733258-f2e2-4e0e-b91c-cf16d116bef8",
-      "Date": "2026-11-28T00:00:00Z",
+      "Id": "287c7da9-3f12-4faa-b889-93cdd6a69b0e",
+      "Date": "2026-11-29T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "juice",
-      "NormalizedPassword": "juice",
+      "Password": "study",
+      "NormalizedPassword": "study",
       "MaxGuesses": 6,
-      "Version": 1,
+      "Version": 2,
       "MustUpdateApp": false
     },
-    "dtu": "2026-11-28T07:02:05.8700000+05:30",
-    "hash": "e6814aaf0e6ebd1b4402f029c611b511",
+    "dtu": "2026-11-29T05:19:17.2880000+05:30",
+    "hash": "4dfc47dab79c88a525479dfdc474aa2c",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
