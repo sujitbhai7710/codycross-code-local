@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T00:33:53.078Z",
+  "generatedAt": "2026-12-01T08:36:46.574Z",
   "today": {
     "year": 2026,
-    "month": 11,
-    "day": 30
+    "month": 12,
+    "day": 1
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 11,
-        "QuantidadeDeFases": 58
+        "QuantidadeDeFases": 60
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -423,6 +423,200 @@
       }
     ],
     "archiveEntries": [
+      {
+        "key": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "small": {
+          "puzzleId": "PC|LenCinY2026M12D1F0V000",
+          "fase": 0,
+          "size": 1,
+          "status": 1,
+          "version": 0,
+          "answers": [
+            {
+              "id": "0372e3a8-b021-44b2-b4ce-fa2e18f95948",
+              "clue": "This patrol mans the slopes",
+              "answer": "ski",
+              "normalized": "ski"
+            },
+            {
+              "id": "57e12124-348a-46ca-985e-b1652897b0ee",
+              "clue": "It's east of Alaska, and north of mainland USA",
+              "answer": "canada",
+              "normalized": "canada"
+            },
+            {
+              "id": "3d6db74d-fce3-4b97-b8fa-287731a2445d",
+              "clue": "Burj __, towering sail-shaped hotel in Dubai",
+              "answer": "al arab",
+              "normalized": "alarab"
+            },
+            {
+              "id": "86826921-07a9-4608-bb7f-b09ee57b8c39",
+              "clue": "Of or related to wolves",
+              "answer": "lupine",
+              "normalized": "lupine"
+            },
+            {
+              "id": "51f85f95-09df-4f51-a35c-a00c5cb8ef62",
+              "clue": "File one of these to protect your invention",
+              "answer": "patent",
+              "normalized": "patent"
+            },
+            {
+              "id": "f8c1317c-8d15-4852-89fc-54af9b3dec93",
+              "clue": "Windows system file extension",
+              "answer": "sys",
+              "normalized": "sys"
+            },
+            {
+              "id": "a73a18b7-af7e-4ef3-8bca-344ac88ada98",
+              "clue": "The skin on one's head",
+              "answer": "scalp",
+              "normalized": "scalp"
+            },
+            {
+              "id": "e01abd4b-1c2d-4dbe-88cc-d7c2bccc0d82",
+              "clue": "Deeti's husband in Sea of Poppies",
+              "answer": "kalua",
+              "normalized": "kalua"
+            },
+            {
+              "id": "c8a27396-a034-45e6-93a0-b0ff7a0aa798",
+              "clue": "Not at all suitable or fitting for the situation",
+              "answer": "inapt",
+              "normalized": "inapt"
+            },
+            {
+              "id": "a071f654-fec2-4bcd-b5c0-a4098239a318",
+              "clue": "Astrological sign associated with the ram",
+              "answer": "aries",
+              "normalized": "aries"
+            },
+            {
+              "id": "462ab4da-7d6e-4f93-b96d-41566118e725",
+              "clue": "Actor Glover and DeVito",
+              "answer": "danny",
+              "normalized": "danny"
+            },
+            {
+              "id": "868c5961-eb86-419b-b004-d65193d14227",
+              "clue": "Assists in something wrong",
+              "answer": "abets",
+              "normalized": "abets"
+            }
+          ],
+          "track": "PC|LenCinY2026M12D1F0V000"
+        },
+        "mid": {
+          "puzzleId": "PC|LenCinY2026M12D1F1V000",
+          "fase": 1,
+          "size": 2,
+          "status": 1,
+          "version": 0,
+          "answers": [
+            {
+              "id": "3c797cd2-6c56-481b-88d6-67d167dc9921",
+              "clue": "Abbreviation for inclusive",
+              "answer": "incl",
+              "normalized": "incl"
+            },
+            {
+              "id": "059e7627-54e8-4a24-9b19-91b16dafb91e",
+              "clue": "Mark __, Hulk and Bruce Banner",
+              "answer": "ruffalo",
+              "normalized": "ruffalo"
+            },
+            {
+              "id": "dd61607b-de08-400b-ad90-50975bccc139",
+              "clue": "This Jennifer played Polly in Along Came Polly",
+              "answer": "aniston",
+              "normalized": "aniston"
+            },
+            {
+              "id": "f4af44f9-35a3-4308-9906-4123e47cae85",
+              "clue": "Starts the subject line of a forwarded email",
+              "answer": "fwd",
+              "normalized": "fwd"
+            },
+            {
+              "id": "d5304b6b-0f2c-4f38-841a-1a89431946f3",
+              "clue": "Take from a limited supply",
+              "answer": "use",
+              "normalized": "use"
+            },
+            {
+              "id": "14035375-93eb-49c1-862a-99a7e3112c44",
+              "clue": "Roger __, Swiss tennis champion",
+              "answer": "federer",
+              "normalized": "federer"
+            },
+            {
+              "id": "7c1c33ac-15e9-4451-a733-15f0a261229a",
+              "clue": "Disease such as a cold or measles",
+              "answer": "illness",
+              "normalized": "illness"
+            },
+            {
+              "id": "fe05e6e0-6976-4123-943e-0265eaeed502",
+              "clue": "Actor Guinness, the original Obi-Wan Kenobi",
+              "answer": "alec",
+              "normalized": "alec"
+            },
+            {
+              "id": "ab440ef1-461f-456d-97cb-7a9769318ebd",
+              "clue": "No __, ands or buts",
+              "answer": "ifs",
+              "normalized": "ifs"
+            },
+            {
+              "id": "2a31342b-6e2d-43e4-8bd6-3ef3023d9903",
+              "clue": "__ trail; outdoor walk to look at trees and birds",
+              "answer": "nature",
+              "normalized": "nature"
+            },
+            {
+              "id": "2e8199ac-c2cf-4652-bf9c-7f3c5860b7d1",
+              "clue": "Shuts",
+              "answer": "closes",
+              "normalized": "closes"
+            },
+            {
+              "id": "b9589d37-1e49-4026-8024-9f83dcc75bac",
+              "clue": "Recluses, outsiders, hermits",
+              "answer": "loners",
+              "normalized": "loners"
+            },
+            {
+              "id": "8665399b-a93a-49a5-92d6-d07e4abdc715",
+              "clue": "Palm fibre, natural or coloured, to tie up bouquets",
+              "answer": "raffia",
+              "normalized": "raffia"
+            },
+            {
+              "id": "7357f040-2989-4092-a9ae-b2e70003c906",
+              "clue": "Poorly, not feeling 100 percent",
+              "answer": "unwell",
+              "normalized": "unwell"
+            },
+            {
+              "id": "89fd87e6-dbe8-481d-8f1a-f56cfbc1d325",
+              "clue": "Another word for a violin",
+              "answer": "fiddle",
+              "normalized": "fiddle"
+            },
+            {
+              "id": "51a5d6da-4be9-48a5-b760-1ddac47f0d95",
+              "clue": "Short for enclosed",
+              "answer": "enc",
+              "normalized": "enc"
+            }
+          ],
+          "track": "PC|LenCinY2026M12D1F1V000"
+        }
+      },
       {
         "key": "2026-11-30",
         "year": 2026,
@@ -299219,7 +299413,7 @@
             },
             {
               "id": "27024cb9-5cfa-401a-9916-d07aad269723",
-              "clue": "Edible Japanese mushroom also called velvet shank",
+              "clue": "Wild Japanese mushroom also called velvet shank",
               "answer": "enoki",
               "normalized": "enoki"
             },
@@ -319439,7 +319633,7 @@
             },
             {
               "id": "06ca80cc-f69f-4348-a320-077d979f6601",
-              "clue": "In great danger or at grave risk",
+              "clue": "Great danger, grave risk",
               "answer": "peril",
               "normalized": "peril"
             },
@@ -377173,7 +377367,7 @@
             },
             {
               "id": "c87ee847-24d0-489e-97b8-aa0d6ffc9188",
-              "clue": "Heads __; outcome of a coin toss",
+              "clue": "Heads __, outcome of a coin toss",
               "answer": "or tails",
               "normalized": "ortails"
             },
@@ -388125,531 +388319,585 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-11-30",
+      "key": "2026-12-01",
       "year": 2026,
-      "month": 11,
-      "day": 30,
+      "month": 12,
+      "day": 1,
       "small": {
-        "puzzleId": "f361a86c-65c0-4d82-961f-aa62e5b94ebe",
+        "puzzleId": "PC|LenCinY2026M12D1F0V000",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "63f42a67-f2b5-4fc9-a80d-804ee7b2ed2b",
-            "clue": "Early name of the Egyptian cat goddess",
-            "answer": "bast",
-            "normalized": "bast"
+            "id": "0372e3a8-b021-44b2-b4ce-fa2e18f95948",
+            "clue": "This patrol mans the slopes",
+            "answer": "ski",
+            "normalized": "ski"
           },
           {
-            "id": "a8a612c5-ca06-4c7f-9f24-b70007dcf63f",
-            "clue": "Type of hero in 2022 Taylor Swift song",
-            "answer": "anti",
-            "normalized": "anti"
+            "id": "57e12124-348a-46ca-985e-b1652897b0ee",
+            "clue": "It's east of Alaska, and north of mainland USA",
+            "answer": "canada",
+            "normalized": "canada"
           },
           {
-            "id": "f2473c83-9bfe-438d-b384-a3d75451c10b",
-            "clue": "Terrible, in an awful state",
-            "answer": "dire",
-            "normalized": "dire"
+            "id": "3d6db74d-fce3-4b97-b8fa-287731a2445d",
+            "clue": "Burj __, towering sail-shaped hotel in Dubai",
+            "answer": "al arab",
+            "normalized": "alarab"
           },
           {
-            "id": "815ed2e6-baf4-4e31-9d13-57ff7abbb722",
-            "clue": "Initialism for the country with most Olympic wins",
-            "answer": "usa",
-            "normalized": "usa"
+            "id": "86826921-07a9-4608-bb7f-b09ee57b8c39",
+            "clue": "Of or related to wolves",
+            "answer": "lupine",
+            "normalized": "lupine"
           },
           {
-            "id": "5135fb9e-32c5-45d8-9dba-e564f9061f11",
-            "clue": "What directors say after a take",
-            "answer": "cut",
-            "normalized": "cut"
+            "id": "51f85f95-09df-4f51-a35c-a00c5cb8ef62",
+            "clue": "File one of these to protect your invention",
+            "answer": "patent",
+            "normalized": "patent"
           },
           {
-            "id": "b25c0ed2-2d3a-46ea-b499-f6a6a1aa1d0b",
-            "clue": "League where Krishnappa Gowtham hit a 39-ball 100",
-            "answer": "kpl",
-            "normalized": "kpl"
+            "id": "f8c1317c-8d15-4852-89fc-54af9b3dec93",
+            "clue": "Windows system file extension",
+            "answer": "sys",
+            "normalized": "sys"
           },
           {
-            "id": "96f5a23a-9ed3-4b2c-909c-a6a8e19cabbe",
-            "clue": "George Thorogood's song __ to the Bone",
-            "answer": "bad",
-            "normalized": "bad"
+            "id": "a73a18b7-af7e-4ef3-8bca-344ac88ada98",
+            "clue": "The skin on one's head",
+            "answer": "scalp",
+            "normalized": "scalp"
           },
           {
-            "id": "b2a8addb-dc2f-47e8-9f1e-eaec2dfbce5a",
-            "clue": "Glossy black cuckoo bird with large bill",
-            "answer": "ani",
-            "normalized": "ani"
+            "id": "e01abd4b-1c2d-4dbe-88cc-d7c2bccc0d82",
+            "clue": "Deeti's husband in Sea of Poppies",
+            "answer": "kalua",
+            "normalized": "kalua"
           },
           {
-            "id": "3417e3b6-63d9-47c6-ad2e-0a41b4892154",
-            "clue": "What the musician did to the bongo to play it",
-            "answer": "struck",
-            "normalized": "struck"
+            "id": "c8a27396-a034-45e6-93a0-b0ff7a0aa798",
+            "clue": "Not at all suitable or fitting for the situation",
+            "answer": "inapt",
+            "normalized": "inapt"
           },
           {
-            "id": "6f7b928a-f970-41dc-8b45-8129f54bf83a",
-            "clue": "Secures with rope",
-            "answer": "ties up",
-            "normalized": "tiesup"
+            "id": "a071f654-fec2-4bcd-b5c0-a4098239a318",
+            "clue": "Astrological sign associated with the ram",
+            "answer": "aries",
+            "normalized": "aries"
           },
           {
-            "id": "101e0994-0e05-4cd8-8de2-145929df87a8",
-            "clue": "Code for Hartsfield-Jackson Atlanta Airport",
-            "answer": "atl",
-            "normalized": "atl"
+            "id": "462ab4da-7d6e-4f93-b96d-41566118e725",
+            "clue": "Actor Glover and DeVito",
+            "answer": "danny",
+            "normalized": "danny"
+          },
+          {
+            "id": "868c5961-eb86-419b-b004-d65193d14227",
+            "clue": "Assists in something wrong",
+            "answer": "abets",
+            "normalized": "abets"
           }
         ],
-        "track": "PC|LenCinY2026M11D30F0V000"
+        "track": "PC|LenCinY2026M12D1F0V000"
       },
       "mid": {
-        "puzzleId": "2f99906e-3ad9-48a5-a717-223f9f049737",
+        "puzzleId": "PC|LenCinY2026M12D1F1V000",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "404e4e4f-d1d6-494e-89bd-d079af09e640",
-            "clue": "Greek village with blue-domed houses",
-            "answer": "oia",
-            "normalized": "oia"
+            "id": "3c797cd2-6c56-481b-88d6-67d167dc9921",
+            "clue": "Abbreviation for inclusive",
+            "answer": "incl",
+            "normalized": "incl"
           },
           {
-            "id": "636e0225-6cad-4d02-9b61-c79f1da033ac",
-            "clue": "Large citrus fruit also called a shaddock",
-            "answer": "pomelo",
-            "normalized": "pomelo"
+            "id": "059e7627-54e8-4a24-9b19-91b16dafb91e",
+            "clue": "Mark __, Hulk and Bruce Banner",
+            "answer": "ruffalo",
+            "normalized": "ruffalo"
           },
           {
-            "id": "b15e995e-608f-4a86-9bcc-250d9f7be90b",
-            "clue": "Misled by false beliefs",
-            "answer": "deluded",
-            "normalized": "deluded"
+            "id": "dd61607b-de08-400b-ad90-50975bccc139",
+            "clue": "This Jennifer played Polly in Along Came Polly",
+            "answer": "aniston",
+            "normalized": "aniston"
           },
           {
-            "id": "492961a2-23a7-4668-9765-3fb883531f37",
-            "clue": "Organic chemical used to make textile dyes",
-            "answer": "aniline",
-            "normalized": "aniline"
+            "id": "f4af44f9-35a3-4308-9906-4123e47cae85",
+            "clue": "Starts the subject line of a forwarded email",
+            "answer": "fwd",
+            "normalized": "fwd"
           },
           {
-            "id": "7461da36-874c-462f-8488-c63aba38b829",
-            "clue": "Discerns",
-            "answer": "detects",
-            "normalized": "detects"
+            "id": "d5304b6b-0f2c-4f38-841a-1a89431946f3",
+            "clue": "Take from a limited supply",
+            "answer": "use",
+            "normalized": "use"
           },
           {
-            "id": "03cf8db6-1464-4f17-ba23-1fd3032beed7",
-            "clue": "__ Sansom, WWII Allied intelligence officer",
-            "answer": "odette",
-            "normalized": "odette"
+            "id": "14035375-93eb-49c1-862a-99a7e3112c44",
+            "clue": "Roger __, Swiss tennis champion",
+            "answer": "federer",
+            "normalized": "federer"
           },
           {
-            "id": "12ad09fa-e5d0-4d4c-81e1-c5437869436c",
-            "clue": "Personal digits you might keep secret in the US",
-            "answer": "ssn",
-            "normalized": "ssn"
+            "id": "7c1c33ac-15e9-4451-a733-15f0a261229a",
+            "clue": "Disease such as a cold or measles",
+            "answer": "illness",
+            "normalized": "illness"
           },
           {
-            "id": "2720e907-7c8a-4511-9cbc-109c5f67fd0a",
-            "clue": "Unlocked, unfastened",
-            "answer": "opened",
-            "normalized": "opened"
+            "id": "fe05e6e0-6976-4123-943e-0265eaeed502",
+            "clue": "Actor Guinness, the original Obi-Wan Kenobi",
+            "answer": "alec",
+            "normalized": "alec"
           },
           {
-            "id": "abbdfd63-5341-424d-a109-7ccf097d4970",
-            "clue": "Bluish gemstone aka cordierite",
-            "answer": "iolite",
-            "normalized": "iolite"
+            "id": "ab440ef1-461f-456d-97cb-7a9769318ebd",
+            "clue": "No __, ands or buts",
+            "answer": "ifs",
+            "normalized": "ifs"
           },
           {
-            "id": "fbf612bc-bdc3-4446-babe-0172c659dc23",
-            "clue": "__ or talismans ward off evil eye in some cultures",
-            "answer": "amulets",
-            "normalized": "amulets"
+            "id": "2a31342b-6e2d-43e4-8bd6-3ef3023d9903",
+            "clue": "__ trail; outdoor walk to look at trees and birds",
+            "answer": "nature",
+            "normalized": "nature"
           },
           {
-            "id": "8d03cfd5-7f41-4bf9-8692-1b6edb53654a",
-            "clue": "Decrees, announcements, statutes",
-            "answer": "edicts",
-            "normalized": "edicts"
+            "id": "2e8199ac-c2cf-4652-bf9c-7f3c5860b7d1",
+            "clue": "Shuts",
+            "answer": "closes",
+            "normalized": "closes"
           },
           {
-            "id": "1c22e7f5-c15d-48ce-8ee1-a1762afe0056",
-            "clue": "__ period, fasting of 40 days before Easter",
-            "answer": "lenten",
-            "normalized": "lenten"
+            "id": "b9589d37-1e49-4026-8024-9f83dcc75bac",
+            "clue": "Recluses, outsiders, hermits",
+            "answer": "loners",
+            "normalized": "loners"
           },
           {
-            "id": "bf4fc30f-b670-441f-afa6-b6f6f1fc95bc",
-            "clue": "Poems written to Autumn, a Nightingale, Melancholy",
-            "answer": "odes",
-            "normalized": "odes"
+            "id": "8665399b-a93a-49a5-92d6-d07e4abdc715",
+            "clue": "Palm fibre, natural or coloured, to tie up bouquets",
+            "answer": "raffia",
+            "normalized": "raffia"
           },
           {
-            "id": "6cf697c1-4504-4892-ad88-f09df3e27581",
-            "clue": "Horizontal rail around the middle of a wall",
-            "answer": "dado",
-            "normalized": "dado"
+            "id": "7357f040-2989-4092-a9ae-b2e70003c906",
+            "clue": "Poorly, not feeling 100 percent",
+            "answer": "unwell",
+            "normalized": "unwell"
+          },
+          {
+            "id": "89fd87e6-dbe8-481d-8f1a-f56cfbc1d325",
+            "clue": "Another word for a violin",
+            "answer": "fiddle",
+            "normalized": "fiddle"
+          },
+          {
+            "id": "51a5d6da-4be9-48a5-b760-1ddac47f0d95",
+            "clue": "Short for enclosed",
+            "answer": "enc",
+            "normalized": "enc"
           }
         ],
-        "track": "PC|LenCinY2026M11D30F1V000"
+        "track": "PC|LenCinY2026M12D1F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-11-30",
+      "key": "2026-12-01",
       "year": 2026,
-      "month": 11,
-      "day": 30,
+      "month": 12,
+      "day": 1,
       "small": {
-        "puzzleId": "f361a86c-65c0-4d82-961f-aa62e5b94ebe",
+        "puzzleId": "PC|LenCinY2026M12D1F0V000",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "63f42a67-f2b5-4fc9-a80d-804ee7b2ed2b",
-            "clue": "Early name of the Egyptian cat goddess",
-            "answer": "bast",
-            "normalized": "bast"
+            "id": "0372e3a8-b021-44b2-b4ce-fa2e18f95948",
+            "clue": "This patrol mans the slopes",
+            "answer": "ski",
+            "normalized": "ski"
           },
           {
-            "id": "a8a612c5-ca06-4c7f-9f24-b70007dcf63f",
-            "clue": "Type of hero in 2022 Taylor Swift song",
-            "answer": "anti",
-            "normalized": "anti"
+            "id": "57e12124-348a-46ca-985e-b1652897b0ee",
+            "clue": "It's east of Alaska, and north of mainland USA",
+            "answer": "canada",
+            "normalized": "canada"
           },
           {
-            "id": "f2473c83-9bfe-438d-b384-a3d75451c10b",
-            "clue": "Terrible, in an awful state",
-            "answer": "dire",
-            "normalized": "dire"
+            "id": "3d6db74d-fce3-4b97-b8fa-287731a2445d",
+            "clue": "Burj __, towering sail-shaped hotel in Dubai",
+            "answer": "al arab",
+            "normalized": "alarab"
           },
           {
-            "id": "815ed2e6-baf4-4e31-9d13-57ff7abbb722",
-            "clue": "Initialism for the country with most Olympic wins",
-            "answer": "usa",
-            "normalized": "usa"
+            "id": "86826921-07a9-4608-bb7f-b09ee57b8c39",
+            "clue": "Of or related to wolves",
+            "answer": "lupine",
+            "normalized": "lupine"
           },
           {
-            "id": "5135fb9e-32c5-45d8-9dba-e564f9061f11",
-            "clue": "What directors say after a take",
-            "answer": "cut",
-            "normalized": "cut"
+            "id": "51f85f95-09df-4f51-a35c-a00c5cb8ef62",
+            "clue": "File one of these to protect your invention",
+            "answer": "patent",
+            "normalized": "patent"
           },
           {
-            "id": "b25c0ed2-2d3a-46ea-b499-f6a6a1aa1d0b",
-            "clue": "League where Krishnappa Gowtham hit a 39-ball 100",
-            "answer": "kpl",
-            "normalized": "kpl"
+            "id": "f8c1317c-8d15-4852-89fc-54af9b3dec93",
+            "clue": "Windows system file extension",
+            "answer": "sys",
+            "normalized": "sys"
           },
           {
-            "id": "96f5a23a-9ed3-4b2c-909c-a6a8e19cabbe",
-            "clue": "George Thorogood's song __ to the Bone",
-            "answer": "bad",
-            "normalized": "bad"
+            "id": "a73a18b7-af7e-4ef3-8bca-344ac88ada98",
+            "clue": "The skin on one's head",
+            "answer": "scalp",
+            "normalized": "scalp"
           },
           {
-            "id": "b2a8addb-dc2f-47e8-9f1e-eaec2dfbce5a",
-            "clue": "Glossy black cuckoo bird with large bill",
-            "answer": "ani",
-            "normalized": "ani"
+            "id": "e01abd4b-1c2d-4dbe-88cc-d7c2bccc0d82",
+            "clue": "Deeti's husband in Sea of Poppies",
+            "answer": "kalua",
+            "normalized": "kalua"
           },
           {
-            "id": "3417e3b6-63d9-47c6-ad2e-0a41b4892154",
-            "clue": "What the musician did to the bongo to play it",
-            "answer": "struck",
-            "normalized": "struck"
+            "id": "c8a27396-a034-45e6-93a0-b0ff7a0aa798",
+            "clue": "Not at all suitable or fitting for the situation",
+            "answer": "inapt",
+            "normalized": "inapt"
           },
           {
-            "id": "6f7b928a-f970-41dc-8b45-8129f54bf83a",
-            "clue": "Secures with rope",
-            "answer": "ties up",
-            "normalized": "tiesup"
+            "id": "a071f654-fec2-4bcd-b5c0-a4098239a318",
+            "clue": "Astrological sign associated with the ram",
+            "answer": "aries",
+            "normalized": "aries"
           },
           {
-            "id": "101e0994-0e05-4cd8-8de2-145929df87a8",
-            "clue": "Code for Hartsfield-Jackson Atlanta Airport",
-            "answer": "atl",
-            "normalized": "atl"
+            "id": "462ab4da-7d6e-4f93-b96d-41566118e725",
+            "clue": "Actor Glover and DeVito",
+            "answer": "danny",
+            "normalized": "danny"
+          },
+          {
+            "id": "868c5961-eb86-419b-b004-d65193d14227",
+            "clue": "Assists in something wrong",
+            "answer": "abets",
+            "normalized": "abets"
           }
         ],
-        "track": "PC|LenCinY2026M11D30F0V000"
+        "track": "PC|LenCinY2026M12D1F0V000"
       },
       "mid": {
-        "puzzleId": "2f99906e-3ad9-48a5-a717-223f9f049737",
+        "puzzleId": "PC|LenCinY2026M12D1F1V000",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "404e4e4f-d1d6-494e-89bd-d079af09e640",
-            "clue": "Greek village with blue-domed houses",
-            "answer": "oia",
-            "normalized": "oia"
+            "id": "3c797cd2-6c56-481b-88d6-67d167dc9921",
+            "clue": "Abbreviation for inclusive",
+            "answer": "incl",
+            "normalized": "incl"
           },
           {
-            "id": "636e0225-6cad-4d02-9b61-c79f1da033ac",
-            "clue": "Large citrus fruit also called a shaddock",
-            "answer": "pomelo",
-            "normalized": "pomelo"
+            "id": "059e7627-54e8-4a24-9b19-91b16dafb91e",
+            "clue": "Mark __, Hulk and Bruce Banner",
+            "answer": "ruffalo",
+            "normalized": "ruffalo"
           },
           {
-            "id": "b15e995e-608f-4a86-9bcc-250d9f7be90b",
-            "clue": "Misled by false beliefs",
-            "answer": "deluded",
-            "normalized": "deluded"
+            "id": "dd61607b-de08-400b-ad90-50975bccc139",
+            "clue": "This Jennifer played Polly in Along Came Polly",
+            "answer": "aniston",
+            "normalized": "aniston"
           },
           {
-            "id": "492961a2-23a7-4668-9765-3fb883531f37",
-            "clue": "Organic chemical used to make textile dyes",
-            "answer": "aniline",
-            "normalized": "aniline"
+            "id": "f4af44f9-35a3-4308-9906-4123e47cae85",
+            "clue": "Starts the subject line of a forwarded email",
+            "answer": "fwd",
+            "normalized": "fwd"
           },
           {
-            "id": "7461da36-874c-462f-8488-c63aba38b829",
-            "clue": "Discerns",
-            "answer": "detects",
-            "normalized": "detects"
+            "id": "d5304b6b-0f2c-4f38-841a-1a89431946f3",
+            "clue": "Take from a limited supply",
+            "answer": "use",
+            "normalized": "use"
           },
           {
-            "id": "03cf8db6-1464-4f17-ba23-1fd3032beed7",
-            "clue": "__ Sansom, WWII Allied intelligence officer",
-            "answer": "odette",
-            "normalized": "odette"
+            "id": "14035375-93eb-49c1-862a-99a7e3112c44",
+            "clue": "Roger __, Swiss tennis champion",
+            "answer": "federer",
+            "normalized": "federer"
           },
           {
-            "id": "12ad09fa-e5d0-4d4c-81e1-c5437869436c",
-            "clue": "Personal digits you might keep secret in the US",
-            "answer": "ssn",
-            "normalized": "ssn"
+            "id": "7c1c33ac-15e9-4451-a733-15f0a261229a",
+            "clue": "Disease such as a cold or measles",
+            "answer": "illness",
+            "normalized": "illness"
           },
           {
-            "id": "2720e907-7c8a-4511-9cbc-109c5f67fd0a",
-            "clue": "Unlocked, unfastened",
-            "answer": "opened",
-            "normalized": "opened"
+            "id": "fe05e6e0-6976-4123-943e-0265eaeed502",
+            "clue": "Actor Guinness, the original Obi-Wan Kenobi",
+            "answer": "alec",
+            "normalized": "alec"
           },
           {
-            "id": "abbdfd63-5341-424d-a109-7ccf097d4970",
-            "clue": "Bluish gemstone aka cordierite",
-            "answer": "iolite",
-            "normalized": "iolite"
+            "id": "ab440ef1-461f-456d-97cb-7a9769318ebd",
+            "clue": "No __, ands or buts",
+            "answer": "ifs",
+            "normalized": "ifs"
           },
           {
-            "id": "fbf612bc-bdc3-4446-babe-0172c659dc23",
-            "clue": "__ or talismans ward off evil eye in some cultures",
-            "answer": "amulets",
-            "normalized": "amulets"
+            "id": "2a31342b-6e2d-43e4-8bd6-3ef3023d9903",
+            "clue": "__ trail; outdoor walk to look at trees and birds",
+            "answer": "nature",
+            "normalized": "nature"
           },
           {
-            "id": "8d03cfd5-7f41-4bf9-8692-1b6edb53654a",
-            "clue": "Decrees, announcements, statutes",
-            "answer": "edicts",
-            "normalized": "edicts"
+            "id": "2e8199ac-c2cf-4652-bf9c-7f3c5860b7d1",
+            "clue": "Shuts",
+            "answer": "closes",
+            "normalized": "closes"
           },
           {
-            "id": "1c22e7f5-c15d-48ce-8ee1-a1762afe0056",
-            "clue": "__ period, fasting of 40 days before Easter",
-            "answer": "lenten",
-            "normalized": "lenten"
+            "id": "b9589d37-1e49-4026-8024-9f83dcc75bac",
+            "clue": "Recluses, outsiders, hermits",
+            "answer": "loners",
+            "normalized": "loners"
           },
           {
-            "id": "bf4fc30f-b670-441f-afa6-b6f6f1fc95bc",
-            "clue": "Poems written to Autumn, a Nightingale, Melancholy",
-            "answer": "odes",
-            "normalized": "odes"
+            "id": "8665399b-a93a-49a5-92d6-d07e4abdc715",
+            "clue": "Palm fibre, natural or coloured, to tie up bouquets",
+            "answer": "raffia",
+            "normalized": "raffia"
           },
           {
-            "id": "6cf697c1-4504-4892-ad88-f09df3e27581",
-            "clue": "Horizontal rail around the middle of a wall",
-            "answer": "dado",
-            "normalized": "dado"
+            "id": "7357f040-2989-4092-a9ae-b2e70003c906",
+            "clue": "Poorly, not feeling 100 percent",
+            "answer": "unwell",
+            "normalized": "unwell"
+          },
+          {
+            "id": "89fd87e6-dbe8-481d-8f1a-f56cfbc1d325",
+            "clue": "Another word for a violin",
+            "answer": "fiddle",
+            "normalized": "fiddle"
+          },
+          {
+            "id": "51a5d6da-4be9-48a5-b760-1ddac47f0d95",
+            "clue": "Short for enclosed",
+            "answer": "enc",
+            "normalized": "enc"
           }
         ],
-        "track": "PC|LenCinY2026M11D30F1V000"
+        "track": "PC|LenCinY2026M12D1F1V000"
       }
     },
     "latestAvailableEntry": {
-      "key": "2026-11-30",
+      "key": "2026-12-01",
       "year": 2026,
-      "month": 11,
-      "day": 30,
+      "month": 12,
+      "day": 1,
       "small": {
-        "puzzleId": "f361a86c-65c0-4d82-961f-aa62e5b94ebe",
+        "puzzleId": "PC|LenCinY2026M12D1F0V000",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "63f42a67-f2b5-4fc9-a80d-804ee7b2ed2b",
-            "clue": "Early name of the Egyptian cat goddess",
-            "answer": "bast",
-            "normalized": "bast"
+            "id": "0372e3a8-b021-44b2-b4ce-fa2e18f95948",
+            "clue": "This patrol mans the slopes",
+            "answer": "ski",
+            "normalized": "ski"
           },
           {
-            "id": "a8a612c5-ca06-4c7f-9f24-b70007dcf63f",
-            "clue": "Type of hero in 2022 Taylor Swift song",
-            "answer": "anti",
-            "normalized": "anti"
+            "id": "57e12124-348a-46ca-985e-b1652897b0ee",
+            "clue": "It's east of Alaska, and north of mainland USA",
+            "answer": "canada",
+            "normalized": "canada"
           },
           {
-            "id": "f2473c83-9bfe-438d-b384-a3d75451c10b",
-            "clue": "Terrible, in an awful state",
-            "answer": "dire",
-            "normalized": "dire"
+            "id": "3d6db74d-fce3-4b97-b8fa-287731a2445d",
+            "clue": "Burj __, towering sail-shaped hotel in Dubai",
+            "answer": "al arab",
+            "normalized": "alarab"
           },
           {
-            "id": "815ed2e6-baf4-4e31-9d13-57ff7abbb722",
-            "clue": "Initialism for the country with most Olympic wins",
-            "answer": "usa",
-            "normalized": "usa"
+            "id": "86826921-07a9-4608-bb7f-b09ee57b8c39",
+            "clue": "Of or related to wolves",
+            "answer": "lupine",
+            "normalized": "lupine"
           },
           {
-            "id": "5135fb9e-32c5-45d8-9dba-e564f9061f11",
-            "clue": "What directors say after a take",
-            "answer": "cut",
-            "normalized": "cut"
+            "id": "51f85f95-09df-4f51-a35c-a00c5cb8ef62",
+            "clue": "File one of these to protect your invention",
+            "answer": "patent",
+            "normalized": "patent"
           },
           {
-            "id": "b25c0ed2-2d3a-46ea-b499-f6a6a1aa1d0b",
-            "clue": "League where Krishnappa Gowtham hit a 39-ball 100",
-            "answer": "kpl",
-            "normalized": "kpl"
+            "id": "f8c1317c-8d15-4852-89fc-54af9b3dec93",
+            "clue": "Windows system file extension",
+            "answer": "sys",
+            "normalized": "sys"
           },
           {
-            "id": "96f5a23a-9ed3-4b2c-909c-a6a8e19cabbe",
-            "clue": "George Thorogood's song __ to the Bone",
-            "answer": "bad",
-            "normalized": "bad"
+            "id": "a73a18b7-af7e-4ef3-8bca-344ac88ada98",
+            "clue": "The skin on one's head",
+            "answer": "scalp",
+            "normalized": "scalp"
           },
           {
-            "id": "b2a8addb-dc2f-47e8-9f1e-eaec2dfbce5a",
-            "clue": "Glossy black cuckoo bird with large bill",
-            "answer": "ani",
-            "normalized": "ani"
+            "id": "e01abd4b-1c2d-4dbe-88cc-d7c2bccc0d82",
+            "clue": "Deeti's husband in Sea of Poppies",
+            "answer": "kalua",
+            "normalized": "kalua"
           },
           {
-            "id": "3417e3b6-63d9-47c6-ad2e-0a41b4892154",
-            "clue": "What the musician did to the bongo to play it",
-            "answer": "struck",
-            "normalized": "struck"
+            "id": "c8a27396-a034-45e6-93a0-b0ff7a0aa798",
+            "clue": "Not at all suitable or fitting for the situation",
+            "answer": "inapt",
+            "normalized": "inapt"
           },
           {
-            "id": "6f7b928a-f970-41dc-8b45-8129f54bf83a",
-            "clue": "Secures with rope",
-            "answer": "ties up",
-            "normalized": "tiesup"
+            "id": "a071f654-fec2-4bcd-b5c0-a4098239a318",
+            "clue": "Astrological sign associated with the ram",
+            "answer": "aries",
+            "normalized": "aries"
           },
           {
-            "id": "101e0994-0e05-4cd8-8de2-145929df87a8",
-            "clue": "Code for Hartsfield-Jackson Atlanta Airport",
-            "answer": "atl",
-            "normalized": "atl"
+            "id": "462ab4da-7d6e-4f93-b96d-41566118e725",
+            "clue": "Actor Glover and DeVito",
+            "answer": "danny",
+            "normalized": "danny"
+          },
+          {
+            "id": "868c5961-eb86-419b-b004-d65193d14227",
+            "clue": "Assists in something wrong",
+            "answer": "abets",
+            "normalized": "abets"
           }
         ],
-        "track": "PC|LenCinY2026M11D30F0V000"
+        "track": "PC|LenCinY2026M12D1F0V000"
       },
       "mid": {
-        "puzzleId": "2f99906e-3ad9-48a5-a717-223f9f049737",
+        "puzzleId": "PC|LenCinY2026M12D1F1V000",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "404e4e4f-d1d6-494e-89bd-d079af09e640",
-            "clue": "Greek village with blue-domed houses",
-            "answer": "oia",
-            "normalized": "oia"
+            "id": "3c797cd2-6c56-481b-88d6-67d167dc9921",
+            "clue": "Abbreviation for inclusive",
+            "answer": "incl",
+            "normalized": "incl"
           },
           {
-            "id": "636e0225-6cad-4d02-9b61-c79f1da033ac",
-            "clue": "Large citrus fruit also called a shaddock",
-            "answer": "pomelo",
-            "normalized": "pomelo"
+            "id": "059e7627-54e8-4a24-9b19-91b16dafb91e",
+            "clue": "Mark __, Hulk and Bruce Banner",
+            "answer": "ruffalo",
+            "normalized": "ruffalo"
           },
           {
-            "id": "b15e995e-608f-4a86-9bcc-250d9f7be90b",
-            "clue": "Misled by false beliefs",
-            "answer": "deluded",
-            "normalized": "deluded"
+            "id": "dd61607b-de08-400b-ad90-50975bccc139",
+            "clue": "This Jennifer played Polly in Along Came Polly",
+            "answer": "aniston",
+            "normalized": "aniston"
           },
           {
-            "id": "492961a2-23a7-4668-9765-3fb883531f37",
-            "clue": "Organic chemical used to make textile dyes",
-            "answer": "aniline",
-            "normalized": "aniline"
+            "id": "f4af44f9-35a3-4308-9906-4123e47cae85",
+            "clue": "Starts the subject line of a forwarded email",
+            "answer": "fwd",
+            "normalized": "fwd"
           },
           {
-            "id": "7461da36-874c-462f-8488-c63aba38b829",
-            "clue": "Discerns",
-            "answer": "detects",
-            "normalized": "detects"
+            "id": "d5304b6b-0f2c-4f38-841a-1a89431946f3",
+            "clue": "Take from a limited supply",
+            "answer": "use",
+            "normalized": "use"
           },
           {
-            "id": "03cf8db6-1464-4f17-ba23-1fd3032beed7",
-            "clue": "__ Sansom, WWII Allied intelligence officer",
-            "answer": "odette",
-            "normalized": "odette"
+            "id": "14035375-93eb-49c1-862a-99a7e3112c44",
+            "clue": "Roger __, Swiss tennis champion",
+            "answer": "federer",
+            "normalized": "federer"
           },
           {
-            "id": "12ad09fa-e5d0-4d4c-81e1-c5437869436c",
-            "clue": "Personal digits you might keep secret in the US",
-            "answer": "ssn",
-            "normalized": "ssn"
+            "id": "7c1c33ac-15e9-4451-a733-15f0a261229a",
+            "clue": "Disease such as a cold or measles",
+            "answer": "illness",
+            "normalized": "illness"
           },
           {
-            "id": "2720e907-7c8a-4511-9cbc-109c5f67fd0a",
-            "clue": "Unlocked, unfastened",
-            "answer": "opened",
-            "normalized": "opened"
+            "id": "fe05e6e0-6976-4123-943e-0265eaeed502",
+            "clue": "Actor Guinness, the original Obi-Wan Kenobi",
+            "answer": "alec",
+            "normalized": "alec"
           },
           {
-            "id": "abbdfd63-5341-424d-a109-7ccf097d4970",
-            "clue": "Bluish gemstone aka cordierite",
-            "answer": "iolite",
-            "normalized": "iolite"
+            "id": "ab440ef1-461f-456d-97cb-7a9769318ebd",
+            "clue": "No __, ands or buts",
+            "answer": "ifs",
+            "normalized": "ifs"
           },
           {
-            "id": "fbf612bc-bdc3-4446-babe-0172c659dc23",
-            "clue": "__ or talismans ward off evil eye in some cultures",
-            "answer": "amulets",
-            "normalized": "amulets"
+            "id": "2a31342b-6e2d-43e4-8bd6-3ef3023d9903",
+            "clue": "__ trail; outdoor walk to look at trees and birds",
+            "answer": "nature",
+            "normalized": "nature"
           },
           {
-            "id": "8d03cfd5-7f41-4bf9-8692-1b6edb53654a",
-            "clue": "Decrees, announcements, statutes",
-            "answer": "edicts",
-            "normalized": "edicts"
+            "id": "2e8199ac-c2cf-4652-bf9c-7f3c5860b7d1",
+            "clue": "Shuts",
+            "answer": "closes",
+            "normalized": "closes"
           },
           {
-            "id": "1c22e7f5-c15d-48ce-8ee1-a1762afe0056",
-            "clue": "__ period, fasting of 40 days before Easter",
-            "answer": "lenten",
-            "normalized": "lenten"
+            "id": "b9589d37-1e49-4026-8024-9f83dcc75bac",
+            "clue": "Recluses, outsiders, hermits",
+            "answer": "loners",
+            "normalized": "loners"
           },
           {
-            "id": "bf4fc30f-b670-441f-afa6-b6f6f1fc95bc",
-            "clue": "Poems written to Autumn, a Nightingale, Melancholy",
-            "answer": "odes",
-            "normalized": "odes"
+            "id": "8665399b-a93a-49a5-92d6-d07e4abdc715",
+            "clue": "Palm fibre, natural or coloured, to tie up bouquets",
+            "answer": "raffia",
+            "normalized": "raffia"
           },
           {
-            "id": "6cf697c1-4504-4892-ad88-f09df3e27581",
-            "clue": "Horizontal rail around the middle of a wall",
-            "answer": "dado",
-            "normalized": "dado"
+            "id": "7357f040-2989-4092-a9ae-b2e70003c906",
+            "clue": "Poorly, not feeling 100 percent",
+            "answer": "unwell",
+            "normalized": "unwell"
+          },
+          {
+            "id": "89fd87e6-dbe8-481d-8f1a-f56cfbc1d325",
+            "clue": "Another word for a violin",
+            "answer": "fiddle",
+            "normalized": "fiddle"
+          },
+          {
+            "id": "51a5d6da-4be9-48a5-b760-1ddac47f0d95",
+            "clue": "Short for enclosed",
+            "answer": "enc",
+            "normalized": "enc"
           }
         ],
-        "track": "PC|LenCinY2026M11D30F1V000"
+        "track": "PC|LenCinY2026M12D1F1V000"
       }
     },
     "todayPublished": true
@@ -388661,21 +388909,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "TZYTXGaFqBCLiz4Q6ZSugIGBw4boXH67UJ+PfUrcw2Kru25zhCQeb9LD+fxeTppHYPQDNkEmF1J+69pOTXSlVtA+Q79mK0aZfjN5+fY4ImGfn6O+HMQwRYCgMj+Vra07ap/P9MsMOkCYay7dmSEYaV70dKd8y//EQwB0VK3FKrKgjuPrQ/osC6UC58R5mrtiegFKVS4AC9cinkY1bCP4huwKNT1OsHPsWS2gO5hMu5CcmERwWUYZhe54I5n739+I5ClBk4Td5uH/gvfw4USCYMS1dya8VuuiNYSmARHaDjo="
+        "GU2u0gExZ4zm5JaJPGuW+EOqBXhnxuspY/n//f6lnL4AYQ8N/wYRbqjdKB+YIj1MmWLn9Xio5/vuWiBxZh+aTAfTwk8Jjb2/3mjwPQGQdcOmdXXEHEzy9ijaoo71dgIlZ56Eh9Mp2OTZ5tAYwoP38JWQjhEOa2WYe3YkzFdWrg6IpJdqtCrPq9s93hp7PKDuS5U2XKcCcb7kbykQZTnQfSVCv4sTUUWrtsMYxuukNNbnI4+990nOQRBOIq4OF1CaOCvGTrsUH2EkL4Xl54LVgUGVpPX3YnmK0+35YKqDk3g="
       ]
     },
     "decrypted": {
-      "Id": "77fcbb21-09fb-46c1-bcf8-4f0395265f18",
-      "Date": "2026-11-30T00:00:00Z",
+      "Id": "1f8ceac6-f0c3-49ae-9ebf-1de6e89b6653",
+      "Date": "2026-12-01T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "oasis",
-      "NormalizedPassword": "oasis",
+      "Password": "ledge",
+      "NormalizedPassword": "ledge",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-11-30T06:03:53.0780000+05:30",
-    "hash": "a6278f5925f967c6cb8923fe313dd49f",
+    "dtu": "2026-12-01T14:06:46.5740000+05:30",
+    "hash": "e8dd8ecf38b474235e26cebd974eb914",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
