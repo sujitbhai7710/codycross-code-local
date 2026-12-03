@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T15:12:31.623Z",
+  "generatedAt": "2026-12-03T19:45:26.261Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 2
+    "day": 4
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 2
+        "QuantidadeDeFases": 4
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -2963,7 +2963,7 @@
             },
             {
               "id": "346938f4-2413-4005-9d03-11600cb12433",
-              "clue": "Infinite, until the end of time",
+              "clue": "Lasting forever, having no end",
               "answer": "eternal",
               "normalized": "eternal"
             },
@@ -29283,7 +29283,7 @@
             },
             {
               "id": "82cbd06b-15b2-4e49-ad5e-b07f8bc93ba9",
-              "clue": "Family of trees also known as maple",
+              "clue": "Genus of trees also known as maple",
               "answer": "acer",
               "normalized": "acer"
             },
@@ -56429,7 +56429,7 @@
             },
             {
               "id": "82cbd06b-15b2-4e49-ad5e-b07f8bc93ba9",
-              "clue": "Family of trees also known as maple",
+              "clue": "Genus of trees also known as maple",
               "answer": "acer",
               "normalized": "acer"
             },
@@ -125595,7 +125595,7 @@
             },
             {
               "id": "82cbd06b-15b2-4e49-ad5e-b07f8bc93ba9",
-              "clue": "Family of trees also known as maple",
+              "clue": "Genus of trees also known as maple",
               "answer": "acer",
               "normalized": "acer"
             },
@@ -158035,7 +158035,7 @@
           "answers": [
             {
               "id": "82cbd06b-15b2-4e49-ad5e-b07f8bc93ba9",
-              "clue": "Family of trees also known as maple",
+              "clue": "Genus of trees also known as maple",
               "answer": "acer",
               "normalized": "acer"
             },
@@ -330715,7 +330715,7 @@
             },
             {
               "id": "a03bd802-cb85-42e3-ac97-586b01e2ded6",
-              "clue": "Pokemon with two roses for hands",
+              "clue": "Pokémon with two roses for hands",
               "answer": "roselia",
               "normalized": "roselia"
             },
@@ -393851,367 +393851,355 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-02",
+      "key": "2026-12-04",
       "year": 2026,
       "month": 12,
-      "day": 2,
+      "day": 4,
       "small": {
-        "puzzleId": "70d28451-5587-4571-9eef-d7732bc733c1",
+        "puzzleId": "96d3b355-99b5-4544-81b3-87e0b6c89126",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "2e331d56-0ca1-488c-b611-2baaed34b202",
-            "clue": "Back in the __, Soviet-themed hit for the Beatles",
-            "answer": "ussr",
-            "normalized": "ussr"
+            "id": "3397c93e-44a0-4c53-b360-5c6a4739a797",
+            "clue": "Wig-wearing Australian singer",
+            "answer": "sia",
+            "normalized": "sia"
           },
           {
-            "id": "31fc6407-8e45-4cac-b16f-44d4c57b626e",
-            "clue": "Princess turned ant queen in A Bug's Life",
-            "answer": "atta",
-            "normalized": "atta"
+            "id": "70c9a768-e5ad-4ac2-84e0-44649948194e",
+            "clue": "Main bus station on the Vijayawada Metro's route",
+            "answer": "pnbs",
+            "normalized": "pnbs"
           },
           {
-            "id": "202d4ec3-529b-4635-8bdc-1563e7d7b8f8",
-            "clue": "Short, sudden attacks from small groups of people",
-            "answer": "raids",
-            "normalized": "raids"
+            "id": "3091a307-d9d3-47a9-98d9-0e99db004da1",
+            "clue": "First name of the creator of the laws of motion",
+            "answer": "isaac",
+            "normalized": "isaac"
           },
           {
-            "id": "fd90eb74-746d-44ad-9c8e-2c8a84384053",
-            "clue": "Switch quickly from one interest to another",
-            "answer": "flit",
-            "normalized": "flit"
+            "id": "d3ef2a92-ad5c-4ab3-9f5b-4b157bcc91a7",
+            "clue": "This fish is a common catch in Kolleru Lake",
+            "answer": "catla",
+            "normalized": "catla"
           },
           {
-            "id": "0d1dbb0f-fcc5-4858-8dd4-142bc5c6d792",
-            "clue": "Toss a coin or bottle",
-            "answer": "flip",
-            "normalized": "flip"
+            "id": "60bb5287-5bd9-48d1-af85-e88f7ea18973",
+            "clue": "Massage and pummel dough",
+            "answer": "knead",
+            "normalized": "knead"
           },
           {
-            "id": "b76bb36f-dadb-49b2-9ac2-19ebda7780dc",
-            "clue": "Abbreviation for User Access Review",
-            "answer": "uar",
-            "normalized": "uar"
+            "id": "7f7bdf0f-8fa5-43b4-9337-207b7a2bc04c",
+            "clue": "Currency code for the Eritrean nakfa",
+            "answer": "ern",
+            "normalized": "ern"
           },
           {
-            "id": "84074495-a0a3-4f8b-9fc7-030d9b5a0b0d",
-            "clue": "Employees, workers",
-            "answer": "staff",
-            "normalized": "staff"
+            "id": "8a9ecae8-3976-4a07-813e-a0b2bb3689d2",
+            "clue": "__ and span, neat and tidy",
+            "answer": "spick",
+            "normalized": "spick"
           },
           {
-            "id": "56311b00-a0f8-45ba-9440-0aa4b5c12df2",
-            "clue": "Motionless, unmoving",
-            "answer": "still",
-            "normalized": "still"
+            "id": "d80a978d-6776-402c-9401-40099c78e28f",
+            "clue": "Crazy",
+            "answer": "insane",
+            "normalized": "insane"
           },
           {
-            "id": "8d119246-f6d3-4372-bee7-964ad96c9778",
-            "clue": "Plural of radius",
-            "answer": "radii",
-            "normalized": "radii"
+            "id": "8b8d70b3-9733-4c90-9cb3-1ed8ff10e3ed",
+            "clue": "Thing that helps something seem less hostile",
+            "answer": "abater",
+            "normalized": "abater"
           },
           {
-            "id": "06c018fe-d62c-4571-aab8-e8a90fd83f66",
-            "clue": "Initialism for standard temperature and pressure",
-            "answer": "stp",
-            "normalized": "stp"
+            "id": "330d661f-56db-4226-9c6a-bad6818ef174",
+            "clue": "Spicy gravy served with Hyderabadi Biryani",
+            "answer": "salan",
+            "normalized": "salan"
+          },
+          {
+            "id": "2bf55727-ba96-42e8-8379-2a4be3fab01c",
+            "clue": "Ungentlemanly scoundrel",
+            "answer": "cad",
+            "normalized": "cad"
           }
         ],
-        "track": "PC|LenCinY2026M12D2F0V000"
+        "track": "PC|LenCinY2026M12D4F0V000"
       },
       "mid": {
-        "puzzleId": "e6306a81-8bd6-4d08-878f-8dea7e202598",
+        "puzzleId": "63ee7f3c-68b7-4193-a471-f9b2e11a8491",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "053e0e94-5558-4738-a23f-e6889f575546",
-            "clue": "Deceit meant to trick someone out of money",
-            "answer": "scam",
-            "normalized": "scam"
+            "id": "afd08fef-ad31-41f0-8d0d-b941f2e9a04c",
+            "clue": "Core component of medicines made by Dr. Reddy's",
+            "answer": "api",
+            "normalized": "api"
           },
           {
-            "id": "c076b517-3e94-4456-bfc2-55b1baed7342",
-            "clue": "Name of the capital of Kazakhstan",
-            "answer": "astana",
-            "normalized": "astana"
+            "id": "5b728ecf-c4bb-4c23-b451-0c877cb00ae5",
+            "clue": "Desires and craves",
+            "answer": "wants",
+            "normalized": "wants"
           },
           {
-            "id": "76fae9d8-64e8-4bed-aa4c-c2202593d2c1",
-            "clue": "Drink partaken by Lecter with liver and fava beans",
-            "answer": "chianti",
-            "normalized": "chianti"
+            "id": "39340d33-984d-4403-b2ce-31806406404a",
+            "clue": "Large tent used for outdoor hospitality events",
+            "answer": "marquee",
+            "normalized": "marquee"
           },
           {
-            "id": "1aecf4a2-2e2d-4875-a3f8-7ae76567531a",
-            "clue": "Corn cob; body part on the side of one's head",
-            "answer": "ear",
-            "normalized": "ear"
+            "id": "c499a5b5-4c85-4d1c-af0b-26519bef6f92",
+            "clue": "Stirred, awoken from sleep",
+            "answer": "aroused",
+            "normalized": "aroused"
           },
           {
-            "id": "de289567-8812-42f9-905b-d6040978543d",
-            "clue": "Short for \"ultra-high temperature\"",
-            "answer": "uht",
-            "normalized": "uht"
+            "id": "89da0ef1-d782-4ff8-b46a-d20466d3c35e",
+            "clue": "People who are dependent on a substance",
+            "answer": "addicts",
+            "normalized": "addicts"
           },
           {
-            "id": "7fb1988e-645d-4d0e-924f-1f842062604d",
-            "clue": "Statesman who founded Singapore; Stamford __",
-            "answer": "raffles",
-            "normalized": "raffles"
+            "id": "2e11ddc2-6fee-40ac-a7ce-176ed797fa30",
+            "clue": "Dark-skinned grape also called Shiraz",
+            "answer": "syrah",
+            "normalized": "syrah"
           },
           {
-            "id": "881e368a-0034-45b2-b04a-bd95043ddb68",
-            "clue": "Dull, bleak, or drab",
-            "answer": "dreary",
-            "normalized": "dreary"
+            "id": "be336325-5fd0-4f48-b92e-b0709729eb8c",
+            "clue": "East-northeast for short",
+            "answer": "ene",
+            "normalized": "ene"
           },
           {
-            "id": "70d5b749-1313-47d6-b27f-dc7e84722a7c",
-            "clue": "Head of the Sunflower society committee",
-            "answer": "iyer",
-            "normalized": "iyer"
+            "id": "df5e9d95-dc32-414f-ad27-d847f1e466d4",
+            "clue": "Trophies or certificates acknowledging achievement",
+            "answer": "awards",
+            "normalized": "awards"
           },
           {
-            "id": "9df8e8f1-2100-4a16-9d6e-47726144dac8",
-            "clue": "Cook rapidly over a high heat while shaking",
-            "answer": "stirfry",
-            "normalized": "stirfry"
+            "id": "05181f86-afb7-4175-a6dd-16634704c367",
+            "clue": "Satire, like most Weird Al songs",
+            "answer": "parody",
+            "normalized": "parody"
           },
           {
-            "id": "16878c2e-47ab-49e6-8b27-822c48450548",
-            "clue": "Citizenship Amendment Act for short",
-            "answer": "caa",
-            "normalized": "caa"
+            "id": "db49ec7e-1464-44f4-aae4-e6a0e1880bd8",
+            "clue": "To ask for or request information",
+            "answer": "inquire",
+            "normalized": "inquire"
           },
           {
-            "id": "b9cb68ee-f479-494c-91ea-4f2596792a69",
-            "clue": "Eclipse with a ring of fire around the Moon",
-            "answer": "annular",
-            "normalized": "annular"
+            "id": "96be7e53-9dfa-43bf-a8e2-eefed26c721f",
+            "clue": "A classical column type named after Italian region",
+            "answer": "tuscan",
+            "normalized": "tuscan"
           },
           {
-            "id": "6311596b-11f2-4270-ab2b-1867defea36b",
-            "clue": "Ogilvy & __, advertising and PR agency",
-            "answer": "mather",
-            "normalized": "mather"
+            "id": "396c100b-fa4b-4d4a-b136-be2fe7794fff",
+            "clue": "Bubble, boil up",
+            "answer": "seethe",
+            "normalized": "seethe"
           },
           {
-            "id": "6a7f1e31-3999-4c0c-8a11-c07f901d6d6f",
-            "clue": "Taiwanese computer firm with Aspire laptop brand",
-            "answer": "acer",
-            "normalized": "acer"
+            "id": "a6f72b8c-abab-4212-9e47-3d77d5fca971",
+            "clue": "We don't usually say 'mom', we say ____",
+            "answer": "maa",
+            "normalized": "maa"
           },
           {
-            "id": "f968e1fd-4c64-4e4f-987a-a423720f64be",
-            "clue": "Indian matchmaking site",
-            "answer": "shaadi",
-            "normalized": "shaadi"
-          },
-          {
-            "id": "27b1722b-2585-4682-89e0-4a5ee0c00184",
-            "clue": "Spider who climbed the water spout, __ bitsy",
-            "answer": "itsy",
-            "normalized": "itsy"
-          },
-          {
-            "id": "82bb6d2e-ea6f-4f88-9bd4-641f6f1816cd",
-            "clue": "A charge imposed for use of a service",
-            "answer": "fee",
-            "normalized": "fee"
+            "id": "1605c67e-1890-4d09-8e98-310c6023ad2c",
+            "clue": "Actors Begley and Begley Jr.",
+            "answer": "eds",
+            "normalized": "eds"
           }
         ],
-        "track": "PC|LenCinY2026M12D2F1V000"
+        "track": "PC|LenCinY2026M12D4F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-02",
+      "key": "2026-12-04",
       "year": 2026,
       "month": 12,
-      "day": 2,
+      "day": 4,
       "small": {
-        "puzzleId": "70d28451-5587-4571-9eef-d7732bc733c1",
+        "puzzleId": "96d3b355-99b5-4544-81b3-87e0b6c89126",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "2e331d56-0ca1-488c-b611-2baaed34b202",
-            "clue": "Back in the __, Soviet-themed hit for the Beatles",
-            "answer": "ussr",
-            "normalized": "ussr"
+            "id": "3397c93e-44a0-4c53-b360-5c6a4739a797",
+            "clue": "Wig-wearing Australian singer",
+            "answer": "sia",
+            "normalized": "sia"
           },
           {
-            "id": "31fc6407-8e45-4cac-b16f-44d4c57b626e",
-            "clue": "Princess turned ant queen in A Bug's Life",
-            "answer": "atta",
-            "normalized": "atta"
+            "id": "70c9a768-e5ad-4ac2-84e0-44649948194e",
+            "clue": "Main bus station on the Vijayawada Metro's route",
+            "answer": "pnbs",
+            "normalized": "pnbs"
           },
           {
-            "id": "202d4ec3-529b-4635-8bdc-1563e7d7b8f8",
-            "clue": "Short, sudden attacks from small groups of people",
-            "answer": "raids",
-            "normalized": "raids"
+            "id": "3091a307-d9d3-47a9-98d9-0e99db004da1",
+            "clue": "First name of the creator of the laws of motion",
+            "answer": "isaac",
+            "normalized": "isaac"
           },
           {
-            "id": "fd90eb74-746d-44ad-9c8e-2c8a84384053",
-            "clue": "Switch quickly from one interest to another",
-            "answer": "flit",
-            "normalized": "flit"
+            "id": "d3ef2a92-ad5c-4ab3-9f5b-4b157bcc91a7",
+            "clue": "This fish is a common catch in Kolleru Lake",
+            "answer": "catla",
+            "normalized": "catla"
           },
           {
-            "id": "0d1dbb0f-fcc5-4858-8dd4-142bc5c6d792",
-            "clue": "Toss a coin or bottle",
-            "answer": "flip",
-            "normalized": "flip"
+            "id": "60bb5287-5bd9-48d1-af85-e88f7ea18973",
+            "clue": "Massage and pummel dough",
+            "answer": "knead",
+            "normalized": "knead"
           },
           {
-            "id": "b76bb36f-dadb-49b2-9ac2-19ebda7780dc",
-            "clue": "Abbreviation for User Access Review",
-            "answer": "uar",
-            "normalized": "uar"
+            "id": "7f7bdf0f-8fa5-43b4-9337-207b7a2bc04c",
+            "clue": "Currency code for the Eritrean nakfa",
+            "answer": "ern",
+            "normalized": "ern"
           },
           {
-            "id": "84074495-a0a3-4f8b-9fc7-030d9b5a0b0d",
-            "clue": "Employees, workers",
-            "answer": "staff",
-            "normalized": "staff"
+            "id": "8a9ecae8-3976-4a07-813e-a0b2bb3689d2",
+            "clue": "__ and span, neat and tidy",
+            "answer": "spick",
+            "normalized": "spick"
           },
           {
-            "id": "56311b00-a0f8-45ba-9440-0aa4b5c12df2",
-            "clue": "Motionless, unmoving",
-            "answer": "still",
-            "normalized": "still"
+            "id": "d80a978d-6776-402c-9401-40099c78e28f",
+            "clue": "Crazy",
+            "answer": "insane",
+            "normalized": "insane"
           },
           {
-            "id": "8d119246-f6d3-4372-bee7-964ad96c9778",
-            "clue": "Plural of radius",
-            "answer": "radii",
-            "normalized": "radii"
+            "id": "8b8d70b3-9733-4c90-9cb3-1ed8ff10e3ed",
+            "clue": "Thing that helps something seem less hostile",
+            "answer": "abater",
+            "normalized": "abater"
           },
           {
-            "id": "06c018fe-d62c-4571-aab8-e8a90fd83f66",
-            "clue": "Initialism for standard temperature and pressure",
-            "answer": "stp",
-            "normalized": "stp"
+            "id": "330d661f-56db-4226-9c6a-bad6818ef174",
+            "clue": "Spicy gravy served with Hyderabadi Biryani",
+            "answer": "salan",
+            "normalized": "salan"
+          },
+          {
+            "id": "2bf55727-ba96-42e8-8379-2a4be3fab01c",
+            "clue": "Ungentlemanly scoundrel",
+            "answer": "cad",
+            "normalized": "cad"
           }
         ],
-        "track": "PC|LenCinY2026M12D2F0V000"
+        "track": "PC|LenCinY2026M12D4F0V000"
       },
       "mid": {
-        "puzzleId": "e6306a81-8bd6-4d08-878f-8dea7e202598",
+        "puzzleId": "63ee7f3c-68b7-4193-a471-f9b2e11a8491",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "053e0e94-5558-4738-a23f-e6889f575546",
-            "clue": "Deceit meant to trick someone out of money",
-            "answer": "scam",
-            "normalized": "scam"
+            "id": "afd08fef-ad31-41f0-8d0d-b941f2e9a04c",
+            "clue": "Core component of medicines made by Dr. Reddy's",
+            "answer": "api",
+            "normalized": "api"
           },
           {
-            "id": "c076b517-3e94-4456-bfc2-55b1baed7342",
-            "clue": "Name of the capital of Kazakhstan",
-            "answer": "astana",
-            "normalized": "astana"
+            "id": "5b728ecf-c4bb-4c23-b451-0c877cb00ae5",
+            "clue": "Desires and craves",
+            "answer": "wants",
+            "normalized": "wants"
           },
           {
-            "id": "76fae9d8-64e8-4bed-aa4c-c2202593d2c1",
-            "clue": "Drink partaken by Lecter with liver and fava beans",
-            "answer": "chianti",
-            "normalized": "chianti"
+            "id": "39340d33-984d-4403-b2ce-31806406404a",
+            "clue": "Large tent used for outdoor hospitality events",
+            "answer": "marquee",
+            "normalized": "marquee"
           },
           {
-            "id": "1aecf4a2-2e2d-4875-a3f8-7ae76567531a",
-            "clue": "Corn cob; body part on the side of one's head",
-            "answer": "ear",
-            "normalized": "ear"
+            "id": "c499a5b5-4c85-4d1c-af0b-26519bef6f92",
+            "clue": "Stirred, awoken from sleep",
+            "answer": "aroused",
+            "normalized": "aroused"
           },
           {
-            "id": "de289567-8812-42f9-905b-d6040978543d",
-            "clue": "Short for \"ultra-high temperature\"",
-            "answer": "uht",
-            "normalized": "uht"
+            "id": "89da0ef1-d782-4ff8-b46a-d20466d3c35e",
+            "clue": "People who are dependent on a substance",
+            "answer": "addicts",
+            "normalized": "addicts"
           },
           {
-            "id": "7fb1988e-645d-4d0e-924f-1f842062604d",
-            "clue": "Statesman who founded Singapore; Stamford __",
-            "answer": "raffles",
-            "normalized": "raffles"
+            "id": "2e11ddc2-6fee-40ac-a7ce-176ed797fa30",
+            "clue": "Dark-skinned grape also called Shiraz",
+            "answer": "syrah",
+            "normalized": "syrah"
           },
           {
-            "id": "881e368a-0034-45b2-b04a-bd95043ddb68",
-            "clue": "Dull, bleak, or drab",
-            "answer": "dreary",
-            "normalized": "dreary"
+            "id": "be336325-5fd0-4f48-b92e-b0709729eb8c",
+            "clue": "East-northeast for short",
+            "answer": "ene",
+            "normalized": "ene"
           },
           {
-            "id": "70d5b749-1313-47d6-b27f-dc7e84722a7c",
-            "clue": "Head of the Sunflower society committee",
-            "answer": "iyer",
-            "normalized": "iyer"
+            "id": "df5e9d95-dc32-414f-ad27-d847f1e466d4",
+            "clue": "Trophies or certificates acknowledging achievement",
+            "answer": "awards",
+            "normalized": "awards"
           },
           {
-            "id": "9df8e8f1-2100-4a16-9d6e-47726144dac8",
-            "clue": "Cook rapidly over a high heat while shaking",
-            "answer": "stirfry",
-            "normalized": "stirfry"
+            "id": "05181f86-afb7-4175-a6dd-16634704c367",
+            "clue": "Satire, like most Weird Al songs",
+            "answer": "parody",
+            "normalized": "parody"
           },
           {
-            "id": "16878c2e-47ab-49e6-8b27-822c48450548",
-            "clue": "Citizenship Amendment Act for short",
-            "answer": "caa",
-            "normalized": "caa"
+            "id": "db49ec7e-1464-44f4-aae4-e6a0e1880bd8",
+            "clue": "To ask for or request information",
+            "answer": "inquire",
+            "normalized": "inquire"
           },
           {
-            "id": "b9cb68ee-f479-494c-91ea-4f2596792a69",
-            "clue": "Eclipse with a ring of fire around the Moon",
-            "answer": "annular",
-            "normalized": "annular"
+            "id": "96be7e53-9dfa-43bf-a8e2-eefed26c721f",
+            "clue": "A classical column type named after Italian region",
+            "answer": "tuscan",
+            "normalized": "tuscan"
           },
           {
-            "id": "6311596b-11f2-4270-ab2b-1867defea36b",
-            "clue": "Ogilvy & __, advertising and PR agency",
-            "answer": "mather",
-            "normalized": "mather"
+            "id": "396c100b-fa4b-4d4a-b136-be2fe7794fff",
+            "clue": "Bubble, boil up",
+            "answer": "seethe",
+            "normalized": "seethe"
           },
           {
-            "id": "6a7f1e31-3999-4c0c-8a11-c07f901d6d6f",
-            "clue": "Taiwanese computer firm with Aspire laptop brand",
-            "answer": "acer",
-            "normalized": "acer"
+            "id": "a6f72b8c-abab-4212-9e47-3d77d5fca971",
+            "clue": "We don't usually say 'mom', we say ____",
+            "answer": "maa",
+            "normalized": "maa"
           },
           {
-            "id": "f968e1fd-4c64-4e4f-987a-a423720f64be",
-            "clue": "Indian matchmaking site",
-            "answer": "shaadi",
-            "normalized": "shaadi"
-          },
-          {
-            "id": "27b1722b-2585-4682-89e0-4a5ee0c00184",
-            "clue": "Spider who climbed the water spout, __ bitsy",
-            "answer": "itsy",
-            "normalized": "itsy"
-          },
-          {
-            "id": "82bb6d2e-ea6f-4f88-9bd4-641f6f1816cd",
-            "clue": "A charge imposed for use of a service",
-            "answer": "fee",
-            "normalized": "fee"
+            "id": "1605c67e-1890-4d09-8e98-310c6023ad2c",
+            "clue": "Actors Begley and Begley Jr.",
+            "answer": "eds",
+            "normalized": "eds"
           }
         ],
-        "track": "PC|LenCinY2026M12D2F1V000"
+        "track": "PC|LenCinY2026M12D4F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394417,21 +394405,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "lY+6zyG265aMQ9Io+rWVVy4+WHlSDxbcgTJfCuFjctL7iBm8IJ0LoqawWBluZKk5uP8GaYiYZH2rCHaO90Q0TQf7xK0d9x6uJpo/XIbcMFZmkAagF7W5DCtSxtcw3K/a6DXZXffDG0C9315fLFK93LkeLYlYlaB98b9+Cb+k+GdjcOrWJi6E6U+waK/awAc6wcPS1gmdhgUDEom3woFqlEIFrWBL1dDMFdLU/sf6FUteFiS2cGdY8t8Be4Jo/gfPxQQbAzX4rukZ87R4sf9aDvtV+c97jTiFg/LSQROn2Sw="
+        "6kekVW7QNptOr0If1yEG4v/mA+3peI9XnN5Dj32V5vhC1erVCWrBYoi2fAjvPlO3Ub/0duZGRDXkxjDgVVu6g/+h1D/A3xzpwHWPZX9vjj0cilS81ro8A5BzuT3f3QsM+LxftiM5OyDX3TZ7cYNQGqutbe4aEtrGqbuFMoUhTCZG14nDpkaTPNjS6Pyc+nr62ZNqXsr8XpiZN/C1wfI7rR9p1w7fyo89NxsuhiCdyF3vA8Cbh0ZjWte20swkXwR+dgrnAP5Xy5J3Q5Ik/XD3dF9AO4uBQXb85IXejRpOggs="
       ]
     },
     "decrypted": {
-      "Id": "983a1535-4c88-41d8-9817-e07fd65aa48f",
-      "Date": "2026-12-02T00:00:00Z",
+      "Id": "4ab46840-4974-4f24-b4f9-59f4d28fe5a7",
+      "Date": "2026-12-04T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "tower",
-      "NormalizedPassword": "tower",
+      "Password": "bumpy",
+      "NormalizedPassword": "bumpy",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-02T20:42:31.6230000+05:30",
-    "hash": "981482ad3c696ef7ff4639ca6e7b1ced",
+    "dtu": "2026-12-04T01:15:26.2610000+05:30",
+    "hash": "6172e3ff25788702a53bd1ad179b4d8d",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
