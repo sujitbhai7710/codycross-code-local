@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T19:45:26.261Z",
+  "generatedAt": "2026-12-05T01:07:44.869Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 4
+    "day": 5
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 4
+        "QuantidadeDeFases": 8
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -170115,7 +170115,7 @@
             },
             {
               "id": "ed8da073-7eae-4c4e-8904-e1af8b2c622d",
-              "clue": "Very; genuinely, truly",
+              "clue": "Very, genuinely, truly",
               "answer": "really",
               "normalized": "really"
             },
@@ -393851,355 +393851,367 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-04",
+      "key": "2026-12-05",
       "year": 2026,
       "month": 12,
-      "day": 4,
+      "day": 5,
       "small": {
-        "puzzleId": "96d3b355-99b5-4544-81b3-87e0b6c89126",
+        "puzzleId": "42ca562e-4c0a-46fa-a255-13e7901547e8",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "3397c93e-44a0-4c53-b360-5c6a4739a797",
-            "clue": "Wig-wearing Australian singer",
-            "answer": "sia",
-            "normalized": "sia"
+            "id": "4cf6c616-2338-4253-9998-0e4a4fec388e",
+            "clue": "Improvise with others during a music session",
+            "answer": "jam",
+            "normalized": "jam"
           },
           {
-            "id": "70c9a768-e5ad-4ac2-84e0-44649948194e",
-            "clue": "Main bus station on the Vijayawada Metro's route",
-            "answer": "pnbs",
-            "normalized": "pnbs"
+            "id": "eac15038-6c71-44b9-8bb8-aca59435965f",
+            "clue": "Brightest star in the Cygnus constellation",
+            "answer": "deneb",
+            "normalized": "deneb"
           },
           {
-            "id": "3091a307-d9d3-47a9-98d9-0e99db004da1",
-            "clue": "First name of the creator of the laws of motion",
-            "answer": "isaac",
-            "normalized": "isaac"
+            "id": "8149a7c9-c5de-4548-8e3a-04a7577eebcb",
+            "clue": "Seat in a park",
+            "answer": "bench",
+            "normalized": "bench"
           },
           {
-            "id": "d3ef2a92-ad5c-4ab3-9f5b-4b157bcc91a7",
-            "clue": "This fish is a common catch in Kolleru Lake",
-            "answer": "catla",
-            "normalized": "catla"
+            "id": "fda9ce5b-33c2-4a8b-8aed-6b2f0e6ad474",
+            "clue": "The brightest star in Virgo",
+            "answer": "spica",
+            "normalized": "spica"
           },
           {
-            "id": "60bb5287-5bd9-48d1-af85-e88f7ea18973",
-            "clue": "Massage and pummel dough",
-            "answer": "knead",
-            "normalized": "knead"
+            "id": "569bb146-0105-45f5-8d10-78f6a302baeb",
+            "clue": "A place in an elected body",
+            "answer": "seat",
+            "normalized": "seat"
           },
           {
-            "id": "7f7bdf0f-8fa5-43b4-9337-207b7a2bc04c",
-            "clue": "Currency code for the Eritrean nakfa",
-            "answer": "ern",
-            "normalized": "ern"
+            "id": "1d1a1351-9cd4-4431-8436-041e578e6236",
+            "clue": "All-terrain vehicles that can be Grand Cherokee",
+            "answer": "jeeps",
+            "normalized": "jeeps"
           },
           {
-            "id": "8a9ecae8-3976-4a07-813e-a0b2bb3689d2",
-            "clue": "__ and span, neat and tidy",
-            "answer": "spick",
-            "normalized": "spick"
+            "id": "74c1e4ca-a701-469a-94fd-7c159505eb90",
+            "clue": "Lennox who sang in the Eurythmics",
+            "answer": "annie",
+            "normalized": "annie"
           },
           {
-            "id": "d80a978d-6776-402c-9401-40099c78e28f",
-            "clue": "Crazy",
-            "answer": "insane",
-            "normalized": "insane"
+            "id": "ee6970a7-8438-43ee-82e4-d9ca91fb9800",
+            "clue": "A Muslim hajj leads a follower to this city",
+            "answer": "mecca",
+            "normalized": "mecca"
           },
           {
-            "id": "8b8d70b3-9733-4c90-9cb3-1ed8ff10e3ed",
-            "clue": "Thing that helps something seem less hostile",
-            "answer": "abater",
-            "normalized": "abater"
+            "id": "87bb02bd-f1b6-449e-8248-10e80ebd8bde",
+            "clue": "Deep Brain Stimulation, in short",
+            "answer": "dbs",
+            "normalized": "dbs"
           },
           {
-            "id": "330d661f-56db-4226-9c6a-bad6818ef174",
-            "clue": "Spicy gravy served with Hyderabadi Biryani",
-            "answer": "salan",
-            "normalized": "salan"
-          },
-          {
-            "id": "2bf55727-ba96-42e8-8379-2a4be3fab01c",
-            "clue": "Ungentlemanly scoundrel",
-            "answer": "cad",
-            "normalized": "cad"
+            "id": "f2079a52-8722-4032-963f-d104a936f61d",
+            "clue": "A Rajasthani Puppetry performer's community",
+            "answer": "bhat",
+            "normalized": "bhat"
           }
         ],
-        "track": "PC|LenCinY2026M12D4F0V000"
+        "track": "PC|LenCinY2026M12D5F0V000"
       },
       "mid": {
-        "puzzleId": "63ee7f3c-68b7-4193-a471-f9b2e11a8491",
+        "puzzleId": "22ffa100-bbd4-4e4a-ab03-6ef98a5a4d57",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "afd08fef-ad31-41f0-8d0d-b941f2e9a04c",
-            "clue": "Core component of medicines made by Dr. Reddy's",
-            "answer": "api",
-            "normalized": "api"
+            "id": "f3027d62-5c13-4b01-b53b-8b244bdcb341",
+            "clue": "Stoker, creator of Gothic horror novel Dracula",
+            "answer": "bram",
+            "normalized": "bram"
           },
           {
-            "id": "5b728ecf-c4bb-4c23-b451-0c877cb00ae5",
-            "clue": "Desires and craves",
-            "answer": "wants",
-            "normalized": "wants"
+            "id": "f49305c7-a491-4ea5-b8d3-bbf93bfa6805",
+            "clue": "Main ingredient for a classic Upma",
+            "answer": "rava",
+            "normalized": "rava"
           },
           {
-            "id": "39340d33-984d-4403-b2ce-31806406404a",
-            "clue": "Large tent used for outdoor hospitality events",
-            "answer": "marquee",
-            "normalized": "marquee"
+            "id": "4ff12eb7-81de-405e-92d9-d72eaa0830d0",
+            "clue": "Stadiums hosting pop stars or Roman gladiators",
+            "answer": "arenas",
+            "normalized": "arenas"
           },
           {
-            "id": "c499a5b5-4c85-4d1c-af0b-26519bef6f92",
-            "clue": "Stirred, awoken from sleep",
-            "answer": "aroused",
-            "normalized": "aroused"
+            "id": "d5e00ba8-42bd-415b-9342-36a41a52f80b",
+            "clue": "Person who hides when they can't pay the landlord",
+            "answer": "tenant",
+            "normalized": "tenant"
           },
           {
-            "id": "89da0ef1-d782-4ff8-b46a-d20466d3c35e",
-            "clue": "People who are dependent on a substance",
-            "answer": "addicts",
-            "normalized": "addicts"
+            "id": "74ec868e-dc78-4b1b-a209-91980465dc6d",
+            "clue": "Stares angrily",
+            "answer": "glares",
+            "normalized": "glares"
           },
           {
-            "id": "2e11ddc2-6fee-40ac-a7ce-176ed797fa30",
-            "clue": "Dark-skinned grape also called Shiraz",
-            "answer": "syrah",
-            "normalized": "syrah"
+            "id": "e9f60dd0-99c7-4d20-a8d6-a9fb0a677ddd",
+            "clue": "Ocean Eyes singer Billie",
+            "answer": "eilish",
+            "normalized": "eilish"
           },
           {
-            "id": "be336325-5fd0-4f48-b92e-b0709729eb8c",
-            "clue": "East-northeast for short",
-            "answer": "ene",
-            "normalized": "ene"
+            "id": "0d29cdc2-7f41-43e3-8e9b-d6745a343308",
+            "clue": "Chinese smartphone with Reno and Find models",
+            "answer": "oppo",
+            "normalized": "oppo"
           },
           {
-            "id": "df5e9d95-dc32-414f-ad27-d847f1e466d4",
-            "clue": "Trophies or certificates acknowledging achievement",
-            "answer": "awards",
-            "normalized": "awards"
+            "id": "b63203e8-a0ff-43ab-b888-5366e9fceaad",
+            "clue": "A dapper, polite man",
+            "answer": "gent",
+            "normalized": "gent"
           },
           {
-            "id": "05181f86-afb7-4175-a6dd-16634704c367",
-            "clue": "Satire, like most Weird Al songs",
-            "answer": "parody",
-            "normalized": "parody"
+            "id": "530433e9-ba1c-480a-9af4-6d9e49d9b8a1",
+            "clue": "Spoiled, badly behaved child",
+            "answer": "brat",
+            "normalized": "brat"
           },
           {
-            "id": "db49ec7e-1464-44f4-aae4-e6a0e1880bd8",
-            "clue": "To ask for or request information",
-            "answer": "inquire",
-            "normalized": "inquire"
+            "id": "6ab4e4db-c092-42b5-9f30-5e3021b3e8cf",
+            "clue": "Few and far between, scarce",
+            "answer": "rare",
+            "normalized": "rare"
           },
           {
-            "id": "96be7e53-9dfa-43bf-a8e2-eefed26c721f",
-            "clue": "A classical column type named after Italian region",
-            "answer": "tuscan",
-            "normalized": "tuscan"
+            "id": "d475d21a-0bda-468d-b775-fce7945359c5",
+            "clue": "Harm someone who has wronged you",
+            "answer": "avenge",
+            "normalized": "avenge"
           },
           {
-            "id": "396c100b-fa4b-4d4a-b136-be2fe7794fff",
-            "clue": "Bubble, boil up",
-            "answer": "seethe",
-            "normalized": "seethe"
+            "id": "fc71275f-95c0-4c75-83db-bbc216817c9e",
+            "clue": "Popular adventure destination in Himachal Pradesh",
+            "answer": "manali",
+            "normalized": "manali"
           },
           {
-            "id": "a6f72b8c-abab-4212-9e47-3d77d5fca971",
-            "clue": "We don't usually say 'mom', we say ____",
-            "answer": "maa",
-            "normalized": "maa"
+            "id": "d69865ef-3967-43e8-9d33-ba81400a41cf",
+            "clue": "Opposite of digital, as with a clock or watch",
+            "answer": "analog",
+            "normalized": "analog"
           },
           {
-            "id": "1605c67e-1890-4d09-8e98-310c6023ad2c",
-            "clue": "Actors Begley and Begley Jr.",
-            "answer": "eds",
-            "normalized": "eds"
+            "id": "58aca681-072d-42ed-ac91-7486d55f27e6",
+            "clue": "Tiger equivalent to a human fingerprint",
+            "answer": "stripe",
+            "normalized": "stripe"
+          },
+          {
+            "id": "0f62acd3-47e3-414b-8b44-31b9c103a4fa",
+            "clue": "\"Serving sports fans. Anytime. Anywhere.\"",
+            "answer": "espn",
+            "normalized": "espn"
+          },
+          {
+            "id": "8e3e7418-3f23-4b2e-ab9c-f72da417f310",
+            "clue": "A throw of a basketball in a net",
+            "answer": "shot",
+            "normalized": "shot"
           }
         ],
-        "track": "PC|LenCinY2026M12D4F1V000"
+        "track": "PC|LenCinY2026M12D5F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-04",
+      "key": "2026-12-05",
       "year": 2026,
       "month": 12,
-      "day": 4,
+      "day": 5,
       "small": {
-        "puzzleId": "96d3b355-99b5-4544-81b3-87e0b6c89126",
+        "puzzleId": "42ca562e-4c0a-46fa-a255-13e7901547e8",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "3397c93e-44a0-4c53-b360-5c6a4739a797",
-            "clue": "Wig-wearing Australian singer",
-            "answer": "sia",
-            "normalized": "sia"
+            "id": "4cf6c616-2338-4253-9998-0e4a4fec388e",
+            "clue": "Improvise with others during a music session",
+            "answer": "jam",
+            "normalized": "jam"
           },
           {
-            "id": "70c9a768-e5ad-4ac2-84e0-44649948194e",
-            "clue": "Main bus station on the Vijayawada Metro's route",
-            "answer": "pnbs",
-            "normalized": "pnbs"
+            "id": "eac15038-6c71-44b9-8bb8-aca59435965f",
+            "clue": "Brightest star in the Cygnus constellation",
+            "answer": "deneb",
+            "normalized": "deneb"
           },
           {
-            "id": "3091a307-d9d3-47a9-98d9-0e99db004da1",
-            "clue": "First name of the creator of the laws of motion",
-            "answer": "isaac",
-            "normalized": "isaac"
+            "id": "8149a7c9-c5de-4548-8e3a-04a7577eebcb",
+            "clue": "Seat in a park",
+            "answer": "bench",
+            "normalized": "bench"
           },
           {
-            "id": "d3ef2a92-ad5c-4ab3-9f5b-4b157bcc91a7",
-            "clue": "This fish is a common catch in Kolleru Lake",
-            "answer": "catla",
-            "normalized": "catla"
+            "id": "fda9ce5b-33c2-4a8b-8aed-6b2f0e6ad474",
+            "clue": "The brightest star in Virgo",
+            "answer": "spica",
+            "normalized": "spica"
           },
           {
-            "id": "60bb5287-5bd9-48d1-af85-e88f7ea18973",
-            "clue": "Massage and pummel dough",
-            "answer": "knead",
-            "normalized": "knead"
+            "id": "569bb146-0105-45f5-8d10-78f6a302baeb",
+            "clue": "A place in an elected body",
+            "answer": "seat",
+            "normalized": "seat"
           },
           {
-            "id": "7f7bdf0f-8fa5-43b4-9337-207b7a2bc04c",
-            "clue": "Currency code for the Eritrean nakfa",
-            "answer": "ern",
-            "normalized": "ern"
+            "id": "1d1a1351-9cd4-4431-8436-041e578e6236",
+            "clue": "All-terrain vehicles that can be Grand Cherokee",
+            "answer": "jeeps",
+            "normalized": "jeeps"
           },
           {
-            "id": "8a9ecae8-3976-4a07-813e-a0b2bb3689d2",
-            "clue": "__ and span, neat and tidy",
-            "answer": "spick",
-            "normalized": "spick"
+            "id": "74c1e4ca-a701-469a-94fd-7c159505eb90",
+            "clue": "Lennox who sang in the Eurythmics",
+            "answer": "annie",
+            "normalized": "annie"
           },
           {
-            "id": "d80a978d-6776-402c-9401-40099c78e28f",
-            "clue": "Crazy",
-            "answer": "insane",
-            "normalized": "insane"
+            "id": "ee6970a7-8438-43ee-82e4-d9ca91fb9800",
+            "clue": "A Muslim hajj leads a follower to this city",
+            "answer": "mecca",
+            "normalized": "mecca"
           },
           {
-            "id": "8b8d70b3-9733-4c90-9cb3-1ed8ff10e3ed",
-            "clue": "Thing that helps something seem less hostile",
-            "answer": "abater",
-            "normalized": "abater"
+            "id": "87bb02bd-f1b6-449e-8248-10e80ebd8bde",
+            "clue": "Deep Brain Stimulation, in short",
+            "answer": "dbs",
+            "normalized": "dbs"
           },
           {
-            "id": "330d661f-56db-4226-9c6a-bad6818ef174",
-            "clue": "Spicy gravy served with Hyderabadi Biryani",
-            "answer": "salan",
-            "normalized": "salan"
-          },
-          {
-            "id": "2bf55727-ba96-42e8-8379-2a4be3fab01c",
-            "clue": "Ungentlemanly scoundrel",
-            "answer": "cad",
-            "normalized": "cad"
+            "id": "f2079a52-8722-4032-963f-d104a936f61d",
+            "clue": "A Rajasthani Puppetry performer's community",
+            "answer": "bhat",
+            "normalized": "bhat"
           }
         ],
-        "track": "PC|LenCinY2026M12D4F0V000"
+        "track": "PC|LenCinY2026M12D5F0V000"
       },
       "mid": {
-        "puzzleId": "63ee7f3c-68b7-4193-a471-f9b2e11a8491",
+        "puzzleId": "22ffa100-bbd4-4e4a-ab03-6ef98a5a4d57",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "afd08fef-ad31-41f0-8d0d-b941f2e9a04c",
-            "clue": "Core component of medicines made by Dr. Reddy's",
-            "answer": "api",
-            "normalized": "api"
+            "id": "f3027d62-5c13-4b01-b53b-8b244bdcb341",
+            "clue": "Stoker, creator of Gothic horror novel Dracula",
+            "answer": "bram",
+            "normalized": "bram"
           },
           {
-            "id": "5b728ecf-c4bb-4c23-b451-0c877cb00ae5",
-            "clue": "Desires and craves",
-            "answer": "wants",
-            "normalized": "wants"
+            "id": "f49305c7-a491-4ea5-b8d3-bbf93bfa6805",
+            "clue": "Main ingredient for a classic Upma",
+            "answer": "rava",
+            "normalized": "rava"
           },
           {
-            "id": "39340d33-984d-4403-b2ce-31806406404a",
-            "clue": "Large tent used for outdoor hospitality events",
-            "answer": "marquee",
-            "normalized": "marquee"
+            "id": "4ff12eb7-81de-405e-92d9-d72eaa0830d0",
+            "clue": "Stadiums hosting pop stars or Roman gladiators",
+            "answer": "arenas",
+            "normalized": "arenas"
           },
           {
-            "id": "c499a5b5-4c85-4d1c-af0b-26519bef6f92",
-            "clue": "Stirred, awoken from sleep",
-            "answer": "aroused",
-            "normalized": "aroused"
+            "id": "d5e00ba8-42bd-415b-9342-36a41a52f80b",
+            "clue": "Person who hides when they can't pay the landlord",
+            "answer": "tenant",
+            "normalized": "tenant"
           },
           {
-            "id": "89da0ef1-d782-4ff8-b46a-d20466d3c35e",
-            "clue": "People who are dependent on a substance",
-            "answer": "addicts",
-            "normalized": "addicts"
+            "id": "74ec868e-dc78-4b1b-a209-91980465dc6d",
+            "clue": "Stares angrily",
+            "answer": "glares",
+            "normalized": "glares"
           },
           {
-            "id": "2e11ddc2-6fee-40ac-a7ce-176ed797fa30",
-            "clue": "Dark-skinned grape also called Shiraz",
-            "answer": "syrah",
-            "normalized": "syrah"
+            "id": "e9f60dd0-99c7-4d20-a8d6-a9fb0a677ddd",
+            "clue": "Ocean Eyes singer Billie",
+            "answer": "eilish",
+            "normalized": "eilish"
           },
           {
-            "id": "be336325-5fd0-4f48-b92e-b0709729eb8c",
-            "clue": "East-northeast for short",
-            "answer": "ene",
-            "normalized": "ene"
+            "id": "0d29cdc2-7f41-43e3-8e9b-d6745a343308",
+            "clue": "Chinese smartphone with Reno and Find models",
+            "answer": "oppo",
+            "normalized": "oppo"
           },
           {
-            "id": "df5e9d95-dc32-414f-ad27-d847f1e466d4",
-            "clue": "Trophies or certificates acknowledging achievement",
-            "answer": "awards",
-            "normalized": "awards"
+            "id": "b63203e8-a0ff-43ab-b888-5366e9fceaad",
+            "clue": "A dapper, polite man",
+            "answer": "gent",
+            "normalized": "gent"
           },
           {
-            "id": "05181f86-afb7-4175-a6dd-16634704c367",
-            "clue": "Satire, like most Weird Al songs",
-            "answer": "parody",
-            "normalized": "parody"
+            "id": "530433e9-ba1c-480a-9af4-6d9e49d9b8a1",
+            "clue": "Spoiled, badly behaved child",
+            "answer": "brat",
+            "normalized": "brat"
           },
           {
-            "id": "db49ec7e-1464-44f4-aae4-e6a0e1880bd8",
-            "clue": "To ask for or request information",
-            "answer": "inquire",
-            "normalized": "inquire"
+            "id": "6ab4e4db-c092-42b5-9f30-5e3021b3e8cf",
+            "clue": "Few and far between, scarce",
+            "answer": "rare",
+            "normalized": "rare"
           },
           {
-            "id": "96be7e53-9dfa-43bf-a8e2-eefed26c721f",
-            "clue": "A classical column type named after Italian region",
-            "answer": "tuscan",
-            "normalized": "tuscan"
+            "id": "d475d21a-0bda-468d-b775-fce7945359c5",
+            "clue": "Harm someone who has wronged you",
+            "answer": "avenge",
+            "normalized": "avenge"
           },
           {
-            "id": "396c100b-fa4b-4d4a-b136-be2fe7794fff",
-            "clue": "Bubble, boil up",
-            "answer": "seethe",
-            "normalized": "seethe"
+            "id": "fc71275f-95c0-4c75-83db-bbc216817c9e",
+            "clue": "Popular adventure destination in Himachal Pradesh",
+            "answer": "manali",
+            "normalized": "manali"
           },
           {
-            "id": "a6f72b8c-abab-4212-9e47-3d77d5fca971",
-            "clue": "We don't usually say 'mom', we say ____",
-            "answer": "maa",
-            "normalized": "maa"
+            "id": "d69865ef-3967-43e8-9d33-ba81400a41cf",
+            "clue": "Opposite of digital, as with a clock or watch",
+            "answer": "analog",
+            "normalized": "analog"
           },
           {
-            "id": "1605c67e-1890-4d09-8e98-310c6023ad2c",
-            "clue": "Actors Begley and Begley Jr.",
-            "answer": "eds",
-            "normalized": "eds"
+            "id": "58aca681-072d-42ed-ac91-7486d55f27e6",
+            "clue": "Tiger equivalent to a human fingerprint",
+            "answer": "stripe",
+            "normalized": "stripe"
+          },
+          {
+            "id": "0f62acd3-47e3-414b-8b44-31b9c103a4fa",
+            "clue": "\"Serving sports fans. Anytime. Anywhere.\"",
+            "answer": "espn",
+            "normalized": "espn"
+          },
+          {
+            "id": "8e3e7418-3f23-4b2e-ab9c-f72da417f310",
+            "clue": "A throw of a basketball in a net",
+            "answer": "shot",
+            "normalized": "shot"
           }
         ],
-        "track": "PC|LenCinY2026M12D4F1V000"
+        "track": "PC|LenCinY2026M12D5F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394405,21 +394417,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "6kekVW7QNptOr0If1yEG4v/mA+3peI9XnN5Dj32V5vhC1erVCWrBYoi2fAjvPlO3Ub/0duZGRDXkxjDgVVu6g/+h1D/A3xzpwHWPZX9vjj0cilS81ro8A5BzuT3f3QsM+LxftiM5OyDX3TZ7cYNQGqutbe4aEtrGqbuFMoUhTCZG14nDpkaTPNjS6Pyc+nr62ZNqXsr8XpiZN/C1wfI7rR9p1w7fyo89NxsuhiCdyF3vA8Cbh0ZjWte20swkXwR+dgrnAP5Xy5J3Q5Ik/XD3dF9AO4uBQXb85IXejRpOggs="
+        "vNKYIpy4KlCXKOkgGcMKdtyf1fxog11mGiPyROoB1nTL0PMDI8T1E87n/Y5w/BVK9ox68P/4YGPl1jWgesNf5RhLAYFQZJDEthxm5EySO/z8KDcbxXpN8lHWm9gzvQ82+qiaY4K9fZibR8EckbTY0NehHKQui4YwAmxPp8z3kCyWmNIJsfXHNUgpqsbV2ZKnsPdd1cpuRCLlRQwAC6tYN1lw/AQuq7IwZ+G17cxkLBPoEUQ9LydbKC084aJsuRZrpExxTUerrAB5K+k17PjFAe1zbDSwBfleJeT8lyNXubU="
       ]
     },
     "decrypted": {
-      "Id": "4ab46840-4974-4f24-b4f9-59f4d28fe5a7",
-      "Date": "2026-12-04T00:00:00Z",
+      "Id": "eb5cdd2c-83cb-4ad7-b459-2682407786b5",
+      "Date": "2026-12-05T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "bumpy",
-      "NormalizedPassword": "bumpy",
+      "Password": "squat",
+      "NormalizedPassword": "squat",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-04T01:15:26.2610000+05:30",
-    "hash": "6172e3ff25788702a53bd1ad179b4d8d",
+    "dtu": "2026-12-05T06:37:44.8690000+05:30",
+    "hash": "827ef35bd3aa41fcb45800ea2f7f6eaf",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
