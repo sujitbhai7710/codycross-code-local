@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T00:21:53.284Z",
+  "generatedAt": "2026-12-07T00:27:33.433Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 6
+    "day": 7
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 10
+        "QuantidadeDeFases": 12
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -393851,391 +393851,379 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-06",
+      "key": "2026-12-07",
       "year": 2026,
       "month": 12,
-      "day": 6,
+      "day": 7,
       "small": {
-        "puzzleId": "776b47ca-05ce-4d15-b8d9-799b234ff898",
+        "puzzleId": "876156b3-d183-4dcb-bf7b-a9db163cdec1",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "8a59ce7b-922e-4b02-b5fd-72982a8302dc",
-            "clue": "Croft who stars in the Tomb Raider games",
-            "answer": "lara",
-            "normalized": "lara"
+            "id": "93d61ac3-e06b-402b-8582-628d4eceab00",
+            "clue": "Taxis",
+            "answer": "cabs",
+            "normalized": "cabs"
           },
           {
-            "id": "5818edd6-e919-4677-8fcb-7ff5039680de",
-            "clue": "__ your dirty laundry, made public your problems",
-            "answer": "aired",
-            "normalized": "aired"
+            "id": "5622f09b-25ba-4a12-b6b7-da368c508c85",
+            "clue": "First name of the woman who plays Carrie Bradshaw",
+            "answer": "sarah",
+            "normalized": "sarah"
           },
           {
-            "id": "27907daa-0f63-49d0-9d23-b8fd1d12d613",
-            "clue": "Vali's son, a brave prince in the Vanara myth",
-            "answer": "angada",
-            "normalized": "angada"
+            "id": "5899bade-2e5c-43e2-a1f1-bb9d8bff8efc",
+            "clue": "Overused and unoriginal",
+            "answer": "trite",
+            "normalized": "trite"
           },
           {
-            "id": "bb1cc067-c2b0-4e5e-a55c-3efff7d98a0d",
-            "clue": "Hot volcanic jet of water out of the earth",
-            "answer": "geyser",
-            "normalized": "geyser"
+            "id": "ef5287e4-6690-44a6-9b2a-f1bf6dc88f1d",
+            "clue": "Shakespeare's Juliet asked \"What's in __?\"",
+            "answer": "a name",
+            "normalized": "aname"
           },
           {
-            "id": "c9b47349-2aa5-40c5-b7ed-e5c8b391dc57",
-            "clue": "From one end to the other",
-            "answer": "along",
-            "normalized": "along"
+            "id": "fb4ac05c-0a4c-425d-85ae-97e9a8c8df07",
+            "clue": "__ Jarrus, main character in Star Wars Rebels",
+            "answer": "kanan",
+            "normalized": "kanan"
           },
           {
-            "id": "d2bb5197-89f2-44e5-90e9-34d6b3e724f5",
-            "clue": "Tear in two, split",
-            "answer": "rend",
-            "normalized": "rend"
+            "id": "6facbb8a-a4a5-4fac-b79d-054b54c8b4a5",
+            "clue": "One's style or energy",
+            "answer": "elan",
+            "normalized": "elan"
           },
           {
-            "id": "bebc1714-6ca9-4986-8895-e14781fdfa98",
-            "clue": "Storyline following one direct path, not straying",
-            "answer": "linear",
-            "normalized": "linear"
+            "id": "04e1e826-e490-4f70-a3a8-a209bb678738",
+            "clue": "Relating to physical need, sensual, fleshy",
+            "answer": "carnal",
+            "normalized": "carnal"
           },
           {
-            "id": "f95c953c-bc34-42c1-b1f1-7fd93cd82e2c",
-            "clue": "Diamond pattern beloved by golfers",
-            "answer": "argyle",
-            "normalized": "argyle"
+            "id": "7681b426-773e-488e-a7b7-a3b7451ffc04",
+            "clue": "First name of Thank U, Next singer",
+            "answer": "ariana",
+            "normalized": "ariana"
           },
           {
-            "id": "fc7539d5-7818-48b8-b6ff-7400f81f5391",
-            "clue": "Justification for an action; the purpose",
-            "answer": "reason",
-            "normalized": "reason"
+            "id": "ef55954b-3d33-499f-9289-164d9faab951",
+            "clue": "Fought against the Joker, the Penguin and Catwoman",
+            "answer": "batman",
+            "normalized": "batman"
           },
           {
-            "id": "9ebbe2b5-f35b-4c40-83f8-1ef3f1696679",
-            "clue": "One of a set of numbers totalled in a sum",
-            "answer": "addend",
-            "normalized": "addend"
+            "id": "338a92eb-3fae-4d3a-9799-7da74932e136",
+            "clue": "A glossy, shiny surface or reflection",
+            "answer": "sheen",
+            "normalized": "sheen"
           },
           {
-            "id": "2ee2b143-a099-4366-9c10-53d4f4a5b51d",
-            "clue": "Raj Kapoor's directorial debut film",
-            "answer": "aag",
-            "normalized": "aag"
-          },
-          {
-            "id": "21019e7a-b588-470a-ba51-abe721232063",
-            "clue": "ISO three-letter country code for Argentina",
-            "answer": "arg",
-            "normalized": "arg"
+            "id": "fdeb1a95-64bf-4d0c-af69-571966297194",
+            "clue": "Personal interest or investment in something",
+            "answer": "stake",
+            "normalized": "stake"
           }
         ],
-        "track": "PC|LenCinY2026M12D6F0V000"
+        "track": "PC|LenCinY2026M12D7F0V000"
       },
       "mid": {
-        "puzzleId": "dd8ea1fe-9c02-440c-8531-01922d26c80f",
+        "puzzleId": "2b2a4880-15fc-4bfd-bacd-bfa4a49d98ef",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "ab894ffb-22b0-41e9-8d3f-0bdd0a380625",
-            "clue": "Lhasa __, Tibetan dog breed",
-            "answer": "apso",
-            "normalized": "apso"
+            "id": "4aef22d4-2992-4f49-91f8-6889357af1b0",
+            "clue": "Short for association",
+            "answer": "assn",
+            "normalized": "assn"
           },
           {
-            "id": "8874bbad-ddda-461f-bf95-3e61fd64b3dd",
-            "clue": "Tested, tasted, tried out",
-            "answer": "sampled",
-            "normalized": "sampled"
+            "id": "eb53370e-a90f-4a89-9566-14064ee77b3f",
+            "clue": "Choppy kitchen gadget",
+            "answer": "dicer",
+            "normalized": "dicer"
           },
           {
-            "id": "b4330ae1-617a-41b0-8831-884a7a105a50",
-            "clue": "Capital and largest city of Eswatini (Swaziland)",
-            "answer": "mbabane",
-            "normalized": "mbabane"
+            "id": "e5656c48-6bbd-44d1-ba7c-584d5a5937ea",
+            "clue": "Spice mix for Paneer Tikka marinade",
+            "answer": "masala",
+            "normalized": "masala"
           },
           {
-            "id": "1309b30c-5d05-4fad-9ca0-84a6ff8cfa98",
-            "clue": "Three-letter code for the Angolan kwanza",
-            "answer": "aoa",
-            "normalized": "aoa"
+            "id": "1f5b4ae2-cda2-4142-8dbf-4587b99a73d1",
+            "clue": "Prestigious engineering institute in Guwahati",
+            "answer": "iit",
+            "normalized": "iit"
           },
           {
-            "id": "e44373fd-2197-472a-b470-52572f9dc909",
-            "clue": "A prefix that means \"on this side of\"",
-            "answer": "cis",
-            "normalized": "cis"
+            "id": "d68bf4b5-84f1-4cd5-b278-e075aa5bc07b",
+            "clue": "US sporting goods store with initials for name",
+            "answer": "rei",
+            "normalized": "rei"
           },
           {
-            "id": "dfd5c72b-8e14-49c4-9e8c-8be1bbe56fe8",
-            "clue": "Needles used with thick embroidery yarn",
-            "answer": "crewels",
-            "normalized": "crewels"
+            "id": "c844fcf6-e3a7-4cfd-8499-667b98c012c3",
+            "clue": "Scaly plates on a tortoise's shell",
+            "answer": "scutes",
+            "normalized": "scutes"
           },
           {
-            "id": "84157dd2-f6ff-49bb-b455-1a4df568234c",
-            "clue": "Branch of the Arctic Ocean north of Siberia",
-            "answer": "kara sea",
-            "normalized": "karasea"
+            "id": "9bf3d615-fc89-4d75-bdc3-0eb0684b55e6",
+            "clue": "Female horses",
+            "answer": "mares",
+            "normalized": "mares"
           },
           {
-            "id": "1c7759d0-1fcd-4841-892b-60513a44fd1b",
-            "clue": "Narrow opening, crack",
-            "answer": "slit",
-            "normalized": "slit"
+            "id": "991c7c00-c08c-4e06-8bff-5a8961e28450",
+            "clue": "Carpet style popular in the seventies",
+            "answer": "shag",
+            "normalized": "shag"
           },
           {
-            "id": "540b18fd-8682-464a-b15f-6aca1af3ec3c",
-            "clue": "All-points bulletin",
-            "answer": "apb",
-            "normalized": "apb"
+            "id": "141aa4e7-42c7-42c6-9b3b-de0bf332572f",
+            "clue": "Three-toed sloths",
+            "answer": "ais",
+            "normalized": "ais"
           },
           {
-            "id": "1214379d-58b3-4d3f-8f90-05b45df0d26c",
-            "clue": "Locations",
-            "answer": "places",
-            "normalized": "places"
+            "id": "79a78bb9-528b-451f-a1bb-94533510274b",
+            "clue": "Frightens, shocks",
+            "answer": "scares",
+            "normalized": "scares"
           },
           {
-            "id": "50bb8ef3-becd-41ae-a64b-b4ad05b76735",
-            "clue": "Confused, forgetful, disorientated, elderly",
-            "answer": "senile",
-            "normalized": "senile"
+            "id": "9b490e33-b941-403b-980c-9cb30c67319a",
+            "clue": "Yugoslavian-born US tennis player Monica",
+            "answer": "seles",
+            "normalized": "seles"
           },
           {
-            "id": "d5df010c-cda3-4e4b-9b9d-e0caa515cc70",
-            "clue": "Novel by Frederick Forsyth, The __ File",
-            "answer": "odessa",
-            "normalized": "odessa"
+            "id": "f1702cf9-07ac-44c3-b41c-6d165fe75c54",
+            "clue": "Body that runs the National Shooting Championship",
+            "answer": "nrai",
+            "normalized": "nrai"
           },
           {
-            "id": "f9317305-4374-4bf9-ad42-ede7999e3646",
-            "clue": "Sharp slaps",
-            "answer": "smacks",
-            "normalized": "smacks"
+            "id": "0d52b564-bf2e-4b41-923d-ac347f8884cc",
+            "clue": "Flower offered to Lord Shiva on Maha Shivaratri",
+            "answer": "datura",
+            "normalized": "datura"
           },
           {
-            "id": "f0b989fe-9036-425d-9523-d27418274abd",
-            "clue": "Placed away from or opposite to the mouth",
-            "answer": "aboral",
-            "normalized": "aboral"
+            "id": "ad224f0e-17ed-462b-b96f-fe1bf2cba90e",
+            "clue": "Prophet of Judaism from the town of Moresheth",
+            "answer": "micah",
+            "normalized": "micah"
           },
           {
-            "id": "24a4101d-1b59-4ac1-9211-0c26e76c994e",
-            "clue": "A very popular Euphoria song about mothers",
-            "answer": "maaeri",
-            "normalized": "maaeri"
+            "id": "c8f0fa57-71e8-4706-9da1-ac43257a2ece",
+            "clue": "Word ending for ideologies, political beliefs",
+            "answer": "isms",
+            "normalized": "isms"
           },
           {
-            "id": "592227c9-7f2b-4c9d-8a2f-67e9a639b0dd",
-            "clue": "Angkor __, Cambodia temple complex",
-            "answer": "wat",
-            "normalized": "wat"
+            "id": "401f4bbd-230f-41d8-9cff-89b9c033d55e",
+            "clue": "A sheep that's two years old",
+            "answer": "teg",
+            "normalized": "teg"
           }
         ],
-        "track": "PC|LenCinY2026M12D6F1V000"
+        "track": "PC|LenCinY2026M12D7F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-06",
+      "key": "2026-12-07",
       "year": 2026,
       "month": 12,
-      "day": 6,
+      "day": 7,
       "small": {
-        "puzzleId": "776b47ca-05ce-4d15-b8d9-799b234ff898",
+        "puzzleId": "876156b3-d183-4dcb-bf7b-a9db163cdec1",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "8a59ce7b-922e-4b02-b5fd-72982a8302dc",
-            "clue": "Croft who stars in the Tomb Raider games",
-            "answer": "lara",
-            "normalized": "lara"
+            "id": "93d61ac3-e06b-402b-8582-628d4eceab00",
+            "clue": "Taxis",
+            "answer": "cabs",
+            "normalized": "cabs"
           },
           {
-            "id": "5818edd6-e919-4677-8fcb-7ff5039680de",
-            "clue": "__ your dirty laundry, made public your problems",
-            "answer": "aired",
-            "normalized": "aired"
+            "id": "5622f09b-25ba-4a12-b6b7-da368c508c85",
+            "clue": "First name of the woman who plays Carrie Bradshaw",
+            "answer": "sarah",
+            "normalized": "sarah"
           },
           {
-            "id": "27907daa-0f63-49d0-9d23-b8fd1d12d613",
-            "clue": "Vali's son, a brave prince in the Vanara myth",
-            "answer": "angada",
-            "normalized": "angada"
+            "id": "5899bade-2e5c-43e2-a1f1-bb9d8bff8efc",
+            "clue": "Overused and unoriginal",
+            "answer": "trite",
+            "normalized": "trite"
           },
           {
-            "id": "bb1cc067-c2b0-4e5e-a55c-3efff7d98a0d",
-            "clue": "Hot volcanic jet of water out of the earth",
-            "answer": "geyser",
-            "normalized": "geyser"
+            "id": "ef5287e4-6690-44a6-9b2a-f1bf6dc88f1d",
+            "clue": "Shakespeare's Juliet asked \"What's in __?\"",
+            "answer": "a name",
+            "normalized": "aname"
           },
           {
-            "id": "c9b47349-2aa5-40c5-b7ed-e5c8b391dc57",
-            "clue": "From one end to the other",
-            "answer": "along",
-            "normalized": "along"
+            "id": "fb4ac05c-0a4c-425d-85ae-97e9a8c8df07",
+            "clue": "__ Jarrus, main character in Star Wars Rebels",
+            "answer": "kanan",
+            "normalized": "kanan"
           },
           {
-            "id": "d2bb5197-89f2-44e5-90e9-34d6b3e724f5",
-            "clue": "Tear in two, split",
-            "answer": "rend",
-            "normalized": "rend"
+            "id": "6facbb8a-a4a5-4fac-b79d-054b54c8b4a5",
+            "clue": "One's style or energy",
+            "answer": "elan",
+            "normalized": "elan"
           },
           {
-            "id": "bebc1714-6ca9-4986-8895-e14781fdfa98",
-            "clue": "Storyline following one direct path, not straying",
-            "answer": "linear",
-            "normalized": "linear"
+            "id": "04e1e826-e490-4f70-a3a8-a209bb678738",
+            "clue": "Relating to physical need, sensual, fleshy",
+            "answer": "carnal",
+            "normalized": "carnal"
           },
           {
-            "id": "f95c953c-bc34-42c1-b1f1-7fd93cd82e2c",
-            "clue": "Diamond pattern beloved by golfers",
-            "answer": "argyle",
-            "normalized": "argyle"
+            "id": "7681b426-773e-488e-a7b7-a3b7451ffc04",
+            "clue": "First name of Thank U, Next singer",
+            "answer": "ariana",
+            "normalized": "ariana"
           },
           {
-            "id": "fc7539d5-7818-48b8-b6ff-7400f81f5391",
-            "clue": "Justification for an action; the purpose",
-            "answer": "reason",
-            "normalized": "reason"
+            "id": "ef55954b-3d33-499f-9289-164d9faab951",
+            "clue": "Fought against the Joker, the Penguin and Catwoman",
+            "answer": "batman",
+            "normalized": "batman"
           },
           {
-            "id": "9ebbe2b5-f35b-4c40-83f8-1ef3f1696679",
-            "clue": "One of a set of numbers totalled in a sum",
-            "answer": "addend",
-            "normalized": "addend"
+            "id": "338a92eb-3fae-4d3a-9799-7da74932e136",
+            "clue": "A glossy, shiny surface or reflection",
+            "answer": "sheen",
+            "normalized": "sheen"
           },
           {
-            "id": "2ee2b143-a099-4366-9c10-53d4f4a5b51d",
-            "clue": "Raj Kapoor's directorial debut film",
-            "answer": "aag",
-            "normalized": "aag"
-          },
-          {
-            "id": "21019e7a-b588-470a-ba51-abe721232063",
-            "clue": "ISO three-letter country code for Argentina",
-            "answer": "arg",
-            "normalized": "arg"
+            "id": "fdeb1a95-64bf-4d0c-af69-571966297194",
+            "clue": "Personal interest or investment in something",
+            "answer": "stake",
+            "normalized": "stake"
           }
         ],
-        "track": "PC|LenCinY2026M12D6F0V000"
+        "track": "PC|LenCinY2026M12D7F0V000"
       },
       "mid": {
-        "puzzleId": "dd8ea1fe-9c02-440c-8531-01922d26c80f",
+        "puzzleId": "2b2a4880-15fc-4bfd-bacd-bfa4a49d98ef",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "ab894ffb-22b0-41e9-8d3f-0bdd0a380625",
-            "clue": "Lhasa __, Tibetan dog breed",
-            "answer": "apso",
-            "normalized": "apso"
+            "id": "4aef22d4-2992-4f49-91f8-6889357af1b0",
+            "clue": "Short for association",
+            "answer": "assn",
+            "normalized": "assn"
           },
           {
-            "id": "8874bbad-ddda-461f-bf95-3e61fd64b3dd",
-            "clue": "Tested, tasted, tried out",
-            "answer": "sampled",
-            "normalized": "sampled"
+            "id": "eb53370e-a90f-4a89-9566-14064ee77b3f",
+            "clue": "Choppy kitchen gadget",
+            "answer": "dicer",
+            "normalized": "dicer"
           },
           {
-            "id": "b4330ae1-617a-41b0-8831-884a7a105a50",
-            "clue": "Capital and largest city of Eswatini (Swaziland)",
-            "answer": "mbabane",
-            "normalized": "mbabane"
+            "id": "e5656c48-6bbd-44d1-ba7c-584d5a5937ea",
+            "clue": "Spice mix for Paneer Tikka marinade",
+            "answer": "masala",
+            "normalized": "masala"
           },
           {
-            "id": "1309b30c-5d05-4fad-9ca0-84a6ff8cfa98",
-            "clue": "Three-letter code for the Angolan kwanza",
-            "answer": "aoa",
-            "normalized": "aoa"
+            "id": "1f5b4ae2-cda2-4142-8dbf-4587b99a73d1",
+            "clue": "Prestigious engineering institute in Guwahati",
+            "answer": "iit",
+            "normalized": "iit"
           },
           {
-            "id": "e44373fd-2197-472a-b470-52572f9dc909",
-            "clue": "A prefix that means \"on this side of\"",
-            "answer": "cis",
-            "normalized": "cis"
+            "id": "d68bf4b5-84f1-4cd5-b278-e075aa5bc07b",
+            "clue": "US sporting goods store with initials for name",
+            "answer": "rei",
+            "normalized": "rei"
           },
           {
-            "id": "dfd5c72b-8e14-49c4-9e8c-8be1bbe56fe8",
-            "clue": "Needles used with thick embroidery yarn",
-            "answer": "crewels",
-            "normalized": "crewels"
+            "id": "c844fcf6-e3a7-4cfd-8499-667b98c012c3",
+            "clue": "Scaly plates on a tortoise's shell",
+            "answer": "scutes",
+            "normalized": "scutes"
           },
           {
-            "id": "84157dd2-f6ff-49bb-b455-1a4df568234c",
-            "clue": "Branch of the Arctic Ocean north of Siberia",
-            "answer": "kara sea",
-            "normalized": "karasea"
+            "id": "9bf3d615-fc89-4d75-bdc3-0eb0684b55e6",
+            "clue": "Female horses",
+            "answer": "mares",
+            "normalized": "mares"
           },
           {
-            "id": "1c7759d0-1fcd-4841-892b-60513a44fd1b",
-            "clue": "Narrow opening, crack",
-            "answer": "slit",
-            "normalized": "slit"
+            "id": "991c7c00-c08c-4e06-8bff-5a8961e28450",
+            "clue": "Carpet style popular in the seventies",
+            "answer": "shag",
+            "normalized": "shag"
           },
           {
-            "id": "540b18fd-8682-464a-b15f-6aca1af3ec3c",
-            "clue": "All-points bulletin",
-            "answer": "apb",
-            "normalized": "apb"
+            "id": "141aa4e7-42c7-42c6-9b3b-de0bf332572f",
+            "clue": "Three-toed sloths",
+            "answer": "ais",
+            "normalized": "ais"
           },
           {
-            "id": "1214379d-58b3-4d3f-8f90-05b45df0d26c",
-            "clue": "Locations",
-            "answer": "places",
-            "normalized": "places"
+            "id": "79a78bb9-528b-451f-a1bb-94533510274b",
+            "clue": "Frightens, shocks",
+            "answer": "scares",
+            "normalized": "scares"
           },
           {
-            "id": "50bb8ef3-becd-41ae-a64b-b4ad05b76735",
-            "clue": "Confused, forgetful, disorientated, elderly",
-            "answer": "senile",
-            "normalized": "senile"
+            "id": "9b490e33-b941-403b-980c-9cb30c67319a",
+            "clue": "Yugoslavian-born US tennis player Monica",
+            "answer": "seles",
+            "normalized": "seles"
           },
           {
-            "id": "d5df010c-cda3-4e4b-9b9d-e0caa515cc70",
-            "clue": "Novel by Frederick Forsyth, The __ File",
-            "answer": "odessa",
-            "normalized": "odessa"
+            "id": "f1702cf9-07ac-44c3-b41c-6d165fe75c54",
+            "clue": "Body that runs the National Shooting Championship",
+            "answer": "nrai",
+            "normalized": "nrai"
           },
           {
-            "id": "f9317305-4374-4bf9-ad42-ede7999e3646",
-            "clue": "Sharp slaps",
-            "answer": "smacks",
-            "normalized": "smacks"
+            "id": "0d52b564-bf2e-4b41-923d-ac347f8884cc",
+            "clue": "Flower offered to Lord Shiva on Maha Shivaratri",
+            "answer": "datura",
+            "normalized": "datura"
           },
           {
-            "id": "f0b989fe-9036-425d-9523-d27418274abd",
-            "clue": "Placed away from or opposite to the mouth",
-            "answer": "aboral",
-            "normalized": "aboral"
+            "id": "ad224f0e-17ed-462b-b96f-fe1bf2cba90e",
+            "clue": "Prophet of Judaism from the town of Moresheth",
+            "answer": "micah",
+            "normalized": "micah"
           },
           {
-            "id": "24a4101d-1b59-4ac1-9211-0c26e76c994e",
-            "clue": "A very popular Euphoria song about mothers",
-            "answer": "maaeri",
-            "normalized": "maaeri"
+            "id": "c8f0fa57-71e8-4706-9da1-ac43257a2ece",
+            "clue": "Word ending for ideologies, political beliefs",
+            "answer": "isms",
+            "normalized": "isms"
           },
           {
-            "id": "592227c9-7f2b-4c9d-8a2f-67e9a639b0dd",
-            "clue": "Angkor __, Cambodia temple complex",
-            "answer": "wat",
-            "normalized": "wat"
+            "id": "401f4bbd-230f-41d8-9cff-89b9c033d55e",
+            "clue": "A sheep that's two years old",
+            "answer": "teg",
+            "normalized": "teg"
           }
         ],
-        "track": "PC|LenCinY2026M12D6F1V000"
+        "track": "PC|LenCinY2026M12D7F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394441,21 +394429,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "aWieRJegcN4pR9jBFnm0FCGLKFRJY3Xb75ZMVZaECx/HJuql/IR4PMVMzVUJE+TaOaYURDuHwX20NoECZxCOTDZH1Mn8ADH0URhgiG0qcaEy/zSTKbV1dV3f6zjcuxA3Qo2FhEmCv8pl8fkwIRakH2s/c9tQSbOQ/mXiSKuTVD6AAH6Z/vE8uibwakMINVBUPaA5gkrL84ssZ7yUob/L4F/y6q5qYeqRlPSYVzG7K1eRXNu+QOYaUx+FFLrTFiWQLhNmXgMDpOns3eprWxLMeqXuymT5k9mqBHn/ck+1teg="
+        "E3B3D7BRlTJ+S3IbE3yotO5U6VmsnBArGiASAIcM22juW+btVovpwrn4qZOeGJcCUdhC8DGYMQ/WuU6xHitemPAMBE4WQCrXKROR0AwFIuaVdJdGn5X4Dk+V4dFz2qOu3TUbFck7oQGII4pnSKHw9eOGfol7pgcJz7u5mOQFrk6XGRaVIVo+YMTYFzQhjj/q63bSgRx9g4vOqv9c0LCBSlGoCPE7MpRIIW/r8isjSIk1u9G43KzjmSpMF6XvO52wVkDIPf0M4OEmc5t3ymG9lmyG1KRxJ5dl3iLIIDM1d7w="
       ]
     },
     "decrypted": {
-      "Id": "9bda42bb-05e7-4dfe-a3d6-a9fdd1e52b74",
-      "Date": "2026-12-06T00:00:00Z",
+      "Id": "cbb123ac-93d2-4562-8e65-5b62e72547f9",
+      "Date": "2026-12-07T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "learn",
-      "NormalizedPassword": "learn",
+      "Password": "agile",
+      "NormalizedPassword": "agile",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-06T05:51:53.2840000+05:30",
-    "hash": "3df01c5bae0cac798a8ebfe3a235ee9b",
+    "dtu": "2026-12-07T05:57:33.4330000+05:30",
+    "hash": "5e16bc370e243053795637626a620392",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
