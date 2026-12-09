@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T06:09:38.597Z",
+  "generatedAt": "2026-12-09T03:49:59.523Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 8
+    "day": 9
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 14
+        "QuantidadeDeFases": 16
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -125179,7 +125179,7 @@
             },
             {
               "id": "00b4670a-e9df-430e-a008-ae91398a5634",
-              "clue": "Computer file with important user information",
+              "clue": "Computer file with important information for use",
               "answer": "read me",
               "normalized": "readme"
             }
@@ -330081,7 +330081,7 @@
           "answers": [
             {
               "id": "cfe29681-0aad-48a0-bbfd-39b12fc192c9",
-              "clue": "Fictional characters Witwicky, Wheat, or Malone",
+              "clue": "Fictional characters Witwicky, Wheat and Malone",
               "answer": "sam",
               "normalized": "sam"
             },
@@ -393851,403 +393851,367 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-08",
+      "key": "2026-12-09",
       "year": 2026,
       "month": 12,
-      "day": 8,
+      "day": 9,
       "small": {
-        "puzzleId": "1e04df46-6d23-499a-97a1-b6b77c0ad593",
+        "puzzleId": "9dbe58f4-2ca1-485b-8338-9c93adb0ed34",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "86d77e33-2091-40fe-bf47-605c03bdfff0",
-            "clue": "Dry crust over a wound",
-            "answer": "scab",
-            "normalized": "scab"
+            "id": "000c5a1f-7eb2-4210-bb77-e6c7faa9022f",
+            "clue": "Convulsion, twitch",
+            "answer": "spasm",
+            "normalized": "spasm"
           },
           {
-            "id": "15dc7bfb-a68c-4e8a-8972-93db5a3da08a",
-            "clue": "2021 Grammy-winning album by Jon Batiste",
-            "answer": "we are",
-            "normalized": "weare"
+            "id": "99a0c0ff-e265-4757-a76a-570eb124506c",
+            "clue": "Animal having the highest ranking in a hierarchy",
+            "answer": "alpha",
+            "normalized": "alpha"
           },
           {
-            "id": "8706b71f-1354-4295-85d3-b8b1933928e2",
-            "clue": "The point where converging lines or edges meet",
-            "answer": "corner",
-            "normalized": "corner"
+            "id": "63970f2d-b5ca-4ead-9b79-219b4e797853",
+            "clue": "Bihu that marks the Assamese New Year",
+            "answer": "bohag",
+            "normalized": "bohag"
           },
           {
-            "id": "4bade8bf-9aed-4226-8a1c-52b42460513e",
-            "clue": "Caring very deeply, like for a spouse or child",
-            "answer": "loving",
-            "normalized": "loving"
+            "id": "f5a6a38b-53d7-4d20-ab81-6be5a1f48f6a",
+            "clue": "Become bored with",
+            "answer": "tire",
+            "normalized": "tire"
           },
           {
-            "id": "fdf7a1a2-d2a2-4d68-99fa-80a0f794fd62",
-            "clue": "Sports brand slogan in 2011, __ is all in",
-            "answer": "adidas",
-            "normalized": "adidas"
+            "id": "ea2df107-5415-4ffe-8d76-9d78e043cce4",
+            "clue": "Desmond, for short",
+            "answer": "des",
+            "normalized": "des"
           },
           {
-            "id": "6ee4d10a-2885-4a18-a4cd-29a0c33bdb11",
-            "clue": "WWE wrestler and actor John",
-            "answer": "cena",
-            "normalized": "cena"
+            "id": "da934134-5409-44f7-9f5c-f399b2251b70",
+            "clue": "Acronym for soprano alto baritone",
+            "answer": "sab",
+            "normalized": "sab"
           },
           {
-            "id": "38a40eaf-dae1-4c86-a6cc-acfcb75db3b2",
-            "clue": "Joint between thigh bone and shin bone",
-            "answer": "knee",
-            "normalized": "knee"
+            "id": "65ca8075-4b88-42bc-9cc4-3a2aba92f1c4",
+            "clue": "Storyline of a book or movie",
+            "answer": "plot",
+            "normalized": "plot"
           },
           {
-            "id": "708cc46f-7211-4f90-a4a3-372248a8e842",
-            "clue": "First Pokemon Snivy evolves into",
-            "answer": "servine",
-            "normalized": "servine"
+            "id": "ed662d0a-78c2-4f35-926a-3bfce393f70c",
+            "clue": "Insect that sucks sap from plants",
+            "answer": "aphid",
+            "normalized": "aphid"
           },
           {
-            "id": "6cbaf649-a490-4ff0-8445-d381a788bdce",
-            "clue": "The Latin name of the dog family",
-            "answer": "canidae",
-            "normalized": "canidae"
+            "id": "68bac5ce-da1e-4b9a-b2ee-01b642091707",
+            "clue": "A percentage of a company; to divide something",
+            "answer": "share",
+            "normalized": "share"
           },
           {
-            "id": "8f93afbe-a028-4021-bb2f-3f19b05dc786",
-            "clue": "Gladiators' performance ring",
-            "answer": "arena",
-            "normalized": "arena"
-          },
-          {
-            "id": "f5154274-2fad-4c0b-a831-ea34379ad50d",
-            "clue": "Short word for floating ice pieces in the sea",
-            "answer": "bergs",
-            "normalized": "bergs"
-          },
-          {
-            "id": "7267b44f-4f04-47a0-8cb7-040f888dfa2c",
-            "clue": "Pinocchio, 1940 film about a __ puppet",
-            "answer": "wooden",
-            "normalized": "wooden"
-          },
-          {
-            "id": "40cc06ca-c83f-448f-b7b6-da391f8c1f16",
-            "clue": "Sharp sound or series of sounds",
-            "answer": "clack",
-            "normalized": "clack"
+            "id": "5c64e45a-4a99-42f8-b1a3-6c0a6e19f961",
+            "clue": "Sorcerers, wizards",
+            "answer": "mages",
+            "normalized": "mages"
           }
         ],
-        "track": "PC|LenCinY2026M12D8F0V000"
+        "track": "PC|LenCinY2026M12D9F0V000"
       },
       "mid": {
-        "puzzleId": "33367c7c-a444-432b-92e9-52178c2c3e9c",
+        "puzzleId": "fd278a4e-c76c-4420-a722-ccdbf625b181",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "94d2d1ad-7669-4e0d-bc2c-c04e44aeb456",
-            "clue": "Drinks like coffee or tea in a cold form",
-            "answer": "iced",
-            "normalized": "iced"
+            "id": "8a7f2c30-6207-4a27-b2cd-69ee965b541f",
+            "clue": "First name of singers Levine and Lambert",
+            "answer": "adam",
+            "normalized": "adam"
           },
           {
-            "id": "6fe8314a-efa5-4da2-b4e4-0428fddaf525",
-            "clue": "Ancient university in Bihar",
-            "answer": "nalanda",
-            "normalized": "nalanda"
+            "id": "81382dad-f32f-4cac-b7e9-31045c3ab828",
+            "clue": "Mother of Heracles in Greek myth",
+            "answer": "alcmene",
+            "normalized": "alcmene"
           },
           {
-            "id": "2e371c29-3656-4a2f-a7ae-250bd73c3601",
-            "clue": "Men who woo women, as in Jane Austen's stories",
-            "answer": "suitors",
-            "normalized": "suitors"
+            "id": "288cbcce-1a6b-47cf-b295-a246c89e499f",
+            "clue": "Impedance-inverting electronic circuit",
+            "answer": "gyrator",
+            "normalized": "gyrator"
           },
           {
-            "id": "67b62003-81f5-4433-ab9a-c0b1145ba0ce",
-            "clue": "Use this code to represent Ugandan shillings",
-            "answer": "ugx",
-            "normalized": "ugx"
+            "id": "2ffb7639-d627-46be-a780-272e4f5d7794",
+            "clue": "A basket weaver's products are ___-friendly",
+            "answer": "eco",
+            "normalized": "eco"
           },
           {
-            "id": "85e29cf5-9131-418c-870d-50ec9c98231a",
-            "clue": "Resin used by Rajasthani bead makers",
-            "answer": "lac",
-            "normalized": "lac"
+            "id": "8ea22a8f-8bcb-40c0-acf3-36825bb35df1",
+            "clue": "Global insurance company founded in China, acronym",
+            "answer": "aig",
+            "normalized": "aig"
           },
           {
-            "id": "49049174-1f57-47d3-9c69-0e9a6ac55fa3",
-            "clue": "Creeping rootstalk plant",
-            "answer": "rhizome",
-            "normalized": "rhizome"
+            "id": "f064280e-bdb9-4dc3-922b-2273c569f02f",
+            "clue": "Computing character indicating end of line of text",
+            "answer": "newline",
+            "normalized": "newline"
           },
           {
-            "id": "09017636-92eb-416c-8135-162ab15bba14",
-            "clue": "DC's demon from hell who is bound to Jason Blood",
-            "answer": "etrigan",
-            "normalized": "etrigan"
+            "id": "8ba1bfad-ba80-439f-a9cf-ce06e756079c",
+            "clue": "People who live in your house for a monthly fee",
+            "answer": "tenants",
+            "normalized": "tenants"
           },
           {
-            "id": "1d8f97eb-f77d-4684-973c-62ba50a4236f",
-            "clue": "Share a thought on social media",
-            "answer": "post",
-            "normalized": "post"
+            "id": "a98e7009-b729-4a28-a0fa-086c2673a1c0",
+            "clue": "Whispered noise for \"over here!\"",
+            "answer": "psst",
+            "normalized": "psst"
           },
           {
-            "id": "1eee9be1-d51c-483b-833b-2d2576000871",
-            "clue": "Pay for protection from damage or loss of property",
-            "answer": "insure",
-            "normalized": "insure"
+            "id": "fe8df437-da89-4bf7-be35-f36145fae095",
+            "clue": "You Might Need Somebody singer Shola",
+            "answer": "ama",
+            "normalized": "ama"
           },
           {
-            "id": "6010e0e8-93c3-43e1-bc93-69065a878fcf",
-            "clue": "What happens when the Poshampa arch falls",
-            "answer": "caught",
-            "normalized": "caught"
+            "id": "1ec8cb93-795f-4c05-8eed-90ad8c1a367a",
+            "clue": "Hold back or delay",
+            "answer": "detain",
+            "normalized": "detain"
           },
           {
-            "id": "2adf09de-7659-46ec-a5a3-f899c5d6f3b4",
-            "clue": "Sweet, clear liquid with magical, curative powers",
-            "answer": "elixir",
-            "normalized": "elixir"
+            "id": "804c3b2f-afd6-4d7b-a4ae-5602434a48ac",
+            "clue": "Smear with oil, like in a religious ceremony",
+            "answer": "anoint",
+            "normalized": "anoint"
           },
           {
-            "id": "d7e9dd25-7a3e-4b38-9e9a-9954e535802e",
-            "clue": "Type of 1987 digital recording medium by Sony",
-            "answer": "dat",
-            "normalized": "dat"
+            "id": "2f512931-d09e-4a04-8d6e-b42d02020b57",
+            "clue": "Joins two companies together",
+            "answer": "merges",
+            "normalized": "merges"
           },
           {
-            "id": "9e03e007-43c7-46bb-9917-af37ae504082",
-            "clue": "Bestselling anti-brand book by Naomi Klein",
-            "answer": "no logo",
-            "normalized": "nologo"
+            "id": "9e5d606f-adc4-476f-97d4-953942550d98",
+            "clue": "Nickname for Perry the Platypus in Phineas and Ferb",
+            "answer": "agent p",
+            "normalized": "agentp"
           },
           {
-            "id": "e5f11ef8-440e-4e72-bb42-dbea83dbdc1f",
-            "clue": "Intense evolving stories; period pieces",
-            "answer": "dramas",
-            "normalized": "dramas"
+            "id": "3992529f-41bb-4135-89e3-6b92456bf3ef",
+            "clue": "Secondary schools in France",
+            "answer": "lycées",
+            "normalized": "lycees"
           },
           {
-            "id": "20700a32-6c1a-4e08-a787-32526596e904",
-            "clue": "A climb or walk to the summit of a mountain",
-            "answer": "ascent",
-            "normalized": "ascent"
+            "id": "52673fc1-e0cb-4977-861c-789acb7bb57c",
+            "clue": "Dental caps",
+            "answer": "crowns",
+            "normalized": "crowns"
           },
           {
-            "id": "d6fbfea9-e3c5-4fb2-a96f-b641c24ea1e3",
-            "clue": "Compressed file format",
-            "answer": "zip",
-            "normalized": "zip"
+            "id": "b6c98722-bb95-4c0d-af95-aa3dad0945a3",
+            "clue": "Bodybuilding back muscle used by rowers",
+            "answer": "lat",
+            "normalized": "lat"
           }
         ],
-        "track": "PC|LenCinY2026M12D8F1V000"
+        "track": "PC|LenCinY2026M12D9F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-08",
+      "key": "2026-12-09",
       "year": 2026,
       "month": 12,
-      "day": 8,
+      "day": 9,
       "small": {
-        "puzzleId": "1e04df46-6d23-499a-97a1-b6b77c0ad593",
+        "puzzleId": "9dbe58f4-2ca1-485b-8338-9c93adb0ed34",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "86d77e33-2091-40fe-bf47-605c03bdfff0",
-            "clue": "Dry crust over a wound",
-            "answer": "scab",
-            "normalized": "scab"
+            "id": "000c5a1f-7eb2-4210-bb77-e6c7faa9022f",
+            "clue": "Convulsion, twitch",
+            "answer": "spasm",
+            "normalized": "spasm"
           },
           {
-            "id": "15dc7bfb-a68c-4e8a-8972-93db5a3da08a",
-            "clue": "2021 Grammy-winning album by Jon Batiste",
-            "answer": "we are",
-            "normalized": "weare"
+            "id": "99a0c0ff-e265-4757-a76a-570eb124506c",
+            "clue": "Animal having the highest ranking in a hierarchy",
+            "answer": "alpha",
+            "normalized": "alpha"
           },
           {
-            "id": "8706b71f-1354-4295-85d3-b8b1933928e2",
-            "clue": "The point where converging lines or edges meet",
-            "answer": "corner",
-            "normalized": "corner"
+            "id": "63970f2d-b5ca-4ead-9b79-219b4e797853",
+            "clue": "Bihu that marks the Assamese New Year",
+            "answer": "bohag",
+            "normalized": "bohag"
           },
           {
-            "id": "4bade8bf-9aed-4226-8a1c-52b42460513e",
-            "clue": "Caring very deeply, like for a spouse or child",
-            "answer": "loving",
-            "normalized": "loving"
+            "id": "f5a6a38b-53d7-4d20-ab81-6be5a1f48f6a",
+            "clue": "Become bored with",
+            "answer": "tire",
+            "normalized": "tire"
           },
           {
-            "id": "fdf7a1a2-d2a2-4d68-99fa-80a0f794fd62",
-            "clue": "Sports brand slogan in 2011, __ is all in",
-            "answer": "adidas",
-            "normalized": "adidas"
+            "id": "ea2df107-5415-4ffe-8d76-9d78e043cce4",
+            "clue": "Desmond, for short",
+            "answer": "des",
+            "normalized": "des"
           },
           {
-            "id": "6ee4d10a-2885-4a18-a4cd-29a0c33bdb11",
-            "clue": "WWE wrestler and actor John",
-            "answer": "cena",
-            "normalized": "cena"
+            "id": "da934134-5409-44f7-9f5c-f399b2251b70",
+            "clue": "Acronym for soprano alto baritone",
+            "answer": "sab",
+            "normalized": "sab"
           },
           {
-            "id": "38a40eaf-dae1-4c86-a6cc-acfcb75db3b2",
-            "clue": "Joint between thigh bone and shin bone",
-            "answer": "knee",
-            "normalized": "knee"
+            "id": "65ca8075-4b88-42bc-9cc4-3a2aba92f1c4",
+            "clue": "Storyline of a book or movie",
+            "answer": "plot",
+            "normalized": "plot"
           },
           {
-            "id": "708cc46f-7211-4f90-a4a3-372248a8e842",
-            "clue": "First Pokemon Snivy evolves into",
-            "answer": "servine",
-            "normalized": "servine"
+            "id": "ed662d0a-78c2-4f35-926a-3bfce393f70c",
+            "clue": "Insect that sucks sap from plants",
+            "answer": "aphid",
+            "normalized": "aphid"
           },
           {
-            "id": "6cbaf649-a490-4ff0-8445-d381a788bdce",
-            "clue": "The Latin name of the dog family",
-            "answer": "canidae",
-            "normalized": "canidae"
+            "id": "68bac5ce-da1e-4b9a-b2ee-01b642091707",
+            "clue": "A percentage of a company; to divide something",
+            "answer": "share",
+            "normalized": "share"
           },
           {
-            "id": "8f93afbe-a028-4021-bb2f-3f19b05dc786",
-            "clue": "Gladiators' performance ring",
-            "answer": "arena",
-            "normalized": "arena"
-          },
-          {
-            "id": "f5154274-2fad-4c0b-a831-ea34379ad50d",
-            "clue": "Short word for floating ice pieces in the sea",
-            "answer": "bergs",
-            "normalized": "bergs"
-          },
-          {
-            "id": "7267b44f-4f04-47a0-8cb7-040f888dfa2c",
-            "clue": "Pinocchio, 1940 film about a __ puppet",
-            "answer": "wooden",
-            "normalized": "wooden"
-          },
-          {
-            "id": "40cc06ca-c83f-448f-b7b6-da391f8c1f16",
-            "clue": "Sharp sound or series of sounds",
-            "answer": "clack",
-            "normalized": "clack"
+            "id": "5c64e45a-4a99-42f8-b1a3-6c0a6e19f961",
+            "clue": "Sorcerers, wizards",
+            "answer": "mages",
+            "normalized": "mages"
           }
         ],
-        "track": "PC|LenCinY2026M12D8F0V000"
+        "track": "PC|LenCinY2026M12D9F0V000"
       },
       "mid": {
-        "puzzleId": "33367c7c-a444-432b-92e9-52178c2c3e9c",
+        "puzzleId": "fd278a4e-c76c-4420-a722-ccdbf625b181",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "94d2d1ad-7669-4e0d-bc2c-c04e44aeb456",
-            "clue": "Drinks like coffee or tea in a cold form",
-            "answer": "iced",
-            "normalized": "iced"
+            "id": "8a7f2c30-6207-4a27-b2cd-69ee965b541f",
+            "clue": "First name of singers Levine and Lambert",
+            "answer": "adam",
+            "normalized": "adam"
           },
           {
-            "id": "6fe8314a-efa5-4da2-b4e4-0428fddaf525",
-            "clue": "Ancient university in Bihar",
-            "answer": "nalanda",
-            "normalized": "nalanda"
+            "id": "81382dad-f32f-4cac-b7e9-31045c3ab828",
+            "clue": "Mother of Heracles in Greek myth",
+            "answer": "alcmene",
+            "normalized": "alcmene"
           },
           {
-            "id": "2e371c29-3656-4a2f-a7ae-250bd73c3601",
-            "clue": "Men who woo women, as in Jane Austen's stories",
-            "answer": "suitors",
-            "normalized": "suitors"
+            "id": "288cbcce-1a6b-47cf-b295-a246c89e499f",
+            "clue": "Impedance-inverting electronic circuit",
+            "answer": "gyrator",
+            "normalized": "gyrator"
           },
           {
-            "id": "67b62003-81f5-4433-ab9a-c0b1145ba0ce",
-            "clue": "Use this code to represent Ugandan shillings",
-            "answer": "ugx",
-            "normalized": "ugx"
+            "id": "2ffb7639-d627-46be-a780-272e4f5d7794",
+            "clue": "A basket weaver's products are ___-friendly",
+            "answer": "eco",
+            "normalized": "eco"
           },
           {
-            "id": "85e29cf5-9131-418c-870d-50ec9c98231a",
-            "clue": "Resin used by Rajasthani bead makers",
-            "answer": "lac",
-            "normalized": "lac"
+            "id": "8ea22a8f-8bcb-40c0-acf3-36825bb35df1",
+            "clue": "Global insurance company founded in China, acronym",
+            "answer": "aig",
+            "normalized": "aig"
           },
           {
-            "id": "49049174-1f57-47d3-9c69-0e9a6ac55fa3",
-            "clue": "Creeping rootstalk plant",
-            "answer": "rhizome",
-            "normalized": "rhizome"
+            "id": "f064280e-bdb9-4dc3-922b-2273c569f02f",
+            "clue": "Computing character indicating end of line of text",
+            "answer": "newline",
+            "normalized": "newline"
           },
           {
-            "id": "09017636-92eb-416c-8135-162ab15bba14",
-            "clue": "DC's demon from hell who is bound to Jason Blood",
-            "answer": "etrigan",
-            "normalized": "etrigan"
+            "id": "8ba1bfad-ba80-439f-a9cf-ce06e756079c",
+            "clue": "People who live in your house for a monthly fee",
+            "answer": "tenants",
+            "normalized": "tenants"
           },
           {
-            "id": "1d8f97eb-f77d-4684-973c-62ba50a4236f",
-            "clue": "Share a thought on social media",
-            "answer": "post",
-            "normalized": "post"
+            "id": "a98e7009-b729-4a28-a0fa-086c2673a1c0",
+            "clue": "Whispered noise for \"over here!\"",
+            "answer": "psst",
+            "normalized": "psst"
           },
           {
-            "id": "1eee9be1-d51c-483b-833b-2d2576000871",
-            "clue": "Pay for protection from damage or loss of property",
-            "answer": "insure",
-            "normalized": "insure"
+            "id": "fe8df437-da89-4bf7-be35-f36145fae095",
+            "clue": "You Might Need Somebody singer Shola",
+            "answer": "ama",
+            "normalized": "ama"
           },
           {
-            "id": "6010e0e8-93c3-43e1-bc93-69065a878fcf",
-            "clue": "What happens when the Poshampa arch falls",
-            "answer": "caught",
-            "normalized": "caught"
+            "id": "1ec8cb93-795f-4c05-8eed-90ad8c1a367a",
+            "clue": "Hold back or delay",
+            "answer": "detain",
+            "normalized": "detain"
           },
           {
-            "id": "2adf09de-7659-46ec-a5a3-f899c5d6f3b4",
-            "clue": "Sweet, clear liquid with magical, curative powers",
-            "answer": "elixir",
-            "normalized": "elixir"
+            "id": "804c3b2f-afd6-4d7b-a4ae-5602434a48ac",
+            "clue": "Smear with oil, like in a religious ceremony",
+            "answer": "anoint",
+            "normalized": "anoint"
           },
           {
-            "id": "d7e9dd25-7a3e-4b38-9e9a-9954e535802e",
-            "clue": "Type of 1987 digital recording medium by Sony",
-            "answer": "dat",
-            "normalized": "dat"
+            "id": "2f512931-d09e-4a04-8d6e-b42d02020b57",
+            "clue": "Joins two companies together",
+            "answer": "merges",
+            "normalized": "merges"
           },
           {
-            "id": "9e03e007-43c7-46bb-9917-af37ae504082",
-            "clue": "Bestselling anti-brand book by Naomi Klein",
-            "answer": "no logo",
-            "normalized": "nologo"
+            "id": "9e5d606f-adc4-476f-97d4-953942550d98",
+            "clue": "Nickname for Perry the Platypus in Phineas and Ferb",
+            "answer": "agent p",
+            "normalized": "agentp"
           },
           {
-            "id": "e5f11ef8-440e-4e72-bb42-dbea83dbdc1f",
-            "clue": "Intense evolving stories; period pieces",
-            "answer": "dramas",
-            "normalized": "dramas"
+            "id": "3992529f-41bb-4135-89e3-6b92456bf3ef",
+            "clue": "Secondary schools in France",
+            "answer": "lycées",
+            "normalized": "lycees"
           },
           {
-            "id": "20700a32-6c1a-4e08-a787-32526596e904",
-            "clue": "A climb or walk to the summit of a mountain",
-            "answer": "ascent",
-            "normalized": "ascent"
+            "id": "52673fc1-e0cb-4977-861c-789acb7bb57c",
+            "clue": "Dental caps",
+            "answer": "crowns",
+            "normalized": "crowns"
           },
           {
-            "id": "d6fbfea9-e3c5-4fb2-a96f-b641c24ea1e3",
-            "clue": "Compressed file format",
-            "answer": "zip",
-            "normalized": "zip"
+            "id": "b6c98722-bb95-4c0d-af95-aa3dad0945a3",
+            "clue": "Bodybuilding back muscle used by rowers",
+            "answer": "lat",
+            "normalized": "lat"
           }
         ],
-        "track": "PC|LenCinY2026M12D8F1V000"
+        "track": "PC|LenCinY2026M12D9F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394453,21 +394417,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "+3YcE+ExMlGXqwABJSpJUFFfBkA5fjGlz2XeC0WpOLBCAvY5Bef8Erlh7EGBTOpvi0ysvDP+/wiJUwttcg3U5ugUsPwLmJ6wx65qmIco5/Hh4bJlEjOoT1I0HSnqafDuLEEoZ8FzacJ0Sg+AOUu8bW6fwYKI/VpUQpRxh81Qt0MLrwoApUg/DYhrpkfpSKwRFtj9tVOT9G4NviFsR7eRLDUiggk/mJk/qVxMkkT13xOfdwM300hkRuZDD9iqBZfioyZMeb3Lmq05GubqlFp9LGV8laa7qK41xYwUaHxAX4c="
+        "GSOXEy0H7PnFnqNCTQ8h71ugyBQZgi1DsRpP+SPCh5/1iMQdayRyEUKaJXdPfV/qDtN8YNYWLNpjXf6pLJbhZky8aRlhb6UOH5Au2zxLjWxzExdGtg1y/XVdAMe6Ldl/OTNkpofB8dMnbPqjPjR2QXyp91wECylux9jy3/cWIRuIyJavDFaGj/npj4KCWjh8rIl+y89evMhUhv5+rHsq5pe8CEUANwVpOaJjP9ier9D9g/ApI7wmN/mgRyTBXlGA62uCgWqZ+sd+7XHnxtYAJ7KR4uhf13TMGAFmCtIzCQc="
       ]
     },
     "decrypted": {
-      "Id": "83201f76-94b8-4731-98ed-79c1124935de",
-      "Date": "2026-12-08T00:00:00Z",
+      "Id": "ff3aba79-5d9f-4aca-9dab-1a8fbe04f3ea",
+      "Date": "2026-12-09T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "aisle",
-      "NormalizedPassword": "aisle",
+      "Password": "digit",
+      "NormalizedPassword": "digit",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-08T11:39:38.5970000+05:30",
-    "hash": "824737ab785aa79e630b1e02fd6c467c",
+    "dtu": "2026-12-09T09:19:59.5230000+05:30",
+    "hash": "0d32e4df1b8b5933882e6f18b2dd7a9a",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
