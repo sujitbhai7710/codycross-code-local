@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T03:49:59.523Z",
+  "generatedAt": "2026-12-10T07:45:54.641Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 9
+    "day": 10
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 16
+        "QuantidadeDeFases": 18
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -10001,7 +10001,7 @@
             },
             {
               "id": "00b4670a-e9df-430e-a008-ae91398a5634",
-              "clue": "Computer file with important user information",
+              "clue": "Computer file with important information for use",
               "answer": "read me",
               "normalized": "readme"
             },
@@ -63477,7 +63477,7 @@
             },
             {
               "id": "13588fc8-2e9b-466f-89fd-b5d8d9dcd885",
-              "clue": "Bull-like Pokemon who has three tails",
+              "clue": "Bull-like Pokémon who has three tails",
               "answer": "tauros",
               "normalized": "tauros"
             },
@@ -78255,7 +78255,7 @@
             },
             {
               "id": "00b4670a-e9df-430e-a008-ae91398a5634",
-              "clue": "Computer file with important user information",
+              "clue": "Computer file with important information for use",
               "answer": "read me",
               "normalized": "readme"
             },
@@ -186259,7 +186259,7 @@
             },
             {
               "id": "768dd146-85a1-41d6-b541-b3ee98e56866",
-              "clue": "Wonka candy that are like tiny colourful rocks",
+              "clue": "Wonka candies like tiny bright rocks",
               "answer": "nerds",
               "normalized": "nerds"
             },
@@ -301177,7 +301177,7 @@
             },
             {
               "id": "00b4670a-e9df-430e-a008-ae91398a5634",
-              "clue": "Computer file with important user information",
+              "clue": "Computer file with important information for use",
               "answer": "read me",
               "normalized": "readme"
             },
@@ -330081,7 +330081,7 @@
           "answers": [
             {
               "id": "cfe29681-0aad-48a0-bbfd-39b12fc192c9",
-              "clue": "Fictional characters Witwicky, Wheat and Malone",
+              "clue": "Fictional characters Witwicky, Wheat, or Malone",
               "answer": "sam",
               "normalized": "sam"
             },
@@ -369205,7 +369205,7 @@
             },
             {
               "id": "00b4670a-e9df-430e-a008-ae91398a5634",
-              "clue": "Computer file with important user information",
+              "clue": "Computer file with important information for use",
               "answer": "read me",
               "normalized": "readme"
             },
@@ -393851,367 +393851,367 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-09",
+      "key": "2026-12-10",
       "year": 2026,
       "month": 12,
-      "day": 9,
+      "day": 10,
       "small": {
-        "puzzleId": "9dbe58f4-2ca1-485b-8338-9c93adb0ed34",
+        "puzzleId": "79506adb-0feb-4594-b633-6bf19ca273eb",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "000c5a1f-7eb2-4210-bb77-e6c7faa9022f",
-            "clue": "Convulsion, twitch",
-            "answer": "spasm",
-            "normalized": "spasm"
+            "id": "0ada6c90-6fd9-4c2a-b7a2-77a0ebe9bf6b",
+            "clue": "Average level of the sea, abbreviated",
+            "answer": "msl",
+            "normalized": "msl"
           },
           {
-            "id": "99a0c0ff-e265-4757-a76a-570eb124506c",
-            "clue": "Animal having the highest ranking in a hierarchy",
-            "answer": "alpha",
-            "normalized": "alpha"
+            "id": "f71a22a4-0d2b-4047-b13e-0904b1628eb7",
+            "clue": "Line of stitches on the inside of a garment",
+            "answer": "seam",
+            "normalized": "seam"
           },
           {
-            "id": "63970f2d-b5ca-4ead-9b79-219b4e797853",
-            "clue": "Bihu that marks the Assamese New Year",
-            "answer": "bohag",
-            "normalized": "bohag"
+            "id": "83c3152d-776d-4c61-9dbd-431188c5b121",
+            "clue": "The former name of Tata Motors",
+            "answer": "telco",
+            "normalized": "telco"
           },
           {
-            "id": "f5a6a38b-53d7-4d20-ab81-6be5a1f48f6a",
-            "clue": "Become bored with",
-            "answer": "tire",
-            "normalized": "tire"
+            "id": "7eba4ff0-dbeb-461c-a553-08895aae326b",
+            "clue": "Desert animal with a hump on its back",
+            "answer": "camel",
+            "normalized": "camel"
           },
           {
-            "id": "ea2df107-5415-4ffe-8d76-9d78e043cce4",
-            "clue": "Desmond, for short",
-            "answer": "des",
-            "normalized": "des"
+            "id": "56fef5e5-0c5e-45a2-ad01-4c74990269d3",
+            "clue": "Shoulder __, flat bone of the back and upper arm",
+            "answer": "blade",
+            "normalized": "blade"
           },
           {
-            "id": "da934134-5409-44f7-9f5c-f399b2251b70",
-            "clue": "Acronym for soprano alto baritone",
-            "answer": "sab",
-            "normalized": "sab"
+            "id": "d2e0d025-f370-4060-9927-ecb458b438bf",
+            "clue": "Pidilite's epoxy putty for sealing leaks",
+            "answer": "m-seal",
+            "normalized": "mseal"
           },
           {
-            "id": "65ca8075-4b88-42bc-9cc4-3a2aba92f1c4",
-            "clue": "Storyline of a book or movie",
-            "answer": "plot",
-            "normalized": "plot"
+            "id": "2b3c17da-beb7-4081-b130-53159199311f",
+            "clue": "Sister of Marge and Patty in The Simpsons",
+            "answer": "selma",
+            "normalized": "selma"
           },
           {
-            "id": "ed662d0a-78c2-4f35-926a-3bfce393f70c",
-            "clue": "Insect that sucks sap from plants",
-            "answer": "aphid",
-            "normalized": "aphid"
+            "id": "46aa7e2c-b217-4a88-ab7f-1b30a7bb2623",
+            "clue": "When food or drink has been secretly contaminated",
+            "answer": "laced",
+            "normalized": "laced"
           },
           {
-            "id": "68bac5ce-da1e-4b9a-b2ee-01b642091707",
-            "clue": "A percentage of a company; to divide something",
-            "answer": "share",
-            "normalized": "share"
+            "id": "e2b3183b-7ff1-4fc6-a357-f5e9d9cf2d64",
+            "clue": "Small velvety mammal that burrows underground",
+            "answer": "mole",
+            "normalized": "mole"
           },
           {
-            "id": "5c64e45a-4a99-42f8-b1a3-6c0a6e19f961",
-            "clue": "Sorcerers, wizards",
-            "answer": "mages",
-            "normalized": "mages"
+            "id": "d5a9ce94-e44b-434c-8d5c-7ddf3324fe09",
+            "clue": "Letters in the logo and motto of Elvis Presley",
+            "answer": "tcb",
+            "normalized": "tcb"
           }
         ],
-        "track": "PC|LenCinY2026M12D9F0V000"
+        "track": "PC|LenCinY2026M12D10F0V000"
       },
       "mid": {
-        "puzzleId": "fd278a4e-c76c-4420-a722-ccdbf625b181",
+        "puzzleId": "44a52983-c14f-4c01-9104-65d40d596567",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "8a7f2c30-6207-4a27-b2cd-69ee965b541f",
-            "clue": "First name of singers Levine and Lambert",
-            "answer": "adam",
-            "normalized": "adam"
+            "id": "9cb7dcf5-d621-4d45-adfc-66dbe840245d",
+            "clue": "Dissolve into tears or laughter",
+            "answer": "burst",
+            "normalized": "burst"
           },
           {
-            "id": "81382dad-f32f-4cac-b7e9-31045c3ab828",
-            "clue": "Mother of Heracles in Greek myth",
-            "answer": "alcmene",
-            "normalized": "alcmene"
+            "id": "5c628139-711e-4692-8a7b-dee3edc6934e",
+            "clue": "Develop a fondness for someone, take a __",
+            "answer": "shine to",
+            "normalized": "shineto"
           },
           {
-            "id": "288cbcce-1a6b-47cf-b295-a246c89e499f",
-            "clue": "Impedance-inverting electronic circuit",
-            "answer": "gyrator",
-            "normalized": "gyrator"
+            "id": "672c0b5a-66cb-459e-a814-2b5e103554a4",
+            "clue": "Nickname for Myanmar, \"The Land of the Golden __\"",
+            "answer": "pagodas",
+            "normalized": "pagodas"
           },
           {
-            "id": "2ffb7639-d627-46be-a780-272e4f5d7794",
-            "clue": "A basket weaver's products are ___-friendly",
-            "answer": "eco",
-            "normalized": "eco"
+            "id": "dcfb9483-2597-4c2b-b4b0-8d1cd9ca01a8",
+            "clue": "Lucknow airport's three-letter IATA code",
+            "answer": "lko",
+            "normalized": "lko"
           },
           {
-            "id": "8ea22a8f-8bcb-40c0-acf3-36825bb35df1",
-            "clue": "Global insurance company founded in China, acronym",
-            "answer": "aig",
-            "normalized": "aig"
+            "id": "43c6fba2-4db1-46cd-a921-783534766f2c",
+            "clue": "Central nervous system, initialism",
+            "answer": "cns",
+            "normalized": "cns"
           },
           {
-            "id": "f064280e-bdb9-4dc3-922b-2273c569f02f",
-            "clue": "Computing character indicating end of line of text",
-            "answer": "newline",
-            "normalized": "newline"
+            "id": "748b4178-940c-4bd3-84a1-15b71ffa6151",
+            "clue": "Run or move faster than someone",
+            "answer": "outpace",
+            "normalized": "outpace"
           },
           {
-            "id": "8ba1bfad-ba80-439f-a9cf-ce06e756079c",
-            "clue": "People who live in your house for a monthly fee",
-            "answer": "tenants",
-            "normalized": "tenants"
+            "id": "016bacf8-0b8b-4419-a81a-69713197ab84",
+            "clue": "Expressed scorn or contempt",
+            "answer": "sneered",
+            "normalized": "sneered"
           },
           {
-            "id": "a98e7009-b729-4a28-a0fa-086c2673a1c0",
-            "clue": "Whispered noise for \"over here!\"",
-            "answer": "psst",
-            "normalized": "psst"
+            "id": "2c3edee5-6a31-4a82-a6f0-f18504f4a567",
+            "clue": "Model sisters Gigi and Bella",
+            "answer": "hadid",
+            "normalized": "hadid"
           },
           {
-            "id": "fe8df437-da89-4bf7-be35-f36145fae095",
-            "clue": "You Might Need Somebody singer Shola",
-            "answer": "ama",
-            "normalized": "ama"
+            "id": "05dc34ee-e0fc-4f80-913b-937e17ccf25c",
+            "clue": "Prejudiced, intolerant, opinionated",
+            "answer": "bigoted",
+            "normalized": "bigoted"
           },
           {
-            "id": "1ec8cb93-795f-4c05-8eed-90ad8c1a367a",
-            "clue": "Hold back or delay",
-            "answer": "detain",
-            "normalized": "detain"
+            "id": "8893d3e5-d6f9-462b-9c7d-a4f1a2d11ece",
+            "clue": "Game with \"wild draw four\" and \"reverse\"",
+            "answer": "uno",
+            "normalized": "uno"
           },
           {
-            "id": "804c3b2f-afd6-4d7b-a4ae-5602434a48ac",
-            "clue": "Smear with oil, like in a religious ceremony",
-            "answer": "anoint",
-            "normalized": "anoint"
+            "id": "001e9c79-dc7a-4aaa-917a-79b166aceafc",
+            "clue": "Shown when removing a player off a football game",
+            "answer": "red card",
+            "normalized": "redcard"
           },
           {
-            "id": "2f512931-d09e-4a04-8d6e-b42d02020b57",
-            "clue": "Joins two companies together",
-            "answer": "merges",
-            "normalized": "merges"
+            "id": "4f59fc59-9006-4ac4-aabb-1630a2b71342",
+            "clue": "A boxer's position; posture",
+            "answer": "stance",
+            "normalized": "stance"
           },
           {
-            "id": "9e5d606f-adc4-476f-97d4-953942550d98",
-            "clue": "Nickname for Perry the Platypus in Phineas and Ferb",
-            "answer": "agent p",
-            "normalized": "agentp"
+            "id": "41476796-b2a6-4572-a1ae-e47a8136d14b",
+            "clue": "Threw away carelessly",
+            "answer": "tossed",
+            "normalized": "tossed"
           },
           {
-            "id": "3992529f-41bb-4135-89e3-6b92456bf3ef",
-            "clue": "Secondary schools in France",
-            "answer": "lycées",
-            "normalized": "lycees"
+            "id": "009adddb-44fa-4b3a-9f33-2b8c4458083c",
+            "clue": "The __ as you jump in a puddle with boots on",
+            "answer": "splosh",
+            "normalized": "splosh"
           },
           {
-            "id": "52673fc1-e0cb-4977-861c-789acb7bb57c",
-            "clue": "Dental caps",
-            "answer": "crowns",
-            "normalized": "crowns"
+            "id": "f67d7123-dccd-40df-a63d-63335b1bb283",
+            "clue": "__ Matata, \"No Worries\" Lion King song",
+            "answer": "hakuna",
+            "normalized": "hakuna"
           },
           {
-            "id": "b6c98722-bb95-4c0d-af95-aa3dad0945a3",
-            "clue": "Bodybuilding back muscle used by rowers",
-            "answer": "lat",
-            "normalized": "lat"
+            "id": "e4c8d9b6-d64a-48a1-b5f1-46b6a2444421",
+            "clue": "Acronym for Prince Edward Island",
+            "answer": "pei",
+            "normalized": "pei"
           }
         ],
-        "track": "PC|LenCinY2026M12D9F1V000"
+        "track": "PC|LenCinY2026M12D10F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-09",
+      "key": "2026-12-10",
       "year": 2026,
       "month": 12,
-      "day": 9,
+      "day": 10,
       "small": {
-        "puzzleId": "9dbe58f4-2ca1-485b-8338-9c93adb0ed34",
+        "puzzleId": "79506adb-0feb-4594-b633-6bf19ca273eb",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "000c5a1f-7eb2-4210-bb77-e6c7faa9022f",
-            "clue": "Convulsion, twitch",
-            "answer": "spasm",
-            "normalized": "spasm"
+            "id": "0ada6c90-6fd9-4c2a-b7a2-77a0ebe9bf6b",
+            "clue": "Average level of the sea, abbreviated",
+            "answer": "msl",
+            "normalized": "msl"
           },
           {
-            "id": "99a0c0ff-e265-4757-a76a-570eb124506c",
-            "clue": "Animal having the highest ranking in a hierarchy",
-            "answer": "alpha",
-            "normalized": "alpha"
+            "id": "f71a22a4-0d2b-4047-b13e-0904b1628eb7",
+            "clue": "Line of stitches on the inside of a garment",
+            "answer": "seam",
+            "normalized": "seam"
           },
           {
-            "id": "63970f2d-b5ca-4ead-9b79-219b4e797853",
-            "clue": "Bihu that marks the Assamese New Year",
-            "answer": "bohag",
-            "normalized": "bohag"
+            "id": "83c3152d-776d-4c61-9dbd-431188c5b121",
+            "clue": "The former name of Tata Motors",
+            "answer": "telco",
+            "normalized": "telco"
           },
           {
-            "id": "f5a6a38b-53d7-4d20-ab81-6be5a1f48f6a",
-            "clue": "Become bored with",
-            "answer": "tire",
-            "normalized": "tire"
+            "id": "7eba4ff0-dbeb-461c-a553-08895aae326b",
+            "clue": "Desert animal with a hump on its back",
+            "answer": "camel",
+            "normalized": "camel"
           },
           {
-            "id": "ea2df107-5415-4ffe-8d76-9d78e043cce4",
-            "clue": "Desmond, for short",
-            "answer": "des",
-            "normalized": "des"
+            "id": "56fef5e5-0c5e-45a2-ad01-4c74990269d3",
+            "clue": "Shoulder __, flat bone of the back and upper arm",
+            "answer": "blade",
+            "normalized": "blade"
           },
           {
-            "id": "da934134-5409-44f7-9f5c-f399b2251b70",
-            "clue": "Acronym for soprano alto baritone",
-            "answer": "sab",
-            "normalized": "sab"
+            "id": "d2e0d025-f370-4060-9927-ecb458b438bf",
+            "clue": "Pidilite's epoxy putty for sealing leaks",
+            "answer": "m-seal",
+            "normalized": "mseal"
           },
           {
-            "id": "65ca8075-4b88-42bc-9cc4-3a2aba92f1c4",
-            "clue": "Storyline of a book or movie",
-            "answer": "plot",
-            "normalized": "plot"
+            "id": "2b3c17da-beb7-4081-b130-53159199311f",
+            "clue": "Sister of Marge and Patty in The Simpsons",
+            "answer": "selma",
+            "normalized": "selma"
           },
           {
-            "id": "ed662d0a-78c2-4f35-926a-3bfce393f70c",
-            "clue": "Insect that sucks sap from plants",
-            "answer": "aphid",
-            "normalized": "aphid"
+            "id": "46aa7e2c-b217-4a88-ab7f-1b30a7bb2623",
+            "clue": "When food or drink has been secretly contaminated",
+            "answer": "laced",
+            "normalized": "laced"
           },
           {
-            "id": "68bac5ce-da1e-4b9a-b2ee-01b642091707",
-            "clue": "A percentage of a company; to divide something",
-            "answer": "share",
-            "normalized": "share"
+            "id": "e2b3183b-7ff1-4fc6-a357-f5e9d9cf2d64",
+            "clue": "Small velvety mammal that burrows underground",
+            "answer": "mole",
+            "normalized": "mole"
           },
           {
-            "id": "5c64e45a-4a99-42f8-b1a3-6c0a6e19f961",
-            "clue": "Sorcerers, wizards",
-            "answer": "mages",
-            "normalized": "mages"
+            "id": "d5a9ce94-e44b-434c-8d5c-7ddf3324fe09",
+            "clue": "Letters in the logo and motto of Elvis Presley",
+            "answer": "tcb",
+            "normalized": "tcb"
           }
         ],
-        "track": "PC|LenCinY2026M12D9F0V000"
+        "track": "PC|LenCinY2026M12D10F0V000"
       },
       "mid": {
-        "puzzleId": "fd278a4e-c76c-4420-a722-ccdbf625b181",
+        "puzzleId": "44a52983-c14f-4c01-9104-65d40d596567",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "8a7f2c30-6207-4a27-b2cd-69ee965b541f",
-            "clue": "First name of singers Levine and Lambert",
-            "answer": "adam",
-            "normalized": "adam"
+            "id": "9cb7dcf5-d621-4d45-adfc-66dbe840245d",
+            "clue": "Dissolve into tears or laughter",
+            "answer": "burst",
+            "normalized": "burst"
           },
           {
-            "id": "81382dad-f32f-4cac-b7e9-31045c3ab828",
-            "clue": "Mother of Heracles in Greek myth",
-            "answer": "alcmene",
-            "normalized": "alcmene"
+            "id": "5c628139-711e-4692-8a7b-dee3edc6934e",
+            "clue": "Develop a fondness for someone, take a __",
+            "answer": "shine to",
+            "normalized": "shineto"
           },
           {
-            "id": "288cbcce-1a6b-47cf-b295-a246c89e499f",
-            "clue": "Impedance-inverting electronic circuit",
-            "answer": "gyrator",
-            "normalized": "gyrator"
+            "id": "672c0b5a-66cb-459e-a814-2b5e103554a4",
+            "clue": "Nickname for Myanmar, \"The Land of the Golden __\"",
+            "answer": "pagodas",
+            "normalized": "pagodas"
           },
           {
-            "id": "2ffb7639-d627-46be-a780-272e4f5d7794",
-            "clue": "A basket weaver's products are ___-friendly",
-            "answer": "eco",
-            "normalized": "eco"
+            "id": "dcfb9483-2597-4c2b-b4b0-8d1cd9ca01a8",
+            "clue": "Lucknow airport's three-letter IATA code",
+            "answer": "lko",
+            "normalized": "lko"
           },
           {
-            "id": "8ea22a8f-8bcb-40c0-acf3-36825bb35df1",
-            "clue": "Global insurance company founded in China, acronym",
-            "answer": "aig",
-            "normalized": "aig"
+            "id": "43c6fba2-4db1-46cd-a921-783534766f2c",
+            "clue": "Central nervous system, initialism",
+            "answer": "cns",
+            "normalized": "cns"
           },
           {
-            "id": "f064280e-bdb9-4dc3-922b-2273c569f02f",
-            "clue": "Computing character indicating end of line of text",
-            "answer": "newline",
-            "normalized": "newline"
+            "id": "748b4178-940c-4bd3-84a1-15b71ffa6151",
+            "clue": "Run or move faster than someone",
+            "answer": "outpace",
+            "normalized": "outpace"
           },
           {
-            "id": "8ba1bfad-ba80-439f-a9cf-ce06e756079c",
-            "clue": "People who live in your house for a monthly fee",
-            "answer": "tenants",
-            "normalized": "tenants"
+            "id": "016bacf8-0b8b-4419-a81a-69713197ab84",
+            "clue": "Expressed scorn or contempt",
+            "answer": "sneered",
+            "normalized": "sneered"
           },
           {
-            "id": "a98e7009-b729-4a28-a0fa-086c2673a1c0",
-            "clue": "Whispered noise for \"over here!\"",
-            "answer": "psst",
-            "normalized": "psst"
+            "id": "2c3edee5-6a31-4a82-a6f0-f18504f4a567",
+            "clue": "Model sisters Gigi and Bella",
+            "answer": "hadid",
+            "normalized": "hadid"
           },
           {
-            "id": "fe8df437-da89-4bf7-be35-f36145fae095",
-            "clue": "You Might Need Somebody singer Shola",
-            "answer": "ama",
-            "normalized": "ama"
+            "id": "05dc34ee-e0fc-4f80-913b-937e17ccf25c",
+            "clue": "Prejudiced, intolerant, opinionated",
+            "answer": "bigoted",
+            "normalized": "bigoted"
           },
           {
-            "id": "1ec8cb93-795f-4c05-8eed-90ad8c1a367a",
-            "clue": "Hold back or delay",
-            "answer": "detain",
-            "normalized": "detain"
+            "id": "8893d3e5-d6f9-462b-9c7d-a4f1a2d11ece",
+            "clue": "Game with \"wild draw four\" and \"reverse\"",
+            "answer": "uno",
+            "normalized": "uno"
           },
           {
-            "id": "804c3b2f-afd6-4d7b-a4ae-5602434a48ac",
-            "clue": "Smear with oil, like in a religious ceremony",
-            "answer": "anoint",
-            "normalized": "anoint"
+            "id": "001e9c79-dc7a-4aaa-917a-79b166aceafc",
+            "clue": "Shown when removing a player off a football game",
+            "answer": "red card",
+            "normalized": "redcard"
           },
           {
-            "id": "2f512931-d09e-4a04-8d6e-b42d02020b57",
-            "clue": "Joins two companies together",
-            "answer": "merges",
-            "normalized": "merges"
+            "id": "4f59fc59-9006-4ac4-aabb-1630a2b71342",
+            "clue": "A boxer's position; posture",
+            "answer": "stance",
+            "normalized": "stance"
           },
           {
-            "id": "9e5d606f-adc4-476f-97d4-953942550d98",
-            "clue": "Nickname for Perry the Platypus in Phineas and Ferb",
-            "answer": "agent p",
-            "normalized": "agentp"
+            "id": "41476796-b2a6-4572-a1ae-e47a8136d14b",
+            "clue": "Threw away carelessly",
+            "answer": "tossed",
+            "normalized": "tossed"
           },
           {
-            "id": "3992529f-41bb-4135-89e3-6b92456bf3ef",
-            "clue": "Secondary schools in France",
-            "answer": "lycées",
-            "normalized": "lycees"
+            "id": "009adddb-44fa-4b3a-9f33-2b8c4458083c",
+            "clue": "The __ as you jump in a puddle with boots on",
+            "answer": "splosh",
+            "normalized": "splosh"
           },
           {
-            "id": "52673fc1-e0cb-4977-861c-789acb7bb57c",
-            "clue": "Dental caps",
-            "answer": "crowns",
-            "normalized": "crowns"
+            "id": "f67d7123-dccd-40df-a63d-63335b1bb283",
+            "clue": "__ Matata, \"No Worries\" Lion King song",
+            "answer": "hakuna",
+            "normalized": "hakuna"
           },
           {
-            "id": "b6c98722-bb95-4c0d-af95-aa3dad0945a3",
-            "clue": "Bodybuilding back muscle used by rowers",
-            "answer": "lat",
-            "normalized": "lat"
+            "id": "e4c8d9b6-d64a-48a1-b5f1-46b6a2444421",
+            "clue": "Acronym for Prince Edward Island",
+            "answer": "pei",
+            "normalized": "pei"
           }
         ],
-        "track": "PC|LenCinY2026M12D9F1V000"
+        "track": "PC|LenCinY2026M12D10F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394417,21 +394417,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "GSOXEy0H7PnFnqNCTQ8h71ugyBQZgi1DsRpP+SPCh5/1iMQdayRyEUKaJXdPfV/qDtN8YNYWLNpjXf6pLJbhZky8aRlhb6UOH5Au2zxLjWxzExdGtg1y/XVdAMe6Ldl/OTNkpofB8dMnbPqjPjR2QXyp91wECylux9jy3/cWIRuIyJavDFaGj/npj4KCWjh8rIl+y89evMhUhv5+rHsq5pe8CEUANwVpOaJjP9ier9D9g/ApI7wmN/mgRyTBXlGA62uCgWqZ+sd+7XHnxtYAJ7KR4uhf13TMGAFmCtIzCQc="
+        "aDqRYveB2Q+klnGdoQEFD7pfw8ZG5cmvLXco+c0ou4ypmfSjcJBCMb1x10kXQhYOQd4EWa5qHPQHyoXwO2schxqyfVl6v4MwX3lWcKimDf8KN/w70dtmWmYfDy7YNVhNSPxR+qo4iWeqvHlqj+PhZiCY0NHhp/a0vhQEoU1hH8A7pXP7z3oBmqtesfwjBRpcL99c7qCJFmA/qElKUTVVjIoaKmvEyNZu0BKU+sXMWyD0VkuSYX86lvOVA5qFu/ZTZu/pkN7USrGAw6bZ79pHIQXmy2qzpUPO1Ui9vMukIhg="
       ]
     },
     "decrypted": {
-      "Id": "ff3aba79-5d9f-4aca-9dab-1a8fbe04f3ea",
-      "Date": "2026-12-09T00:00:00Z",
+      "Id": "f46fae9b-c260-43d4-b44f-576248bc0a79",
+      "Date": "2026-12-10T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "digit",
-      "NormalizedPassword": "digit",
+      "Password": "tiger",
+      "NormalizedPassword": "tiger",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-09T09:19:59.5230000+05:30",
-    "hash": "0d32e4df1b8b5933882e6f18b2dd7a9a",
+    "dtu": "2026-12-10T13:15:54.6410000+05:30",
+    "hash": "8bc93a983349774d20b235f477432352",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
