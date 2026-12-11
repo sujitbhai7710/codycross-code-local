@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-10T07:45:54.641Z",
+  "generatedAt": "2026-12-11T09:19:03.660Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 10
+    "day": 11
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 18
+        "QuantidadeDeFases": 20
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -289599,7 +289599,7 @@
             },
             {
               "id": "b82c4e6c-af2a-4975-a284-14f080262a05",
-              "clue": "Gridded platter for holding frozen water",
+              "clue": "Gridded platter for holding frozen water cubes",
               "answer": "ice tray",
               "normalized": "icetray"
             },
@@ -393851,367 +393851,379 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-10",
+      "key": "2026-12-11",
       "year": 2026,
       "month": 12,
-      "day": 10,
+      "day": 11,
       "small": {
-        "puzzleId": "79506adb-0feb-4594-b633-6bf19ca273eb",
+        "puzzleId": "116be507-a8e3-4ac4-bbda-de1948812122",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "0ada6c90-6fd9-4c2a-b7a2-77a0ebe9bf6b",
-            "clue": "Average level of the sea, abbreviated",
-            "answer": "msl",
-            "normalized": "msl"
+            "id": "18d77e36-a244-4af1-8618-19089f1ff03e",
+            "clue": "Abbreviation for International Labour Organisation",
+            "answer": "ilo",
+            "normalized": "ilo"
           },
           {
-            "id": "f71a22a4-0d2b-4047-b13e-0904b1628eb7",
-            "clue": "Line of stitches on the inside of a garment",
-            "answer": "seam",
-            "normalized": "seam"
+            "id": "83f1741c-f4b8-4f2a-b460-81abbdc6a9f4",
+            "clue": "Small piece or part that has been left over",
+            "answer": "scrap",
+            "normalized": "scrap"
           },
           {
-            "id": "83c3152d-776d-4c61-9dbd-431188c5b121",
-            "clue": "The former name of Tata Motors",
-            "answer": "telco",
-            "normalized": "telco"
+            "id": "5bd82c50-3140-4cc4-8791-fcdcbe0c857a",
+            "clue": "__ couture, French term for high fashion",
+            "answer": "haute",
+            "normalized": "haute"
           },
           {
-            "id": "7eba4ff0-dbeb-461c-a553-08895aae326b",
-            "clue": "Desert animal with a hump on its back",
-            "answer": "camel",
-            "normalized": "camel"
+            "id": "c4e87a8a-d2e5-4368-941f-014555ad3ec7",
+            "clue": "The Empire Strikes Back director Kershner",
+            "answer": "irvin",
+            "normalized": "irvin"
           },
           {
-            "id": "56fef5e5-0c5e-45a2-ad01-4c74990269d3",
-            "clue": "Shoulder __, flat bone of the back and upper arm",
-            "answer": "blade",
-            "normalized": "blade"
+            "id": "50c819fd-99ea-4689-8652-cde5fc3e36fa",
+            "clue": "Breads that could be peshwari or garlic",
+            "answer": "naans",
+            "normalized": "naans"
           },
           {
-            "id": "d2e0d025-f370-4060-9927-ecb458b438bf",
-            "clue": "Pidilite's epoxy putty for sealing leaks",
-            "answer": "m-seal",
-            "normalized": "mseal"
+            "id": "e142c33f-aae3-4029-bf9a-0be55daa5935",
+            "clue": "Initialism for short tandem repeat, think DNA",
+            "answer": "str",
+            "normalized": "str"
           },
           {
-            "id": "2b3c17da-beb7-4081-b130-53159199311f",
-            "clue": "Sister of Marge and Patty in The Simpsons",
-            "answer": "selma",
-            "normalized": "selma"
+            "id": "58d2bcd1-d56b-47ef-840f-2a3b93a6e515",
+            "clue": "Aishwarya's debut film, directed by Mani Ratnam",
+            "answer": "iruvar",
+            "normalized": "iruvar"
           },
           {
-            "id": "46aa7e2c-b217-4a88-ab7f-1b30a7bb2623",
-            "clue": "When food or drink has been secretly contaminated",
-            "answer": "laced",
-            "normalized": "laced"
+            "id": "3b115163-60fc-4d12-a582-d979494e8b72",
+            "clue": "Ancient Roman language often used in science",
+            "answer": "latin",
+            "normalized": "latin"
           },
           {
-            "id": "e2b3183b-7ff1-4fc6-a357-f5e9d9cf2d64",
-            "clue": "Small velvety mammal that burrows underground",
-            "answer": "mole",
-            "normalized": "mole"
+            "id": "3d707478-e9fd-4e4d-a447-907f18484440",
+            "clue": "Takes a lid off a jar, for instance",
+            "answer": "opens",
+            "normalized": "opens"
           },
           {
-            "id": "d5a9ce94-e44b-434c-8d5c-7ddf3324fe09",
-            "clue": "Letters in the logo and motto of Elvis Presley",
-            "answer": "tcb",
-            "normalized": "tcb"
+            "id": "2348542a-239d-4637-bda1-7982b69bc64c",
+            "clue": "Front parts of the legs from knee to ankle",
+            "answer": "shins",
+            "normalized": "shins"
+          },
+          {
+            "id": "d6001988-452a-4dfa-91e4-e64f79897325",
+            "clue": "Unit of mass for diamonds and precious gems",
+            "answer": "carat",
+            "normalized": "carat"
           }
         ],
-        "track": "PC|LenCinY2026M12D10F0V000"
+        "track": "PC|LenCinY2026M12D11F0V000"
       },
       "mid": {
-        "puzzleId": "44a52983-c14f-4c01-9104-65d40d596567",
+        "puzzleId": "dc5438e9-3790-431a-b1a8-b6fe8b6e1c99",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "9cb7dcf5-d621-4d45-adfc-66dbe840245d",
-            "clue": "Dissolve into tears or laughter",
-            "answer": "burst",
-            "normalized": "burst"
+            "id": "4923a1e2-91f8-4bdc-b51c-5d8e6bd8638f",
+            "clue": "Francis and John Paul II",
+            "answer": "popes",
+            "normalized": "popes"
           },
           {
-            "id": "5c628139-711e-4692-8a7b-dee3edc6934e",
-            "clue": "Develop a fondness for someone, take a __",
-            "answer": "shine to",
-            "normalized": "shineto"
+            "id": "78473a40-e831-4348-9452-eae142bc3315",
+            "clue": "Small immature ovum",
+            "answer": "ovule",
+            "normalized": "ovule"
           },
           {
-            "id": "672c0b5a-66cb-459e-a814-2b5e103554a4",
-            "clue": "Nickname for Myanmar, \"The Land of the Golden __\"",
-            "answer": "pagodas",
-            "normalized": "pagodas"
+            "id": "4814555a-fd1f-459a-b763-8c616c34c2ea",
+            "clue": "Something adding a zestful flavour; a condiment",
+            "answer": "relish",
+            "normalized": "relish"
           },
           {
-            "id": "dcfb9483-2597-4c2b-b4b0-8d1cd9ca01a8",
-            "clue": "Lucknow airport's three-letter IATA code",
-            "answer": "lko",
-            "normalized": "lko"
+            "id": "542b716d-98c2-4389-b3c6-d71820ae0910",
+            "clue": "Typesetters' width measurements",
+            "answer": "ens",
+            "normalized": "ens"
           },
           {
-            "id": "43c6fba2-4db1-46cd-a921-783534766f2c",
-            "clue": "Central nervous system, initialism",
-            "answer": "cns",
-            "normalized": "cns"
+            "id": "24bb97b7-fe0f-42d7-9a9a-253a4b723ea3",
+            "clue": "Way to access individual screens in a browser",
+            "answer": "tab",
+            "normalized": "tab"
           },
           {
-            "id": "748b4178-940c-4bd3-84a1-15b71ffa6151",
-            "clue": "Run or move faster than someone",
-            "answer": "outpace",
-            "normalized": "outpace"
+            "id": "36917f14-9754-4a1c-a5e8-99bc75976086",
+            "clue": "Phrase comparing two things, often uses like or as",
+            "answer": "simile",
+            "normalized": "simile"
           },
           {
-            "id": "016bacf8-0b8b-4419-a81a-69713197ab84",
-            "clue": "Expressed scorn or contempt",
-            "answer": "sneered",
-            "normalized": "sneered"
+            "id": "b57ed323-cc03-4571-8093-8ab0b933cdd1",
+            "clue": "Dynasty that Chanakya helped overthrow",
+            "answer": "nanda",
+            "normalized": "nanda"
           },
           {
-            "id": "2c3edee5-6a31-4a82-a6f0-f18504f4a567",
-            "clue": "Model sisters Gigi and Bella",
-            "answer": "hadid",
-            "normalized": "hadid"
+            "id": "fbdfa22e-e10f-4000-a35e-e4077a298d17",
+            "clue": "Tiny speck of sand",
+            "answer": "grain",
+            "normalized": "grain"
           },
           {
-            "id": "05dc34ee-e0fc-4f80-913b-937e17ccf25c",
-            "clue": "Prejudiced, intolerant, opinionated",
-            "answer": "bigoted",
-            "normalized": "bigoted"
+            "id": "66165971-f4a7-4774-be84-a863948a983c",
+            "clue": "One of the tiny openings in the skin",
+            "answer": "pore",
+            "normalized": "pore"
           },
           {
-            "id": "8893d3e5-d6f9-462b-9c7d-a4f1a2d11ece",
-            "clue": "Game with \"wild draw four\" and \"reverse\"",
-            "answer": "uno",
-            "normalized": "uno"
+            "id": "1e5844a4-1a38-43bf-bdfd-f169131c8eab",
+            "clue": "A stove's enclosed cousin, plural",
+            "answer": "ovens",
+            "normalized": "ovens"
           },
           {
-            "id": "001e9c79-dc7a-4aaa-917a-79b166aceafc",
-            "clue": "Shown when removing a player off a football game",
-            "answer": "red card",
-            "normalized": "redcard"
+            "id": "dff59fd3-d790-49ab-afb2-2996865e2245",
+            "clue": "Beating, like a heart",
+            "answer": "pulsing",
+            "normalized": "pulsing"
           },
           {
-            "id": "4f59fc59-9006-4ac4-aabb-1630a2b71342",
-            "clue": "A boxer's position; posture",
-            "answer": "stance",
-            "normalized": "stance"
+            "id": "2b717809-9631-482c-84ab-d992a517716a",
+            "clue": "Biblical priest of Shiloh who raised Samuel",
+            "answer": "eli",
+            "normalized": "eli"
           },
           {
-            "id": "41476796-b2a6-4572-a1ae-e47a8136d14b",
-            "clue": "Threw away carelessly",
-            "answer": "tossed",
-            "normalized": "tossed"
+            "id": "ed7a18a4-9700-49b2-8e98-30079852f1f4",
+            "clue": "Six stanzas of six lines",
+            "answer": "sestina",
+            "normalized": "sestina"
           },
           {
-            "id": "009adddb-44fa-4b3a-9f33-2b8c4458083c",
-            "clue": "The __ as you jump in a puddle with boots on",
-            "answer": "splosh",
-            "normalized": "splosh"
+            "id": "c81cf288-21b9-4c8f-8ae6-186a6359c3f5",
+            "clue": "Yellow spice often ground fresh in a spice grinder",
+            "answer": "haldi",
+            "normalized": "haldi"
           },
           {
-            "id": "f67d7123-dccd-40df-a63d-63335b1bb283",
-            "clue": "__ Matata, \"No Worries\" Lion King song",
-            "answer": "hakuna",
-            "normalized": "hakuna"
+            "id": "8377349d-1a4e-4bd8-ac81-033535c9839a",
+            "clue": "Kidney, flageolet, green, or pinto",
+            "answer": "bean",
+            "normalized": "bean"
           },
           {
-            "id": "e4c8d9b6-d64a-48a1-b5f1-46b6a2444421",
-            "clue": "Acronym for Prince Edward Island",
-            "answer": "pei",
-            "normalized": "pei"
+            "id": "1fc50e05-7a39-4899-b46a-980c9dacb42f",
+            "clue": "Mark, stain, or disfigure",
+            "answer": "mar",
+            "normalized": "mar"
           }
         ],
-        "track": "PC|LenCinY2026M12D10F1V000"
+        "track": "PC|LenCinY2026M12D11F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-10",
+      "key": "2026-12-11",
       "year": 2026,
       "month": 12,
-      "day": 10,
+      "day": 11,
       "small": {
-        "puzzleId": "79506adb-0feb-4594-b633-6bf19ca273eb",
+        "puzzleId": "116be507-a8e3-4ac4-bbda-de1948812122",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "0ada6c90-6fd9-4c2a-b7a2-77a0ebe9bf6b",
-            "clue": "Average level of the sea, abbreviated",
-            "answer": "msl",
-            "normalized": "msl"
+            "id": "18d77e36-a244-4af1-8618-19089f1ff03e",
+            "clue": "Abbreviation for International Labour Organisation",
+            "answer": "ilo",
+            "normalized": "ilo"
           },
           {
-            "id": "f71a22a4-0d2b-4047-b13e-0904b1628eb7",
-            "clue": "Line of stitches on the inside of a garment",
-            "answer": "seam",
-            "normalized": "seam"
+            "id": "83f1741c-f4b8-4f2a-b460-81abbdc6a9f4",
+            "clue": "Small piece or part that has been left over",
+            "answer": "scrap",
+            "normalized": "scrap"
           },
           {
-            "id": "83c3152d-776d-4c61-9dbd-431188c5b121",
-            "clue": "The former name of Tata Motors",
-            "answer": "telco",
-            "normalized": "telco"
+            "id": "5bd82c50-3140-4cc4-8791-fcdcbe0c857a",
+            "clue": "__ couture, French term for high fashion",
+            "answer": "haute",
+            "normalized": "haute"
           },
           {
-            "id": "7eba4ff0-dbeb-461c-a553-08895aae326b",
-            "clue": "Desert animal with a hump on its back",
-            "answer": "camel",
-            "normalized": "camel"
+            "id": "c4e87a8a-d2e5-4368-941f-014555ad3ec7",
+            "clue": "The Empire Strikes Back director Kershner",
+            "answer": "irvin",
+            "normalized": "irvin"
           },
           {
-            "id": "56fef5e5-0c5e-45a2-ad01-4c74990269d3",
-            "clue": "Shoulder __, flat bone of the back and upper arm",
-            "answer": "blade",
-            "normalized": "blade"
+            "id": "50c819fd-99ea-4689-8652-cde5fc3e36fa",
+            "clue": "Breads that could be peshwari or garlic",
+            "answer": "naans",
+            "normalized": "naans"
           },
           {
-            "id": "d2e0d025-f370-4060-9927-ecb458b438bf",
-            "clue": "Pidilite's epoxy putty for sealing leaks",
-            "answer": "m-seal",
-            "normalized": "mseal"
+            "id": "e142c33f-aae3-4029-bf9a-0be55daa5935",
+            "clue": "Initialism for short tandem repeat, think DNA",
+            "answer": "str",
+            "normalized": "str"
           },
           {
-            "id": "2b3c17da-beb7-4081-b130-53159199311f",
-            "clue": "Sister of Marge and Patty in The Simpsons",
-            "answer": "selma",
-            "normalized": "selma"
+            "id": "58d2bcd1-d56b-47ef-840f-2a3b93a6e515",
+            "clue": "Aishwarya's debut film, directed by Mani Ratnam",
+            "answer": "iruvar",
+            "normalized": "iruvar"
           },
           {
-            "id": "46aa7e2c-b217-4a88-ab7f-1b30a7bb2623",
-            "clue": "When food or drink has been secretly contaminated",
-            "answer": "laced",
-            "normalized": "laced"
+            "id": "3b115163-60fc-4d12-a582-d979494e8b72",
+            "clue": "Ancient Roman language often used in science",
+            "answer": "latin",
+            "normalized": "latin"
           },
           {
-            "id": "e2b3183b-7ff1-4fc6-a357-f5e9d9cf2d64",
-            "clue": "Small velvety mammal that burrows underground",
-            "answer": "mole",
-            "normalized": "mole"
+            "id": "3d707478-e9fd-4e4d-a447-907f18484440",
+            "clue": "Takes a lid off a jar, for instance",
+            "answer": "opens",
+            "normalized": "opens"
           },
           {
-            "id": "d5a9ce94-e44b-434c-8d5c-7ddf3324fe09",
-            "clue": "Letters in the logo and motto of Elvis Presley",
-            "answer": "tcb",
-            "normalized": "tcb"
+            "id": "2348542a-239d-4637-bda1-7982b69bc64c",
+            "clue": "Front parts of the legs from knee to ankle",
+            "answer": "shins",
+            "normalized": "shins"
+          },
+          {
+            "id": "d6001988-452a-4dfa-91e4-e64f79897325",
+            "clue": "Unit of mass for diamonds and precious gems",
+            "answer": "carat",
+            "normalized": "carat"
           }
         ],
-        "track": "PC|LenCinY2026M12D10F0V000"
+        "track": "PC|LenCinY2026M12D11F0V000"
       },
       "mid": {
-        "puzzleId": "44a52983-c14f-4c01-9104-65d40d596567",
+        "puzzleId": "dc5438e9-3790-431a-b1a8-b6fe8b6e1c99",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "9cb7dcf5-d621-4d45-adfc-66dbe840245d",
-            "clue": "Dissolve into tears or laughter",
-            "answer": "burst",
-            "normalized": "burst"
+            "id": "4923a1e2-91f8-4bdc-b51c-5d8e6bd8638f",
+            "clue": "Francis and John Paul II",
+            "answer": "popes",
+            "normalized": "popes"
           },
           {
-            "id": "5c628139-711e-4692-8a7b-dee3edc6934e",
-            "clue": "Develop a fondness for someone, take a __",
-            "answer": "shine to",
-            "normalized": "shineto"
+            "id": "78473a40-e831-4348-9452-eae142bc3315",
+            "clue": "Small immature ovum",
+            "answer": "ovule",
+            "normalized": "ovule"
           },
           {
-            "id": "672c0b5a-66cb-459e-a814-2b5e103554a4",
-            "clue": "Nickname for Myanmar, \"The Land of the Golden __\"",
-            "answer": "pagodas",
-            "normalized": "pagodas"
+            "id": "4814555a-fd1f-459a-b763-8c616c34c2ea",
+            "clue": "Something adding a zestful flavour; a condiment",
+            "answer": "relish",
+            "normalized": "relish"
           },
           {
-            "id": "dcfb9483-2597-4c2b-b4b0-8d1cd9ca01a8",
-            "clue": "Lucknow airport's three-letter IATA code",
-            "answer": "lko",
-            "normalized": "lko"
+            "id": "542b716d-98c2-4389-b3c6-d71820ae0910",
+            "clue": "Typesetters' width measurements",
+            "answer": "ens",
+            "normalized": "ens"
           },
           {
-            "id": "43c6fba2-4db1-46cd-a921-783534766f2c",
-            "clue": "Central nervous system, initialism",
-            "answer": "cns",
-            "normalized": "cns"
+            "id": "24bb97b7-fe0f-42d7-9a9a-253a4b723ea3",
+            "clue": "Way to access individual screens in a browser",
+            "answer": "tab",
+            "normalized": "tab"
           },
           {
-            "id": "748b4178-940c-4bd3-84a1-15b71ffa6151",
-            "clue": "Run or move faster than someone",
-            "answer": "outpace",
-            "normalized": "outpace"
+            "id": "36917f14-9754-4a1c-a5e8-99bc75976086",
+            "clue": "Phrase comparing two things, often uses like or as",
+            "answer": "simile",
+            "normalized": "simile"
           },
           {
-            "id": "016bacf8-0b8b-4419-a81a-69713197ab84",
-            "clue": "Expressed scorn or contempt",
-            "answer": "sneered",
-            "normalized": "sneered"
+            "id": "b57ed323-cc03-4571-8093-8ab0b933cdd1",
+            "clue": "Dynasty that Chanakya helped overthrow",
+            "answer": "nanda",
+            "normalized": "nanda"
           },
           {
-            "id": "2c3edee5-6a31-4a82-a6f0-f18504f4a567",
-            "clue": "Model sisters Gigi and Bella",
-            "answer": "hadid",
-            "normalized": "hadid"
+            "id": "fbdfa22e-e10f-4000-a35e-e4077a298d17",
+            "clue": "Tiny speck of sand",
+            "answer": "grain",
+            "normalized": "grain"
           },
           {
-            "id": "05dc34ee-e0fc-4f80-913b-937e17ccf25c",
-            "clue": "Prejudiced, intolerant, opinionated",
-            "answer": "bigoted",
-            "normalized": "bigoted"
+            "id": "66165971-f4a7-4774-be84-a863948a983c",
+            "clue": "One of the tiny openings in the skin",
+            "answer": "pore",
+            "normalized": "pore"
           },
           {
-            "id": "8893d3e5-d6f9-462b-9c7d-a4f1a2d11ece",
-            "clue": "Game with \"wild draw four\" and \"reverse\"",
-            "answer": "uno",
-            "normalized": "uno"
+            "id": "1e5844a4-1a38-43bf-bdfd-f169131c8eab",
+            "clue": "A stove's enclosed cousin, plural",
+            "answer": "ovens",
+            "normalized": "ovens"
           },
           {
-            "id": "001e9c79-dc7a-4aaa-917a-79b166aceafc",
-            "clue": "Shown when removing a player off a football game",
-            "answer": "red card",
-            "normalized": "redcard"
+            "id": "dff59fd3-d790-49ab-afb2-2996865e2245",
+            "clue": "Beating, like a heart",
+            "answer": "pulsing",
+            "normalized": "pulsing"
           },
           {
-            "id": "4f59fc59-9006-4ac4-aabb-1630a2b71342",
-            "clue": "A boxer's position; posture",
-            "answer": "stance",
-            "normalized": "stance"
+            "id": "2b717809-9631-482c-84ab-d992a517716a",
+            "clue": "Biblical priest of Shiloh who raised Samuel",
+            "answer": "eli",
+            "normalized": "eli"
           },
           {
-            "id": "41476796-b2a6-4572-a1ae-e47a8136d14b",
-            "clue": "Threw away carelessly",
-            "answer": "tossed",
-            "normalized": "tossed"
+            "id": "ed7a18a4-9700-49b2-8e98-30079852f1f4",
+            "clue": "Six stanzas of six lines",
+            "answer": "sestina",
+            "normalized": "sestina"
           },
           {
-            "id": "009adddb-44fa-4b3a-9f33-2b8c4458083c",
-            "clue": "The __ as you jump in a puddle with boots on",
-            "answer": "splosh",
-            "normalized": "splosh"
+            "id": "c81cf288-21b9-4c8f-8ae6-186a6359c3f5",
+            "clue": "Yellow spice often ground fresh in a spice grinder",
+            "answer": "haldi",
+            "normalized": "haldi"
           },
           {
-            "id": "f67d7123-dccd-40df-a63d-63335b1bb283",
-            "clue": "__ Matata, \"No Worries\" Lion King song",
-            "answer": "hakuna",
-            "normalized": "hakuna"
+            "id": "8377349d-1a4e-4bd8-ac81-033535c9839a",
+            "clue": "Kidney, flageolet, green, or pinto",
+            "answer": "bean",
+            "normalized": "bean"
           },
           {
-            "id": "e4c8d9b6-d64a-48a1-b5f1-46b6a2444421",
-            "clue": "Acronym for Prince Edward Island",
-            "answer": "pei",
-            "normalized": "pei"
+            "id": "1fc50e05-7a39-4899-b46a-980c9dacb42f",
+            "clue": "Mark, stain, or disfigure",
+            "answer": "mar",
+            "normalized": "mar"
           }
         ],
-        "track": "PC|LenCinY2026M12D10F1V000"
+        "track": "PC|LenCinY2026M12D11F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394417,21 +394429,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "aDqRYveB2Q+klnGdoQEFD7pfw8ZG5cmvLXco+c0ou4ypmfSjcJBCMb1x10kXQhYOQd4EWa5qHPQHyoXwO2schxqyfVl6v4MwX3lWcKimDf8KN/w70dtmWmYfDy7YNVhNSPxR+qo4iWeqvHlqj+PhZiCY0NHhp/a0vhQEoU1hH8A7pXP7z3oBmqtesfwjBRpcL99c7qCJFmA/qElKUTVVjIoaKmvEyNZu0BKU+sXMWyD0VkuSYX86lvOVA5qFu/ZTZu/pkN7USrGAw6bZ79pHIQXmy2qzpUPO1Ui9vMukIhg="
+        "iSJ3xaF+JTi2qGqm7mJNnXRH5YCP2YLXV6SwdImzjqQePWPyeuifr/9+BoOCt1KvRrfhNSqVC/r8VOD5khRAMsTVNBo3cSuMKdIY8L7Bu0tWhGJ6EQsDhG2qEJFqi7YLsWJWjKNFwMOaurUgWb8GWnWyTYMS0BMI4Eq+PHBeHK6Sva3r7rfu4/hThFlvni2C+7olULdUHt4BDhaGhy3djzmKCwiFU0CX1uF0JKXC8Ht+NCfcD4sGy4R12o+VslpIL+xFTSv6FFsrbgjqIgsZtG3NzDl+LPZ4Ke/BdeGncq4="
       ]
     },
     "decrypted": {
-      "Id": "f46fae9b-c260-43d4-b44f-576248bc0a79",
-      "Date": "2026-12-10T00:00:00Z",
+      "Id": "13d0d951-fec3-4a2d-beb1-001e00b78597",
+      "Date": "2026-12-11T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "tiger",
-      "NormalizedPassword": "tiger",
+      "Password": "mourn",
+      "NormalizedPassword": "mourn",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-10T13:15:54.6410000+05:30",
-    "hash": "8bc93a983349774d20b235f477432352",
+    "dtu": "2026-12-11T14:49:03.6600000+05:30",
+    "hash": "edb7c2a39d512343e943642bc82f5db0",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
