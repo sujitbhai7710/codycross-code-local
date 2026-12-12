@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T09:19:03.660Z",
+  "generatedAt": "2026-12-12T09:49:20.141Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 11
+    "day": 12
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 20
+        "QuantidadeDeFases": 22
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -393851,379 +393851,355 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-11",
+      "key": "2026-12-12",
       "year": 2026,
       "month": 12,
-      "day": 11,
+      "day": 12,
       "small": {
-        "puzzleId": "116be507-a8e3-4ac4-bbda-de1948812122",
+        "puzzleId": "0129fafe-3406-4946-90b3-6b2863be3765",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "18d77e36-a244-4af1-8618-19089f1ff03e",
-            "clue": "Abbreviation for International Labour Organisation",
-            "answer": "ilo",
-            "normalized": "ilo"
+            "id": "4086562d-5513-4ea2-b75c-05b2bf7f01f7",
+            "clue": "Very angry",
+            "answer": "livid",
+            "normalized": "livid"
           },
           {
-            "id": "83f1741c-f4b8-4f2a-b460-81abbdc6a9f4",
-            "clue": "Small piece or part that has been left over",
-            "answer": "scrap",
-            "normalized": "scrap"
+            "id": "51708df3-b52e-4a1a-9498-98f12c6291a5",
+            "clue": "Electrode that is paired with a cathode",
+            "answer": "anode",
+            "normalized": "anode"
           },
           {
-            "id": "5bd82c50-3140-4cc4-8791-fcdcbe0c857a",
-            "clue": "__ couture, French term for high fashion",
-            "answer": "haute",
-            "normalized": "haute"
+            "id": "bed7ea8b-3dbd-4dcf-880c-4a9f097413d8",
+            "clue": "Elder of the two Obama daughters",
+            "answer": "malia",
+            "normalized": "malia"
           },
           {
-            "id": "c4e87a8a-d2e5-4368-941f-014555ad3ec7",
-            "clue": "The Empire Strikes Back director Kershner",
-            "answer": "irvin",
-            "normalized": "irvin"
+            "id": "0b54a6e4-94b5-4b28-af0a-b65fbdc08125",
+            "clue": "Computer language family developed in 1958",
+            "answer": "algol",
+            "normalized": "algol"
           },
           {
-            "id": "50c819fd-99ea-4689-8652-cde5fc3e36fa",
-            "clue": "Breads that could be peshwari or garlic",
-            "answer": "naans",
-            "normalized": "naans"
+            "id": "2346233d-c04f-4387-8daf-141c2eb8f738",
+            "clue": "These strips block the light in a set of blinds",
+            "answer": "slats",
+            "normalized": "slats"
           },
           {
-            "id": "e142c33f-aae3-4029-bf9a-0be55daa5935",
-            "clue": "Initialism for short tandem repeat, think DNA",
-            "answer": "str",
-            "normalized": "str"
+            "id": "20831668-97c2-4990-b8ca-63f7fdf2ccdb",
+            "clue": "Tibetan Buddhist teachers like the Dalai one",
+            "answer": "lamas",
+            "normalized": "lamas"
           },
           {
-            "id": "58d2bcd1-d56b-47ef-840f-2a3b93a6e515",
-            "clue": "Aishwarya's debut film, directed by Mani Ratnam",
-            "answer": "iruvar",
-            "normalized": "iruvar"
+            "id": "22bd0fe5-8a43-4184-9e31-0f7d21489338",
+            "clue": "Including everything together",
+            "answer": "in all",
+            "normalized": "inall"
           },
           {
-            "id": "3b115163-60fc-4d12-a582-d979494e8b72",
-            "clue": "Ancient Roman language often used in science",
-            "answer": "latin",
-            "normalized": "latin"
+            "id": "ec96a4db-bb7f-42bc-b2da-2ee7d8e47829",
+            "clue": "Europe's longest river, flowing through Russia",
+            "answer": "volga",
+            "normalized": "volga"
           },
           {
-            "id": "3d707478-e9fd-4e4d-a447-907f18484440",
-            "clue": "Takes a lid off a jar, for instance",
-            "answer": "opens",
-            "normalized": "opens"
+            "id": "3eb6b07d-fdff-4d4f-b280-02137eccd242",
+            "clue": "Fyodor Dostoevsky novel, The __",
+            "answer": "idiot",
+            "normalized": "idiot"
           },
           {
-            "id": "2348542a-239d-4637-bda1-7982b69bc64c",
-            "clue": "Front parts of the legs from knee to ankle",
-            "answer": "shins",
-            "normalized": "shins"
-          },
-          {
-            "id": "d6001988-452a-4dfa-91e4-e64f79897325",
-            "clue": "Unit of mass for diamonds and precious gems",
-            "answer": "carat",
-            "normalized": "carat"
+            "id": "31df8080-60fd-4333-ab85-57db4365edb2",
+            "clue": "Bargains, sales",
+            "answer": "deals",
+            "normalized": "deals"
           }
         ],
-        "track": "PC|LenCinY2026M12D11F0V000"
+        "track": "PC|LenCinY2026M12D12F0V000"
       },
       "mid": {
-        "puzzleId": "dc5438e9-3790-431a-b1a8-b6fe8b6e1c99",
+        "puzzleId": "3b9da745-586e-4101-9802-a3ec21093571",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "4923a1e2-91f8-4bdc-b51c-5d8e6bd8638f",
-            "clue": "Francis and John Paul II",
-            "answer": "popes",
-            "normalized": "popes"
+            "id": "97f8b397-27d5-4128-be75-05faa4dac8d2",
+            "clue": "Uppermost",
+            "answer": "top",
+            "normalized": "top"
           },
           {
-            "id": "78473a40-e831-4348-9452-eae142bc3315",
-            "clue": "Small immature ovum",
-            "answer": "ovule",
-            "normalized": "ovule"
+            "id": "afd61481-525a-4236-81b0-ac499eca32ef",
+            "clue": "Tiny bit",
+            "answer": "iota",
+            "normalized": "iota"
           },
           {
-            "id": "4814555a-fd1f-459a-b763-8c616c34c2ea",
-            "clue": "Something adding a zestful flavour; a condiment",
-            "answer": "relish",
-            "normalized": "relish"
+            "id": "575c9fbd-e692-45ab-8ad5-4db9b71a08eb",
+            "clue": "A twisted ankle or wrist",
+            "answer": "sprain",
+            "normalized": "sprain"
           },
           {
-            "id": "542b716d-98c2-4389-b3c6-d71820ae0910",
-            "clue": "Typesetters' width measurements",
-            "answer": "ens",
-            "normalized": "ens"
+            "id": "adae32ea-cb05-4301-908e-8d43f774a5a8",
+            "clue": "Corpus __, feast on Thursday after Trinity Sunday",
+            "answer": "christi",
+            "normalized": "christi"
           },
           {
-            "id": "24bb97b7-fe0f-42d7-9a9a-253a4b723ea3",
-            "clue": "Way to access individual screens in a browser",
-            "answer": "tab",
-            "normalized": "tab"
+            "id": "1dc611f7-80b1-4382-9603-f3c9ee1159e8",
+            "clue": "Related to religious belief in non-intervening god",
+            "answer": "deistic",
+            "normalized": "deistic"
           },
           {
-            "id": "36917f14-9754-4a1c-a5e8-99bc75976086",
-            "clue": "Phrase comparing two things, often uses like or as",
-            "answer": "simile",
-            "normalized": "simile"
+            "id": "dfc50eae-d6ae-4b32-bdb5-fb3a75ab1aa1",
+            "clue": "Disney series with the Ashleys and T.J. Detweiler",
+            "answer": "recess",
+            "normalized": "recess"
           },
           {
-            "id": "b57ed323-cc03-4571-8093-8ab0b933cdd1",
-            "clue": "Dynasty that Chanakya helped overthrow",
-            "answer": "nanda",
-            "normalized": "nanda"
+            "id": "19192b80-4cdc-4e66-a239-b0accb3f0ed6",
+            "clue": "Bauxite, pitchblende, siderite, for example",
+            "answer": "ores",
+            "normalized": "ores"
           },
           {
-            "id": "fbdfa22e-e10f-4000-a35e-e4077a298d17",
-            "clue": "Tiny speck of sand",
-            "answer": "grain",
-            "normalized": "grain"
+            "id": "46792ae5-8a23-4631-aea1-8f5c9a3e9f9f",
+            "clue": "Currency code for the Moroccan dirham",
+            "answer": "mad",
+            "normalized": "mad"
           },
           {
-            "id": "66165971-f4a7-4774-be84-a863948a983c",
-            "clue": "One of the tiny openings in the skin",
-            "answer": "pore",
-            "normalized": "pore"
+            "id": "9e959ca3-520d-4ec8-83ec-03b48ead2ac4",
+            "clue": "Words of congratulations while raising a glass",
+            "answer": "toasts",
+            "normalized": "toasts"
           },
           {
-            "id": "1e5844a4-1a38-43bf-bdfd-f169131c8eab",
-            "clue": "A stove's enclosed cousin, plural",
-            "answer": "ovens",
-            "normalized": "ovens"
+            "id": "148e6d3e-f204-4882-a067-f7573fa2bfda",
+            "clue": "__ media, another word for a middle ear infection",
+            "answer": "otitis",
+            "normalized": "otitis"
           },
           {
-            "id": "dff59fd3-d790-49ab-afb2-2996865e2245",
-            "clue": "Beating, like a heart",
-            "answer": "pulsing",
-            "normalized": "pulsing"
+            "id": "aa8a360d-f205-4c0b-aeb2-763f212765e0",
+            "clue": "Frenzy of fear",
+            "answer": "panic",
+            "normalized": "panic"
           },
           {
-            "id": "2b717809-9631-482c-84ab-d992a517716a",
-            "clue": "Biblical priest of Shiloh who raised Samuel",
-            "answer": "eli",
-            "normalized": "eli"
+            "id": "fcda29ec-f85e-4e69-9b18-5223d7bcb90b",
+            "clue": "The coloured parts of your eyes",
+            "answer": "irises",
+            "normalized": "irises"
           },
           {
-            "id": "ed7a18a4-9700-49b2-8e98-30079852f1f4",
-            "clue": "Six stanzas of six lines",
-            "answer": "sestina",
-            "normalized": "sestina"
+            "id": "240dcb31-0579-4211-a115-177f63e6faee",
+            "clue": "A sweet pudding made with semolina",
+            "answer": "sheera",
+            "normalized": "sheera"
           },
           {
-            "id": "c81cf288-21b9-4c8f-8ae6-186a6359c3f5",
-            "clue": "Yellow spice often ground fresh in a spice grinder",
-            "answer": "haldi",
-            "normalized": "haldi"
+            "id": "988bc596-4fd5-4768-88cd-de9e1af58775",
+            "clue": "Given monetary value, allocated a cost",
+            "answer": "priced",
+            "normalized": "priced"
           },
           {
-            "id": "8377349d-1a4e-4bd8-ac81-033535c9839a",
-            "clue": "Kidney, flageolet, green, or pinto",
-            "answer": "bean",
-            "normalized": "bean"
-          },
-          {
-            "id": "1fc50e05-7a39-4899-b46a-980c9dacb42f",
-            "clue": "Mark, stain, or disfigure",
-            "answer": "mar",
-            "normalized": "mar"
+            "id": "7b33cf15-0174-4702-8960-0d3112c07bfb",
+            "clue": "Computer data disc that can't be altered",
+            "answer": "cd-rom",
+            "normalized": "cdrom"
           }
         ],
-        "track": "PC|LenCinY2026M12D11F1V000"
+        "track": "PC|LenCinY2026M12D12F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-11",
+      "key": "2026-12-12",
       "year": 2026,
       "month": 12,
-      "day": 11,
+      "day": 12,
       "small": {
-        "puzzleId": "116be507-a8e3-4ac4-bbda-de1948812122",
+        "puzzleId": "0129fafe-3406-4946-90b3-6b2863be3765",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "18d77e36-a244-4af1-8618-19089f1ff03e",
-            "clue": "Abbreviation for International Labour Organisation",
-            "answer": "ilo",
-            "normalized": "ilo"
+            "id": "4086562d-5513-4ea2-b75c-05b2bf7f01f7",
+            "clue": "Very angry",
+            "answer": "livid",
+            "normalized": "livid"
           },
           {
-            "id": "83f1741c-f4b8-4f2a-b460-81abbdc6a9f4",
-            "clue": "Small piece or part that has been left over",
-            "answer": "scrap",
-            "normalized": "scrap"
+            "id": "51708df3-b52e-4a1a-9498-98f12c6291a5",
+            "clue": "Electrode that is paired with a cathode",
+            "answer": "anode",
+            "normalized": "anode"
           },
           {
-            "id": "5bd82c50-3140-4cc4-8791-fcdcbe0c857a",
-            "clue": "__ couture, French term for high fashion",
-            "answer": "haute",
-            "normalized": "haute"
+            "id": "bed7ea8b-3dbd-4dcf-880c-4a9f097413d8",
+            "clue": "Elder of the two Obama daughters",
+            "answer": "malia",
+            "normalized": "malia"
           },
           {
-            "id": "c4e87a8a-d2e5-4368-941f-014555ad3ec7",
-            "clue": "The Empire Strikes Back director Kershner",
-            "answer": "irvin",
-            "normalized": "irvin"
+            "id": "0b54a6e4-94b5-4b28-af0a-b65fbdc08125",
+            "clue": "Computer language family developed in 1958",
+            "answer": "algol",
+            "normalized": "algol"
           },
           {
-            "id": "50c819fd-99ea-4689-8652-cde5fc3e36fa",
-            "clue": "Breads that could be peshwari or garlic",
-            "answer": "naans",
-            "normalized": "naans"
+            "id": "2346233d-c04f-4387-8daf-141c2eb8f738",
+            "clue": "These strips block the light in a set of blinds",
+            "answer": "slats",
+            "normalized": "slats"
           },
           {
-            "id": "e142c33f-aae3-4029-bf9a-0be55daa5935",
-            "clue": "Initialism for short tandem repeat, think DNA",
-            "answer": "str",
-            "normalized": "str"
+            "id": "20831668-97c2-4990-b8ca-63f7fdf2ccdb",
+            "clue": "Tibetan Buddhist teachers like the Dalai one",
+            "answer": "lamas",
+            "normalized": "lamas"
           },
           {
-            "id": "58d2bcd1-d56b-47ef-840f-2a3b93a6e515",
-            "clue": "Aishwarya's debut film, directed by Mani Ratnam",
-            "answer": "iruvar",
-            "normalized": "iruvar"
+            "id": "22bd0fe5-8a43-4184-9e31-0f7d21489338",
+            "clue": "Including everything together",
+            "answer": "in all",
+            "normalized": "inall"
           },
           {
-            "id": "3b115163-60fc-4d12-a582-d979494e8b72",
-            "clue": "Ancient Roman language often used in science",
-            "answer": "latin",
-            "normalized": "latin"
+            "id": "ec96a4db-bb7f-42bc-b2da-2ee7d8e47829",
+            "clue": "Europe's longest river, flowing through Russia",
+            "answer": "volga",
+            "normalized": "volga"
           },
           {
-            "id": "3d707478-e9fd-4e4d-a447-907f18484440",
-            "clue": "Takes a lid off a jar, for instance",
-            "answer": "opens",
-            "normalized": "opens"
+            "id": "3eb6b07d-fdff-4d4f-b280-02137eccd242",
+            "clue": "Fyodor Dostoevsky novel, The __",
+            "answer": "idiot",
+            "normalized": "idiot"
           },
           {
-            "id": "2348542a-239d-4637-bda1-7982b69bc64c",
-            "clue": "Front parts of the legs from knee to ankle",
-            "answer": "shins",
-            "normalized": "shins"
-          },
-          {
-            "id": "d6001988-452a-4dfa-91e4-e64f79897325",
-            "clue": "Unit of mass for diamonds and precious gems",
-            "answer": "carat",
-            "normalized": "carat"
+            "id": "31df8080-60fd-4333-ab85-57db4365edb2",
+            "clue": "Bargains, sales",
+            "answer": "deals",
+            "normalized": "deals"
           }
         ],
-        "track": "PC|LenCinY2026M12D11F0V000"
+        "track": "PC|LenCinY2026M12D12F0V000"
       },
       "mid": {
-        "puzzleId": "dc5438e9-3790-431a-b1a8-b6fe8b6e1c99",
+        "puzzleId": "3b9da745-586e-4101-9802-a3ec21093571",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "4923a1e2-91f8-4bdc-b51c-5d8e6bd8638f",
-            "clue": "Francis and John Paul II",
-            "answer": "popes",
-            "normalized": "popes"
+            "id": "97f8b397-27d5-4128-be75-05faa4dac8d2",
+            "clue": "Uppermost",
+            "answer": "top",
+            "normalized": "top"
           },
           {
-            "id": "78473a40-e831-4348-9452-eae142bc3315",
-            "clue": "Small immature ovum",
-            "answer": "ovule",
-            "normalized": "ovule"
+            "id": "afd61481-525a-4236-81b0-ac499eca32ef",
+            "clue": "Tiny bit",
+            "answer": "iota",
+            "normalized": "iota"
           },
           {
-            "id": "4814555a-fd1f-459a-b763-8c616c34c2ea",
-            "clue": "Something adding a zestful flavour; a condiment",
-            "answer": "relish",
-            "normalized": "relish"
+            "id": "575c9fbd-e692-45ab-8ad5-4db9b71a08eb",
+            "clue": "A twisted ankle or wrist",
+            "answer": "sprain",
+            "normalized": "sprain"
           },
           {
-            "id": "542b716d-98c2-4389-b3c6-d71820ae0910",
-            "clue": "Typesetters' width measurements",
-            "answer": "ens",
-            "normalized": "ens"
+            "id": "adae32ea-cb05-4301-908e-8d43f774a5a8",
+            "clue": "Corpus __, feast on Thursday after Trinity Sunday",
+            "answer": "christi",
+            "normalized": "christi"
           },
           {
-            "id": "24bb97b7-fe0f-42d7-9a9a-253a4b723ea3",
-            "clue": "Way to access individual screens in a browser",
-            "answer": "tab",
-            "normalized": "tab"
+            "id": "1dc611f7-80b1-4382-9603-f3c9ee1159e8",
+            "clue": "Related to religious belief in non-intervening god",
+            "answer": "deistic",
+            "normalized": "deistic"
           },
           {
-            "id": "36917f14-9754-4a1c-a5e8-99bc75976086",
-            "clue": "Phrase comparing two things, often uses like or as",
-            "answer": "simile",
-            "normalized": "simile"
+            "id": "dfc50eae-d6ae-4b32-bdb5-fb3a75ab1aa1",
+            "clue": "Disney series with the Ashleys and T.J. Detweiler",
+            "answer": "recess",
+            "normalized": "recess"
           },
           {
-            "id": "b57ed323-cc03-4571-8093-8ab0b933cdd1",
-            "clue": "Dynasty that Chanakya helped overthrow",
-            "answer": "nanda",
-            "normalized": "nanda"
+            "id": "19192b80-4cdc-4e66-a239-b0accb3f0ed6",
+            "clue": "Bauxite, pitchblende, siderite, for example",
+            "answer": "ores",
+            "normalized": "ores"
           },
           {
-            "id": "fbdfa22e-e10f-4000-a35e-e4077a298d17",
-            "clue": "Tiny speck of sand",
-            "answer": "grain",
-            "normalized": "grain"
+            "id": "46792ae5-8a23-4631-aea1-8f5c9a3e9f9f",
+            "clue": "Currency code for the Moroccan dirham",
+            "answer": "mad",
+            "normalized": "mad"
           },
           {
-            "id": "66165971-f4a7-4774-be84-a863948a983c",
-            "clue": "One of the tiny openings in the skin",
-            "answer": "pore",
-            "normalized": "pore"
+            "id": "9e959ca3-520d-4ec8-83ec-03b48ead2ac4",
+            "clue": "Words of congratulations while raising a glass",
+            "answer": "toasts",
+            "normalized": "toasts"
           },
           {
-            "id": "1e5844a4-1a38-43bf-bdfd-f169131c8eab",
-            "clue": "A stove's enclosed cousin, plural",
-            "answer": "ovens",
-            "normalized": "ovens"
+            "id": "148e6d3e-f204-4882-a067-f7573fa2bfda",
+            "clue": "__ media, another word for a middle ear infection",
+            "answer": "otitis",
+            "normalized": "otitis"
           },
           {
-            "id": "dff59fd3-d790-49ab-afb2-2996865e2245",
-            "clue": "Beating, like a heart",
-            "answer": "pulsing",
-            "normalized": "pulsing"
+            "id": "aa8a360d-f205-4c0b-aeb2-763f212765e0",
+            "clue": "Frenzy of fear",
+            "answer": "panic",
+            "normalized": "panic"
           },
           {
-            "id": "2b717809-9631-482c-84ab-d992a517716a",
-            "clue": "Biblical priest of Shiloh who raised Samuel",
-            "answer": "eli",
-            "normalized": "eli"
+            "id": "fcda29ec-f85e-4e69-9b18-5223d7bcb90b",
+            "clue": "The coloured parts of your eyes",
+            "answer": "irises",
+            "normalized": "irises"
           },
           {
-            "id": "ed7a18a4-9700-49b2-8e98-30079852f1f4",
-            "clue": "Six stanzas of six lines",
-            "answer": "sestina",
-            "normalized": "sestina"
+            "id": "240dcb31-0579-4211-a115-177f63e6faee",
+            "clue": "A sweet pudding made with semolina",
+            "answer": "sheera",
+            "normalized": "sheera"
           },
           {
-            "id": "c81cf288-21b9-4c8f-8ae6-186a6359c3f5",
-            "clue": "Yellow spice often ground fresh in a spice grinder",
-            "answer": "haldi",
-            "normalized": "haldi"
+            "id": "988bc596-4fd5-4768-88cd-de9e1af58775",
+            "clue": "Given monetary value, allocated a cost",
+            "answer": "priced",
+            "normalized": "priced"
           },
           {
-            "id": "8377349d-1a4e-4bd8-ac81-033535c9839a",
-            "clue": "Kidney, flageolet, green, or pinto",
-            "answer": "bean",
-            "normalized": "bean"
-          },
-          {
-            "id": "1fc50e05-7a39-4899-b46a-980c9dacb42f",
-            "clue": "Mark, stain, or disfigure",
-            "answer": "mar",
-            "normalized": "mar"
+            "id": "7b33cf15-0174-4702-8960-0d3112c07bfb",
+            "clue": "Computer data disc that can't be altered",
+            "answer": "cd-rom",
+            "normalized": "cdrom"
           }
         ],
-        "track": "PC|LenCinY2026M12D11F1V000"
+        "track": "PC|LenCinY2026M12D12F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394429,21 +394405,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "iSJ3xaF+JTi2qGqm7mJNnXRH5YCP2YLXV6SwdImzjqQePWPyeuifr/9+BoOCt1KvRrfhNSqVC/r8VOD5khRAMsTVNBo3cSuMKdIY8L7Bu0tWhGJ6EQsDhG2qEJFqi7YLsWJWjKNFwMOaurUgWb8GWnWyTYMS0BMI4Eq+PHBeHK6Sva3r7rfu4/hThFlvni2C+7olULdUHt4BDhaGhy3djzmKCwiFU0CX1uF0JKXC8Ht+NCfcD4sGy4R12o+VslpIL+xFTSv6FFsrbgjqIgsZtG3NzDl+LPZ4Ke/BdeGncq4="
+        "2gChLdjNG5CGBxvbNADxD1vsUqTSN4YxTCnVRGDdWJsS9l+tRoGho+D5EsvSx+iKbiYJQwiY9QYLPipr9N0QmZrMswVtydmIAqv5AVf3s4s7PQ+BfBomDvgCnGs4flPkXFZJib47ii5jYPY0Eu0L52bNOgNZaa7kZFZm2XHYxGG2F7UuuqwgTgCCq6TPOj3ikVQFow8+dxpL6vLGdMbdzKmy80SiofHYc0VRGPIsxl+D/Bw51UWKJQC7oXEyBsRUr7TUgQWUWsSr1WzEUUKcCZFWPgjfE2Gxx0lEx4szfno="
       ]
     },
     "decrypted": {
-      "Id": "13d0d951-fec3-4a2d-beb1-001e00b78597",
-      "Date": "2026-12-11T00:00:00Z",
+      "Id": "df92c5bd-aea8-4825-ba72-7c46f3f96f88",
+      "Date": "2026-12-12T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "mourn",
-      "NormalizedPassword": "mourn",
+      "Password": "ankle",
+      "NormalizedPassword": "ankle",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-11T14:49:03.6600000+05:30",
-    "hash": "edb7c2a39d512343e943642bc82f5db0",
+    "dtu": "2026-12-12T15:19:20.1410000+05:30",
+    "hash": "200ece974f2f6ce75fcffeba1fbf8004",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
