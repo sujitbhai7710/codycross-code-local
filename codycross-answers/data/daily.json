@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-12T09:49:20.141Z",
+  "generatedAt": "2026-12-13T07:38:47.376Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 12
+    "day": 13
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 22
+        "QuantidadeDeFases": 24
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -393851,355 +393851,379 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-12",
+      "key": "2026-12-13",
       "year": 2026,
       "month": 12,
-      "day": 12,
+      "day": 13,
       "small": {
-        "puzzleId": "0129fafe-3406-4946-90b3-6b2863be3765",
+        "puzzleId": "777805d0-2851-4a7b-957a-55fc4697b160",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "4086562d-5513-4ea2-b75c-05b2bf7f01f7",
-            "clue": "Very angry",
-            "answer": "livid",
-            "normalized": "livid"
+            "id": "f29dab3a-268d-4339-914f-fa0bb02df6f4",
+            "clue": "Humphrey Bogart asks him to play it in Casablanca",
+            "answer": "sam",
+            "normalized": "sam"
           },
           {
-            "id": "51708df3-b52e-4a1a-9498-98f12c6291a5",
-            "clue": "Electrode that is paired with a cathode",
-            "answer": "anode",
-            "normalized": "anode"
+            "id": "6f0afa5f-a978-4983-9c21-70c97caaadc0",
+            "clue": "Grand party or ball",
+            "answer": "gala",
+            "normalized": "gala"
           },
           {
-            "id": "bed7ea8b-3dbd-4dcf-880c-4a9f097413d8",
-            "clue": "Elder of the two Obama daughters",
-            "answer": "malia",
-            "normalized": "malia"
+            "id": "28c2ea85-b130-46c9-b796-3769d7f12acf",
+            "clue": "Computer chip company that gets inside",
+            "answer": "intel",
+            "normalized": "intel"
           },
           {
-            "id": "0b54a6e4-94b5-4b28-af0a-b65fbdc08125",
-            "clue": "Computer language family developed in 1958",
-            "answer": "algol",
-            "normalized": "algol"
+            "id": "31a08013-b39b-4e75-a4f3-b34029b0a762",
+            "clue": "Water-bending Avatar after Aang",
+            "answer": "korra",
+            "normalized": "korra"
           },
           {
-            "id": "2346233d-c04f-4387-8daf-141c2eb8f738",
-            "clue": "These strips block the light in a set of blinds",
-            "answer": "slats",
-            "normalized": "slats"
+            "id": "c2f797c4-96f8-42da-b3ef-9f02c3fad395",
+            "clue": "Famed Italian violin-making family",
+            "answer": "amati",
+            "normalized": "amati"
           },
           {
-            "id": "20831668-97c2-4990-b8ca-63f7fdf2ccdb",
-            "clue": "Tibetan Buddhist teachers like the Dalai one",
-            "answer": "lamas",
-            "normalized": "lamas"
+            "id": "684f0363-e2b1-4abf-8180-e1763081b7f3",
+            "clue": "She was of the D'Urbervilles in Hardy's novel",
+            "answer": "tess",
+            "normalized": "tess"
           },
           {
-            "id": "22bd0fe5-8a43-4184-9e31-0f7d21489338",
-            "clue": "Including everything together",
-            "answer": "in all",
-            "normalized": "inall"
+            "id": "0b9c374c-ab31-404d-9130-24d7f8b9b34e",
+            "clue": "Monasteries on Majuli Island",
+            "answer": "satras",
+            "normalized": "satras"
           },
           {
-            "id": "ec96a4db-bb7f-42bc-b2da-2ee7d8e47829",
-            "clue": "Europe's longest river, flowing through Russia",
-            "answer": "volga",
-            "normalized": "volga"
+            "id": "0f2b9dd6-ded3-468c-ba09-b0b1bac67cd5",
+            "clue": "Warnings",
+            "answer": "alerts",
+            "normalized": "alerts"
           },
           {
-            "id": "3eb6b07d-fdff-4d4f-b280-02137eccd242",
-            "clue": "Fyodor Dostoevsky novel, The __",
-            "answer": "idiot",
-            "normalized": "idiot"
+            "id": "01190ca7-cea9-40f9-ac01-518d02b82aeb",
+            "clue": "The classic, creamy flavour of Kulfi",
+            "answer": "malai",
+            "normalized": "malai"
           },
           {
-            "id": "31df8080-60fd-4333-ab85-57db4365edb2",
-            "clue": "Bargains, sales",
-            "answer": "deals",
-            "normalized": "deals"
+            "id": "cc3438c4-a7f0-4490-b995-c914e5b3f0c3",
+            "clue": "Short, bearded garden dweller",
+            "answer": "gnome",
+            "normalized": "gnome"
+          },
+          {
+            "id": "f349bb26-ec7b-46e1-853a-243241365d1b",
+            "clue": "An Indonesian textile-dyeing technique",
+            "answer": "ikat",
+            "normalized": "ikat"
           }
         ],
-        "track": "PC|LenCinY2026M12D12F0V000"
+        "track": "PC|LenCinY2026M12D13F0V000"
       },
       "mid": {
-        "puzzleId": "3b9da745-586e-4101-9802-a3ec21093571",
+        "puzzleId": "87f4d7be-e9ae-4d1d-b611-40741e7d6f71",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "97f8b397-27d5-4128-be75-05faa4dac8d2",
-            "clue": "Uppermost",
-            "answer": "top",
-            "normalized": "top"
+            "id": "1bbc61b8-0131-4ba0-8109-1d7c984d176a",
+            "clue": "Abbreviation for seconds",
+            "answer": "secs",
+            "normalized": "secs"
           },
           {
-            "id": "afd61481-525a-4236-81b0-ac499eca32ef",
-            "clue": "Tiny bit",
-            "answer": "iota",
-            "normalized": "iota"
+            "id": "b8d533f7-bfa2-4080-a809-8d7e90ec9be6",
+            "clue": "Farming that involves growing crops in fields",
+            "answer": "arable",
+            "normalized": "arable"
           },
           {
-            "id": "575c9fbd-e692-45ab-8ad5-4db9b71a08eb",
-            "clue": "A twisted ankle or wrist",
-            "answer": "sprain",
-            "normalized": "sprain"
+            "id": "8452e30c-1fff-45e0-b373-a6973acd38b8",
+            "clue": "Entrance spaces in hotels or office buildings",
+            "answer": "lobbies",
+            "normalized": "lobbies"
           },
           {
-            "id": "adae32ea-cb05-4301-908e-8d43f774a5a8",
-            "clue": "Corpus __, feast on Thursday after Trinity Sunday",
-            "answer": "christi",
-            "normalized": "christi"
+            "id": "1a45458c-ad5d-4962-b906-2b1c796b3592",
+            "clue": "Three letters for polymerase chain reaction",
+            "answer": "pcr",
+            "normalized": "pcr"
           },
           {
-            "id": "1dc611f7-80b1-4382-9603-f3c9ee1159e8",
-            "clue": "Related to religious belief in non-intervening god",
-            "answer": "deistic",
-            "normalized": "deistic"
+            "id": "614b2eca-6ff8-4a20-b5cc-b3fe65ef8dfb",
+            "clue": "Abbreviation of National Recreation Area in the US",
+            "answer": "nra",
+            "normalized": "nra"
           },
           {
-            "id": "dfc50eae-d6ae-4b32-bdb5-fb3a75ab1aa1",
-            "clue": "Disney series with the Ashleys and T.J. Detweiler",
-            "answer": "recess",
-            "normalized": "recess"
+            "id": "32d71818-90aa-415b-a070-d937898559a6",
+            "clue": "Went around the outside",
+            "answer": "skirted",
+            "normalized": "skirted"
           },
           {
-            "id": "19192b80-4cdc-4e66-a239-b0accb3f0ed6",
-            "clue": "Bauxite, pitchblende, siderite, for example",
-            "answer": "ores",
-            "normalized": "ores"
+            "id": "79bcff3e-93b4-4fd4-800f-cb91703f1e58",
+            "clue": "Make a cipher",
+            "answer": "encode",
+            "normalized": "encode"
           },
           {
-            "id": "46792ae5-8a23-4631-aea1-8f5c9a3e9f9f",
-            "clue": "Currency code for the Moroccan dirham",
-            "answer": "mad",
-            "normalized": "mad"
+            "id": "8f773aa7-bdd3-4ba3-b29b-5fff2172df90",
+            "clue": "Charitable giving on Makar Sankranti",
+            "answer": "daan",
+            "normalized": "daan"
           },
           {
-            "id": "9e959ca3-520d-4ec8-83ec-03b48ead2ac4",
-            "clue": "Words of congratulations while raising a glass",
-            "answer": "toasts",
-            "normalized": "toasts"
+            "id": "bcfd5674-90cf-4dc2-9bd5-ded502074f96",
+            "clue": "Teenage witch from Archie comics",
+            "answer": "sabrina",
+            "normalized": "sabrina"
           },
           {
-            "id": "148e6d3e-f204-4882-a067-f7573fa2bfda",
-            "clue": "__ media, another word for a middle ear infection",
-            "answer": "otitis",
-            "normalized": "otitis"
+            "id": "0791cb8d-d827-4b98-a774-8e5df6738645",
+            "clue": "Move away from the land, like the tide",
+            "answer": "ebb",
+            "normalized": "ebb"
           },
           {
-            "id": "aa8a360d-f205-4c0b-aeb2-763f212765e0",
-            "clue": "Frenzy of fear",
-            "answer": "panic",
-            "normalized": "panic"
+            "id": "6ff34cdc-e035-4fb6-af8e-7b196facf6e3",
+            "clue": "Bill or Hillary",
+            "answer": "clinton",
+            "normalized": "clinton"
           },
           {
-            "id": "fcda29ec-f85e-4e69-9b18-5223d7bcb90b",
-            "clue": "The coloured parts of your eyes",
-            "answer": "irises",
-            "normalized": "irises"
+            "id": "d3fd4731-12e3-4d56-bd11-b45e3c9ab897",
+            "clue": "Two words that mean to become very angry",
+            "answer": "see red",
+            "normalized": "seered"
           },
           {
-            "id": "240dcb31-0579-4211-a115-177f63e6faee",
-            "clue": "A sweet pudding made with semolina",
-            "answer": "sheera",
-            "normalized": "sheera"
+            "id": "2c6d7a71-3033-4335-a76a-3166ad7a0fb5",
+            "clue": "European mountain range that includes Mont Blanc",
+            "answer": "alps",
+            "normalized": "alps"
           },
           {
-            "id": "988bc596-4fd5-4768-88cd-de9e1af58775",
-            "clue": "Given monetary value, allocated a cost",
-            "answer": "priced",
-            "normalized": "priced"
+            "id": "928fa6be-efaa-4337-a32c-e73dd17f9ed9",
+            "clue": "Moved back and forth gently",
+            "answer": "rocked",
+            "normalized": "rocked"
           },
           {
-            "id": "7b33cf15-0174-4702-8960-0d3112c07bfb",
-            "clue": "Computer data disc that can't be altered",
-            "answer": "cd-rom",
-            "normalized": "cdrom"
+            "id": "7fc0ecba-70f3-4a2c-b36a-7dcbae4f7b39",
+            "clue": "Sang Smooth Operator and Your Love is King",
+            "answer": "sade",
+            "normalized": "sade"
+          },
+          {
+            "id": "b6aa5932-172b-43a3-a17d-79aeee5cc8d2",
+            "clue": "Abbreviation of Root Cause Analysis",
+            "answer": "rca",
+            "normalized": "rca"
           }
         ],
-        "track": "PC|LenCinY2026M12D12F1V000"
+        "track": "PC|LenCinY2026M12D13F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-12",
+      "key": "2026-12-13",
       "year": 2026,
       "month": 12,
-      "day": 12,
+      "day": 13,
       "small": {
-        "puzzleId": "0129fafe-3406-4946-90b3-6b2863be3765",
+        "puzzleId": "777805d0-2851-4a7b-957a-55fc4697b160",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "4086562d-5513-4ea2-b75c-05b2bf7f01f7",
-            "clue": "Very angry",
-            "answer": "livid",
-            "normalized": "livid"
+            "id": "f29dab3a-268d-4339-914f-fa0bb02df6f4",
+            "clue": "Humphrey Bogart asks him to play it in Casablanca",
+            "answer": "sam",
+            "normalized": "sam"
           },
           {
-            "id": "51708df3-b52e-4a1a-9498-98f12c6291a5",
-            "clue": "Electrode that is paired with a cathode",
-            "answer": "anode",
-            "normalized": "anode"
+            "id": "6f0afa5f-a978-4983-9c21-70c97caaadc0",
+            "clue": "Grand party or ball",
+            "answer": "gala",
+            "normalized": "gala"
           },
           {
-            "id": "bed7ea8b-3dbd-4dcf-880c-4a9f097413d8",
-            "clue": "Elder of the two Obama daughters",
-            "answer": "malia",
-            "normalized": "malia"
+            "id": "28c2ea85-b130-46c9-b796-3769d7f12acf",
+            "clue": "Computer chip company that gets inside",
+            "answer": "intel",
+            "normalized": "intel"
           },
           {
-            "id": "0b54a6e4-94b5-4b28-af0a-b65fbdc08125",
-            "clue": "Computer language family developed in 1958",
-            "answer": "algol",
-            "normalized": "algol"
+            "id": "31a08013-b39b-4e75-a4f3-b34029b0a762",
+            "clue": "Water-bending Avatar after Aang",
+            "answer": "korra",
+            "normalized": "korra"
           },
           {
-            "id": "2346233d-c04f-4387-8daf-141c2eb8f738",
-            "clue": "These strips block the light in a set of blinds",
-            "answer": "slats",
-            "normalized": "slats"
+            "id": "c2f797c4-96f8-42da-b3ef-9f02c3fad395",
+            "clue": "Famed Italian violin-making family",
+            "answer": "amati",
+            "normalized": "amati"
           },
           {
-            "id": "20831668-97c2-4990-b8ca-63f7fdf2ccdb",
-            "clue": "Tibetan Buddhist teachers like the Dalai one",
-            "answer": "lamas",
-            "normalized": "lamas"
+            "id": "684f0363-e2b1-4abf-8180-e1763081b7f3",
+            "clue": "She was of the D'Urbervilles in Hardy's novel",
+            "answer": "tess",
+            "normalized": "tess"
           },
           {
-            "id": "22bd0fe5-8a43-4184-9e31-0f7d21489338",
-            "clue": "Including everything together",
-            "answer": "in all",
-            "normalized": "inall"
+            "id": "0b9c374c-ab31-404d-9130-24d7f8b9b34e",
+            "clue": "Monasteries on Majuli Island",
+            "answer": "satras",
+            "normalized": "satras"
           },
           {
-            "id": "ec96a4db-bb7f-42bc-b2da-2ee7d8e47829",
-            "clue": "Europe's longest river, flowing through Russia",
-            "answer": "volga",
-            "normalized": "volga"
+            "id": "0f2b9dd6-ded3-468c-ba09-b0b1bac67cd5",
+            "clue": "Warnings",
+            "answer": "alerts",
+            "normalized": "alerts"
           },
           {
-            "id": "3eb6b07d-fdff-4d4f-b280-02137eccd242",
-            "clue": "Fyodor Dostoevsky novel, The __",
-            "answer": "idiot",
-            "normalized": "idiot"
+            "id": "01190ca7-cea9-40f9-ac01-518d02b82aeb",
+            "clue": "The classic, creamy flavour of Kulfi",
+            "answer": "malai",
+            "normalized": "malai"
           },
           {
-            "id": "31df8080-60fd-4333-ab85-57db4365edb2",
-            "clue": "Bargains, sales",
-            "answer": "deals",
-            "normalized": "deals"
+            "id": "cc3438c4-a7f0-4490-b995-c914e5b3f0c3",
+            "clue": "Short, bearded garden dweller",
+            "answer": "gnome",
+            "normalized": "gnome"
+          },
+          {
+            "id": "f349bb26-ec7b-46e1-853a-243241365d1b",
+            "clue": "An Indonesian textile-dyeing technique",
+            "answer": "ikat",
+            "normalized": "ikat"
           }
         ],
-        "track": "PC|LenCinY2026M12D12F0V000"
+        "track": "PC|LenCinY2026M12D13F0V000"
       },
       "mid": {
-        "puzzleId": "3b9da745-586e-4101-9802-a3ec21093571",
+        "puzzleId": "87f4d7be-e9ae-4d1d-b611-40741e7d6f71",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "97f8b397-27d5-4128-be75-05faa4dac8d2",
-            "clue": "Uppermost",
-            "answer": "top",
-            "normalized": "top"
+            "id": "1bbc61b8-0131-4ba0-8109-1d7c984d176a",
+            "clue": "Abbreviation for seconds",
+            "answer": "secs",
+            "normalized": "secs"
           },
           {
-            "id": "afd61481-525a-4236-81b0-ac499eca32ef",
-            "clue": "Tiny bit",
-            "answer": "iota",
-            "normalized": "iota"
+            "id": "b8d533f7-bfa2-4080-a809-8d7e90ec9be6",
+            "clue": "Farming that involves growing crops in fields",
+            "answer": "arable",
+            "normalized": "arable"
           },
           {
-            "id": "575c9fbd-e692-45ab-8ad5-4db9b71a08eb",
-            "clue": "A twisted ankle or wrist",
-            "answer": "sprain",
-            "normalized": "sprain"
+            "id": "8452e30c-1fff-45e0-b373-a6973acd38b8",
+            "clue": "Entrance spaces in hotels or office buildings",
+            "answer": "lobbies",
+            "normalized": "lobbies"
           },
           {
-            "id": "adae32ea-cb05-4301-908e-8d43f774a5a8",
-            "clue": "Corpus __, feast on Thursday after Trinity Sunday",
-            "answer": "christi",
-            "normalized": "christi"
+            "id": "1a45458c-ad5d-4962-b906-2b1c796b3592",
+            "clue": "Three letters for polymerase chain reaction",
+            "answer": "pcr",
+            "normalized": "pcr"
           },
           {
-            "id": "1dc611f7-80b1-4382-9603-f3c9ee1159e8",
-            "clue": "Related to religious belief in non-intervening god",
-            "answer": "deistic",
-            "normalized": "deistic"
+            "id": "614b2eca-6ff8-4a20-b5cc-b3fe65ef8dfb",
+            "clue": "Abbreviation of National Recreation Area in the US",
+            "answer": "nra",
+            "normalized": "nra"
           },
           {
-            "id": "dfc50eae-d6ae-4b32-bdb5-fb3a75ab1aa1",
-            "clue": "Disney series with the Ashleys and T.J. Detweiler",
-            "answer": "recess",
-            "normalized": "recess"
+            "id": "32d71818-90aa-415b-a070-d937898559a6",
+            "clue": "Went around the outside",
+            "answer": "skirted",
+            "normalized": "skirted"
           },
           {
-            "id": "19192b80-4cdc-4e66-a239-b0accb3f0ed6",
-            "clue": "Bauxite, pitchblende, siderite, for example",
-            "answer": "ores",
-            "normalized": "ores"
+            "id": "79bcff3e-93b4-4fd4-800f-cb91703f1e58",
+            "clue": "Make a cipher",
+            "answer": "encode",
+            "normalized": "encode"
           },
           {
-            "id": "46792ae5-8a23-4631-aea1-8f5c9a3e9f9f",
-            "clue": "Currency code for the Moroccan dirham",
-            "answer": "mad",
-            "normalized": "mad"
+            "id": "8f773aa7-bdd3-4ba3-b29b-5fff2172df90",
+            "clue": "Charitable giving on Makar Sankranti",
+            "answer": "daan",
+            "normalized": "daan"
           },
           {
-            "id": "9e959ca3-520d-4ec8-83ec-03b48ead2ac4",
-            "clue": "Words of congratulations while raising a glass",
-            "answer": "toasts",
-            "normalized": "toasts"
+            "id": "bcfd5674-90cf-4dc2-9bd5-ded502074f96",
+            "clue": "Teenage witch from Archie comics",
+            "answer": "sabrina",
+            "normalized": "sabrina"
           },
           {
-            "id": "148e6d3e-f204-4882-a067-f7573fa2bfda",
-            "clue": "__ media, another word for a middle ear infection",
-            "answer": "otitis",
-            "normalized": "otitis"
+            "id": "0791cb8d-d827-4b98-a774-8e5df6738645",
+            "clue": "Move away from the land, like the tide",
+            "answer": "ebb",
+            "normalized": "ebb"
           },
           {
-            "id": "aa8a360d-f205-4c0b-aeb2-763f212765e0",
-            "clue": "Frenzy of fear",
-            "answer": "panic",
-            "normalized": "panic"
+            "id": "6ff34cdc-e035-4fb6-af8e-7b196facf6e3",
+            "clue": "Bill or Hillary",
+            "answer": "clinton",
+            "normalized": "clinton"
           },
           {
-            "id": "fcda29ec-f85e-4e69-9b18-5223d7bcb90b",
-            "clue": "The coloured parts of your eyes",
-            "answer": "irises",
-            "normalized": "irises"
+            "id": "d3fd4731-12e3-4d56-bd11-b45e3c9ab897",
+            "clue": "Two words that mean to become very angry",
+            "answer": "see red",
+            "normalized": "seered"
           },
           {
-            "id": "240dcb31-0579-4211-a115-177f63e6faee",
-            "clue": "A sweet pudding made with semolina",
-            "answer": "sheera",
-            "normalized": "sheera"
+            "id": "2c6d7a71-3033-4335-a76a-3166ad7a0fb5",
+            "clue": "European mountain range that includes Mont Blanc",
+            "answer": "alps",
+            "normalized": "alps"
           },
           {
-            "id": "988bc596-4fd5-4768-88cd-de9e1af58775",
-            "clue": "Given monetary value, allocated a cost",
-            "answer": "priced",
-            "normalized": "priced"
+            "id": "928fa6be-efaa-4337-a32c-e73dd17f9ed9",
+            "clue": "Moved back and forth gently",
+            "answer": "rocked",
+            "normalized": "rocked"
           },
           {
-            "id": "7b33cf15-0174-4702-8960-0d3112c07bfb",
-            "clue": "Computer data disc that can't be altered",
-            "answer": "cd-rom",
-            "normalized": "cdrom"
+            "id": "7fc0ecba-70f3-4a2c-b36a-7dcbae4f7b39",
+            "clue": "Sang Smooth Operator and Your Love is King",
+            "answer": "sade",
+            "normalized": "sade"
+          },
+          {
+            "id": "b6aa5932-172b-43a3-a17d-79aeee5cc8d2",
+            "clue": "Abbreviation of Root Cause Analysis",
+            "answer": "rca",
+            "normalized": "rca"
           }
         ],
-        "track": "PC|LenCinY2026M12D12F1V000"
+        "track": "PC|LenCinY2026M12D13F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394405,21 +394429,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "2gChLdjNG5CGBxvbNADxD1vsUqTSN4YxTCnVRGDdWJsS9l+tRoGho+D5EsvSx+iKbiYJQwiY9QYLPipr9N0QmZrMswVtydmIAqv5AVf3s4s7PQ+BfBomDvgCnGs4flPkXFZJib47ii5jYPY0Eu0L52bNOgNZaa7kZFZm2XHYxGG2F7UuuqwgTgCCq6TPOj3ikVQFow8+dxpL6vLGdMbdzKmy80SiofHYc0VRGPIsxl+D/Bw51UWKJQC7oXEyBsRUr7TUgQWUWsSr1WzEUUKcCZFWPgjfE2Gxx0lEx4szfno="
+        "Rh6/yAQ75tqNzNeQavXmGu65jFjmcwPf61LyzMfIkByqIrgenOfhE7KPR7lQZIeaxDqkWSnyWjt/+W5z3ZJvXyfxIvW/rXL65zCvRpv7PrSm1EJhbwcup5ZCPLC2osF5lAL+SdQ2bpYvFgvgetQWNCL+Xrh9WP/eoSe39lkWJThthxuBq2/NzkbaHj+Rb4+beAfo/B+y70oX1GIKsGJldZkznopZrY8jUKRM2MhHzzWXD7vzvzokI+CiosCjoKh1qfbRvAsbIk5O57aHjzodzYmmr7uvJ1QUrO/1PHEPSqg="
       ]
     },
     "decrypted": {
-      "Id": "df92c5bd-aea8-4825-ba72-7c46f3f96f88",
-      "Date": "2026-12-12T00:00:00Z",
+      "Id": "35552b8a-780c-4e62-addd-ddc5c8201355",
+      "Date": "2026-12-13T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "ankle",
-      "NormalizedPassword": "ankle",
+      "Password": "truce",
+      "NormalizedPassword": "truce",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-12T15:19:20.1410000+05:30",
-    "hash": "200ece974f2f6ce75fcffeba1fbf8004",
+    "dtu": "2026-12-13T13:08:47.3760000+05:30",
+    "hash": "4912e4566adcb8f67f7fc64ef2446441",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
