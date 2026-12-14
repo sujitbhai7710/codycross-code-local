@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T07:38:47.376Z",
+  "generatedAt": "2026-12-14T08:05:22.623Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 13
+    "day": 14
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 24
+        "QuantidadeDeFases": 26
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -187473,7 +187473,7 @@
             },
             {
               "id": "622bd6be-2849-44a4-9f26-12381d29b3e0",
-              "clue": "Climbs of peaks",
+              "clue": "Several climbs up a mountain",
               "answer": "ascents",
               "normalized": "ascents"
             },
@@ -393851,379 +393851,379 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-13",
+      "key": "2026-12-14",
       "year": 2026,
       "month": 12,
-      "day": 13,
+      "day": 14,
       "small": {
-        "puzzleId": "777805d0-2851-4a7b-957a-55fc4697b160",
+        "puzzleId": "fa0b1913-8832-4768-a45e-88b74232ff52",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "f29dab3a-268d-4339-914f-fa0bb02df6f4",
-            "clue": "Humphrey Bogart asks him to play it in Casablanca",
-            "answer": "sam",
-            "normalized": "sam"
+            "id": "55b0c7ad-e720-4595-b734-55203940f04b",
+            "clue": "Molecule discovered by Friedrich Miescher",
+            "answer": "dna",
+            "normalized": "dna"
           },
           {
-            "id": "6f0afa5f-a978-4983-9c21-70c97caaadc0",
-            "clue": "Grand party or ball",
-            "answer": "gala",
-            "normalized": "gala"
+            "id": "41528498-6a05-45db-92e4-c90b55b21c5c",
+            "clue": "Quick look through a small opening",
+            "answer": "peep",
+            "normalized": "peep"
           },
           {
-            "id": "28c2ea85-b130-46c9-b796-3769d7f12acf",
-            "clue": "Computer chip company that gets inside",
-            "answer": "intel",
-            "normalized": "intel"
+            "id": "5c74640c-8d44-4d47-989d-8ac3e4cf85ca",
+            "clue": "Group of witches",
+            "answer": "coven",
+            "normalized": "coven"
           },
           {
-            "id": "31a08013-b39b-4e75-a4f3-b34029b0a762",
-            "clue": "Water-bending Avatar after Aang",
-            "answer": "korra",
-            "normalized": "korra"
+            "id": "5bbdd1ae-ac3d-400c-b437-c9260ab62a86",
+            "clue": "Cell capable of making new ones on its own",
+            "answer": "spore",
+            "normalized": "spore"
           },
           {
-            "id": "c2f797c4-96f8-42da-b3ef-9f02c3fad395",
-            "clue": "Famed Italian violin-making family",
-            "answer": "amati",
-            "normalized": "amati"
+            "id": "1e934d13-8829-4f0a-b07b-9440c4538b2b",
+            "clue": "Spiritual board used to talk to ghosts",
+            "answer": "ouija",
+            "normalized": "ouija"
           },
           {
-            "id": "684f0363-e2b1-4abf-8180-e1763081b7f3",
-            "clue": "She was of the D'Urbervilles in Hardy's novel",
-            "answer": "tess",
-            "normalized": "tess"
+            "id": "0f0fecc1-f92a-4a64-a23b-62655eb9bc00",
+            "clue": "Showing affection in public",
+            "answer": "pda",
+            "normalized": "pda"
           },
           {
-            "id": "0b9c374c-ab31-404d-9130-24d7f8b9b34e",
-            "clue": "Monasteries on Majuli Island",
-            "answer": "satras",
-            "normalized": "satras"
+            "id": "eebb6792-2e3f-48db-a9dd-127f930e9439",
+            "clue": "Lacking form completely",
+            "answer": "devoid",
+            "normalized": "devoid"
           },
           {
-            "id": "0f2b9dd6-ded3-468c-ba09-b0b1bac67cd5",
-            "clue": "Warnings",
-            "answer": "alerts",
-            "normalized": "alerts"
+            "id": "2ab63e0d-3039-4709-948a-4ed255aa3533",
+            "clue": "Biopic for which Sonam Kapoor won a National Award",
+            "answer": "neerja",
+            "normalized": "neerja"
           },
           {
-            "id": "01190ca7-cea9-40f9-ac01-518d02b82aeb",
-            "clue": "The classic, creamy flavour of Kulfi",
-            "answer": "malai",
-            "normalized": "malai"
+            "id": "0c87292b-56c0-4188-b610-b296355c2717",
+            "clue": "Breathing disorder, especially during sleep",
+            "answer": "apnea",
+            "normalized": "apnea"
           },
           {
-            "id": "cc3438c4-a7f0-4490-b995-c914e5b3f0c3",
-            "clue": "Short, bearded garden dweller",
-            "answer": "gnome",
-            "normalized": "gnome"
+            "id": "81230bbf-07cb-4e43-b758-453a0f9e34c1",
+            "clue": "Alert or advert that appears on a computer screen",
+            "answer": "pop up",
+            "normalized": "popup"
           },
           {
-            "id": "f349bb26-ec7b-46e1-853a-243241365d1b",
-            "clue": "An Indonesian textile-dyeing technique",
-            "answer": "ikat",
-            "normalized": "ikat"
+            "id": "95812422-dfd8-4fce-8298-5f3d4968ed3a",
+            "clue": "Initials for chief security officer",
+            "answer": "cso",
+            "normalized": "cso"
           }
         ],
-        "track": "PC|LenCinY2026M12D13F0V000"
+        "track": "PC|LenCinY2026M12D14F0V000"
       },
       "mid": {
-        "puzzleId": "87f4d7be-e9ae-4d1d-b611-40741e7d6f71",
+        "puzzleId": "f26dd668-ec0b-4089-ba71-0c9b893292d5",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "1bbc61b8-0131-4ba0-8109-1d7c984d176a",
-            "clue": "Abbreviation for seconds",
-            "answer": "secs",
-            "normalized": "secs"
+            "id": "aa0d3388-46ad-40c5-b37f-3ab41210b440",
+            "clue": "Spicy tomato sauce and a Latin American dance",
+            "answer": "salsa",
+            "normalized": "salsa"
           },
           {
-            "id": "b8d533f7-bfa2-4080-a809-8d7e90ec9be6",
-            "clue": "Farming that involves growing crops in fields",
-            "answer": "arable",
-            "normalized": "arable"
+            "id": "e06b5507-8132-46c7-afe6-28681955ec4d",
+            "clue": "Von __, family name of The Sound of Music children",
+            "answer": "trapp",
+            "normalized": "trapp"
           },
           {
-            "id": "8452e30c-1fff-45e0-b373-a6973acd38b8",
-            "clue": "Entrance spaces in hotels or office buildings",
-            "answer": "lobbies",
-            "normalized": "lobbies"
+            "id": "b1038661-26c5-4cff-9bf1-3d01f77d52fe",
+            "clue": "Protest song by The Cranberries",
+            "answer": "zombie",
+            "normalized": "zombie"
           },
           {
-            "id": "1a45458c-ad5d-4962-b906-2b1c796b3592",
-            "clue": "Three letters for polymerase chain reaction",
-            "answer": "pcr",
-            "normalized": "pcr"
+            "id": "a4923e65-7725-4123-b2b7-f4e64f6ba28b",
+            "clue": "A knight's form of address",
+            "answer": "sir",
+            "normalized": "sir"
           },
           {
-            "id": "614b2eca-6ff8-4a20-b5cc-b3fe65ef8dfb",
-            "clue": "Abbreviation of National Recreation Area in the US",
-            "answer": "nra",
-            "normalized": "nra"
+            "id": "79222435-28ed-4ddf-ba9f-af3185e989d3",
+            "clue": "Male plural pronoun for \"they\" in French",
+            "answer": "ils",
+            "normalized": "ils"
           },
           {
-            "id": "32d71818-90aa-415b-a070-d937898559a6",
-            "clue": "Went around the outside",
-            "answer": "skirted",
-            "normalized": "skirted"
+            "id": "00f9cf52-535f-4cd6-9e34-058783500bb8",
+            "clue": "Rabbit, leopard or toucan, for example",
+            "answer": "animal",
+            "normalized": "animal"
           },
           {
-            "id": "79bcff3e-93b4-4fd4-800f-cb91703f1e58",
-            "clue": "Make a cipher",
-            "answer": "encode",
-            "normalized": "encode"
+            "id": "a47643dd-1411-45e6-988a-81cad198f3aa",
+            "clue": "Perfect, exactly what is required or wished for",
+            "answer": "ideal",
+            "normalized": "ideal"
           },
           {
-            "id": "8f773aa7-bdd3-4ba3-b29b-5fff2172df90",
-            "clue": "Charitable giving on Makar Sankranti",
-            "answer": "daan",
-            "normalized": "daan"
+            "id": "cb076b28-1b09-4b9d-9fd2-8f93477f45f2",
+            "clue": "Endures, withstands",
+            "answer": "lasts",
+            "normalized": "lasts"
           },
           {
-            "id": "bcfd5674-90cf-4dc2-9bd5-ded502074f96",
-            "clue": "Teenage witch from Archie comics",
-            "answer": "sabrina",
-            "normalized": "sabrina"
+            "id": "771da608-5a3b-4a8a-b7d8-8b054a747e07",
+            "clue": "Tales from books",
+            "answer": "stories",
+            "normalized": "stories"
           },
           {
-            "id": "0791cb8d-d827-4b98-a774-8e5df6738645",
-            "clue": "Move away from the land, like the tide",
-            "answer": "ebb",
-            "normalized": "ebb"
+            "id": "00a729f3-9137-4d9b-b1bd-0bc91588162f",
+            "clue": "Part of the body covered by a shirt sleeve",
+            "answer": "arm",
+            "normalized": "arm"
           },
           {
-            "id": "6ff34cdc-e035-4fb6-af8e-7b196facf6e3",
-            "clue": "Bill or Hillary",
-            "answer": "clinton",
-            "normalized": "clinton"
+            "id": "13ecc730-1a09-4892-a143-4a179f5f5c26",
+            "clue": "Sounds pronounced with the lips",
+            "answer": "labials",
+            "normalized": "labials"
           },
           {
-            "id": "d3fd4731-12e3-4d56-bd11-b45e3c9ab897",
-            "clue": "Two words that mean to become very angry",
-            "answer": "see red",
-            "normalized": "seered"
+            "id": "e27afdcd-e9cf-445b-a6a3-a7f5b1e4150a",
+            "clue": "When you accidentally allow liquid to fall",
+            "answer": "spill",
+            "normalized": "spill"
           },
           {
-            "id": "2c6d7a71-3033-4335-a76a-3166ad7a0fb5",
-            "clue": "European mountain range that includes Mont Blanc",
-            "answer": "alps",
-            "normalized": "alps"
+            "id": "61f7d524-118e-4d64-84e7-b410c7391e4e",
+            "clue": "Planet of the __, sci-fi movie with primates",
+            "answer": "apes",
+            "normalized": "apes"
           },
           {
-            "id": "928fa6be-efaa-4337-a32c-e73dd17f9ed9",
-            "clue": "Moved back and forth gently",
-            "answer": "rocked",
-            "normalized": "rocked"
+            "id": "7b1173d7-f12f-43f7-a20d-04b9569f2a6a",
+            "clue": "An inspiring song from Bhaag Milkha Bhaag",
+            "answer": "zinda",
+            "normalized": "zinda"
           },
           {
-            "id": "7fc0ecba-70f3-4a2c-b36a-7dcbae4f7b39",
-            "clue": "Sang Smooth Operator and Your Love is King",
-            "answer": "sade",
-            "normalized": "sade"
+            "id": "0eb07afc-b789-4759-822b-a54940c000e0",
+            "clue": "To travel in a boat or succeed without effort",
+            "answer": "sail",
+            "normalized": "sail"
           },
           {
-            "id": "b6aa5932-172b-43a3-a17d-79aeee5cc8d2",
-            "clue": "Abbreviation of Root Cause Analysis",
-            "answer": "rca",
-            "normalized": "rca"
+            "id": "fe827a33-f3f1-427a-81db-d20e8d9a4995",
+            "clue": "Rough patch of cloth on which to wipe shoes",
+            "answer": "mat",
+            "normalized": "mat"
           }
         ],
-        "track": "PC|LenCinY2026M12D13F1V000"
+        "track": "PC|LenCinY2026M12D14F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-13",
+      "key": "2026-12-14",
       "year": 2026,
       "month": 12,
-      "day": 13,
+      "day": 14,
       "small": {
-        "puzzleId": "777805d0-2851-4a7b-957a-55fc4697b160",
+        "puzzleId": "fa0b1913-8832-4768-a45e-88b74232ff52",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "f29dab3a-268d-4339-914f-fa0bb02df6f4",
-            "clue": "Humphrey Bogart asks him to play it in Casablanca",
-            "answer": "sam",
-            "normalized": "sam"
+            "id": "55b0c7ad-e720-4595-b734-55203940f04b",
+            "clue": "Molecule discovered by Friedrich Miescher",
+            "answer": "dna",
+            "normalized": "dna"
           },
           {
-            "id": "6f0afa5f-a978-4983-9c21-70c97caaadc0",
-            "clue": "Grand party or ball",
-            "answer": "gala",
-            "normalized": "gala"
+            "id": "41528498-6a05-45db-92e4-c90b55b21c5c",
+            "clue": "Quick look through a small opening",
+            "answer": "peep",
+            "normalized": "peep"
           },
           {
-            "id": "28c2ea85-b130-46c9-b796-3769d7f12acf",
-            "clue": "Computer chip company that gets inside",
-            "answer": "intel",
-            "normalized": "intel"
+            "id": "5c74640c-8d44-4d47-989d-8ac3e4cf85ca",
+            "clue": "Group of witches",
+            "answer": "coven",
+            "normalized": "coven"
           },
           {
-            "id": "31a08013-b39b-4e75-a4f3-b34029b0a762",
-            "clue": "Water-bending Avatar after Aang",
-            "answer": "korra",
-            "normalized": "korra"
+            "id": "5bbdd1ae-ac3d-400c-b437-c9260ab62a86",
+            "clue": "Cell capable of making new ones on its own",
+            "answer": "spore",
+            "normalized": "spore"
           },
           {
-            "id": "c2f797c4-96f8-42da-b3ef-9f02c3fad395",
-            "clue": "Famed Italian violin-making family",
-            "answer": "amati",
-            "normalized": "amati"
+            "id": "1e934d13-8829-4f0a-b07b-9440c4538b2b",
+            "clue": "Spiritual board used to talk to ghosts",
+            "answer": "ouija",
+            "normalized": "ouija"
           },
           {
-            "id": "684f0363-e2b1-4abf-8180-e1763081b7f3",
-            "clue": "She was of the D'Urbervilles in Hardy's novel",
-            "answer": "tess",
-            "normalized": "tess"
+            "id": "0f0fecc1-f92a-4a64-a23b-62655eb9bc00",
+            "clue": "Showing affection in public",
+            "answer": "pda",
+            "normalized": "pda"
           },
           {
-            "id": "0b9c374c-ab31-404d-9130-24d7f8b9b34e",
-            "clue": "Monasteries on Majuli Island",
-            "answer": "satras",
-            "normalized": "satras"
+            "id": "eebb6792-2e3f-48db-a9dd-127f930e9439",
+            "clue": "Lacking form completely",
+            "answer": "devoid",
+            "normalized": "devoid"
           },
           {
-            "id": "0f2b9dd6-ded3-468c-ba09-b0b1bac67cd5",
-            "clue": "Warnings",
-            "answer": "alerts",
-            "normalized": "alerts"
+            "id": "2ab63e0d-3039-4709-948a-4ed255aa3533",
+            "clue": "Biopic for which Sonam Kapoor won a National Award",
+            "answer": "neerja",
+            "normalized": "neerja"
           },
           {
-            "id": "01190ca7-cea9-40f9-ac01-518d02b82aeb",
-            "clue": "The classic, creamy flavour of Kulfi",
-            "answer": "malai",
-            "normalized": "malai"
+            "id": "0c87292b-56c0-4188-b610-b296355c2717",
+            "clue": "Breathing disorder, especially during sleep",
+            "answer": "apnea",
+            "normalized": "apnea"
           },
           {
-            "id": "cc3438c4-a7f0-4490-b995-c914e5b3f0c3",
-            "clue": "Short, bearded garden dweller",
-            "answer": "gnome",
-            "normalized": "gnome"
+            "id": "81230bbf-07cb-4e43-b758-453a0f9e34c1",
+            "clue": "Alert or advert that appears on a computer screen",
+            "answer": "pop up",
+            "normalized": "popup"
           },
           {
-            "id": "f349bb26-ec7b-46e1-853a-243241365d1b",
-            "clue": "An Indonesian textile-dyeing technique",
-            "answer": "ikat",
-            "normalized": "ikat"
+            "id": "95812422-dfd8-4fce-8298-5f3d4968ed3a",
+            "clue": "Initials for chief security officer",
+            "answer": "cso",
+            "normalized": "cso"
           }
         ],
-        "track": "PC|LenCinY2026M12D13F0V000"
+        "track": "PC|LenCinY2026M12D14F0V000"
       },
       "mid": {
-        "puzzleId": "87f4d7be-e9ae-4d1d-b611-40741e7d6f71",
+        "puzzleId": "f26dd668-ec0b-4089-ba71-0c9b893292d5",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "1bbc61b8-0131-4ba0-8109-1d7c984d176a",
-            "clue": "Abbreviation for seconds",
-            "answer": "secs",
-            "normalized": "secs"
+            "id": "aa0d3388-46ad-40c5-b37f-3ab41210b440",
+            "clue": "Spicy tomato sauce and a Latin American dance",
+            "answer": "salsa",
+            "normalized": "salsa"
           },
           {
-            "id": "b8d533f7-bfa2-4080-a809-8d7e90ec9be6",
-            "clue": "Farming that involves growing crops in fields",
-            "answer": "arable",
-            "normalized": "arable"
+            "id": "e06b5507-8132-46c7-afe6-28681955ec4d",
+            "clue": "Von __, family name of The Sound of Music children",
+            "answer": "trapp",
+            "normalized": "trapp"
           },
           {
-            "id": "8452e30c-1fff-45e0-b373-a6973acd38b8",
-            "clue": "Entrance spaces in hotels or office buildings",
-            "answer": "lobbies",
-            "normalized": "lobbies"
+            "id": "b1038661-26c5-4cff-9bf1-3d01f77d52fe",
+            "clue": "Protest song by The Cranberries",
+            "answer": "zombie",
+            "normalized": "zombie"
           },
           {
-            "id": "1a45458c-ad5d-4962-b906-2b1c796b3592",
-            "clue": "Three letters for polymerase chain reaction",
-            "answer": "pcr",
-            "normalized": "pcr"
+            "id": "a4923e65-7725-4123-b2b7-f4e64f6ba28b",
+            "clue": "A knight's form of address",
+            "answer": "sir",
+            "normalized": "sir"
           },
           {
-            "id": "614b2eca-6ff8-4a20-b5cc-b3fe65ef8dfb",
-            "clue": "Abbreviation of National Recreation Area in the US",
-            "answer": "nra",
-            "normalized": "nra"
+            "id": "79222435-28ed-4ddf-ba9f-af3185e989d3",
+            "clue": "Male plural pronoun for \"they\" in French",
+            "answer": "ils",
+            "normalized": "ils"
           },
           {
-            "id": "32d71818-90aa-415b-a070-d937898559a6",
-            "clue": "Went around the outside",
-            "answer": "skirted",
-            "normalized": "skirted"
+            "id": "00f9cf52-535f-4cd6-9e34-058783500bb8",
+            "clue": "Rabbit, leopard or toucan, for example",
+            "answer": "animal",
+            "normalized": "animal"
           },
           {
-            "id": "79bcff3e-93b4-4fd4-800f-cb91703f1e58",
-            "clue": "Make a cipher",
-            "answer": "encode",
-            "normalized": "encode"
+            "id": "a47643dd-1411-45e6-988a-81cad198f3aa",
+            "clue": "Perfect, exactly what is required or wished for",
+            "answer": "ideal",
+            "normalized": "ideal"
           },
           {
-            "id": "8f773aa7-bdd3-4ba3-b29b-5fff2172df90",
-            "clue": "Charitable giving on Makar Sankranti",
-            "answer": "daan",
-            "normalized": "daan"
+            "id": "cb076b28-1b09-4b9d-9fd2-8f93477f45f2",
+            "clue": "Endures, withstands",
+            "answer": "lasts",
+            "normalized": "lasts"
           },
           {
-            "id": "bcfd5674-90cf-4dc2-9bd5-ded502074f96",
-            "clue": "Teenage witch from Archie comics",
-            "answer": "sabrina",
-            "normalized": "sabrina"
+            "id": "771da608-5a3b-4a8a-b7d8-8b054a747e07",
+            "clue": "Tales from books",
+            "answer": "stories",
+            "normalized": "stories"
           },
           {
-            "id": "0791cb8d-d827-4b98-a774-8e5df6738645",
-            "clue": "Move away from the land, like the tide",
-            "answer": "ebb",
-            "normalized": "ebb"
+            "id": "00a729f3-9137-4d9b-b1bd-0bc91588162f",
+            "clue": "Part of the body covered by a shirt sleeve",
+            "answer": "arm",
+            "normalized": "arm"
           },
           {
-            "id": "6ff34cdc-e035-4fb6-af8e-7b196facf6e3",
-            "clue": "Bill or Hillary",
-            "answer": "clinton",
-            "normalized": "clinton"
+            "id": "13ecc730-1a09-4892-a143-4a179f5f5c26",
+            "clue": "Sounds pronounced with the lips",
+            "answer": "labials",
+            "normalized": "labials"
           },
           {
-            "id": "d3fd4731-12e3-4d56-bd11-b45e3c9ab897",
-            "clue": "Two words that mean to become very angry",
-            "answer": "see red",
-            "normalized": "seered"
+            "id": "e27afdcd-e9cf-445b-a6a3-a7f5b1e4150a",
+            "clue": "When you accidentally allow liquid to fall",
+            "answer": "spill",
+            "normalized": "spill"
           },
           {
-            "id": "2c6d7a71-3033-4335-a76a-3166ad7a0fb5",
-            "clue": "European mountain range that includes Mont Blanc",
-            "answer": "alps",
-            "normalized": "alps"
+            "id": "61f7d524-118e-4d64-84e7-b410c7391e4e",
+            "clue": "Planet of the __, sci-fi movie with primates",
+            "answer": "apes",
+            "normalized": "apes"
           },
           {
-            "id": "928fa6be-efaa-4337-a32c-e73dd17f9ed9",
-            "clue": "Moved back and forth gently",
-            "answer": "rocked",
-            "normalized": "rocked"
+            "id": "7b1173d7-f12f-43f7-a20d-04b9569f2a6a",
+            "clue": "An inspiring song from Bhaag Milkha Bhaag",
+            "answer": "zinda",
+            "normalized": "zinda"
           },
           {
-            "id": "7fc0ecba-70f3-4a2c-b36a-7dcbae4f7b39",
-            "clue": "Sang Smooth Operator and Your Love is King",
-            "answer": "sade",
-            "normalized": "sade"
+            "id": "0eb07afc-b789-4759-822b-a54940c000e0",
+            "clue": "To travel in a boat or succeed without effort",
+            "answer": "sail",
+            "normalized": "sail"
           },
           {
-            "id": "b6aa5932-172b-43a3-a17d-79aeee5cc8d2",
-            "clue": "Abbreviation of Root Cause Analysis",
-            "answer": "rca",
-            "normalized": "rca"
+            "id": "fe827a33-f3f1-427a-81db-d20e8d9a4995",
+            "clue": "Rough patch of cloth on which to wipe shoes",
+            "answer": "mat",
+            "normalized": "mat"
           }
         ],
-        "track": "PC|LenCinY2026M12D13F1V000"
+        "track": "PC|LenCinY2026M12D14F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394429,21 +394429,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "Rh6/yAQ75tqNzNeQavXmGu65jFjmcwPf61LyzMfIkByqIrgenOfhE7KPR7lQZIeaxDqkWSnyWjt/+W5z3ZJvXyfxIvW/rXL65zCvRpv7PrSm1EJhbwcup5ZCPLC2osF5lAL+SdQ2bpYvFgvgetQWNCL+Xrh9WP/eoSe39lkWJThthxuBq2/NzkbaHj+Rb4+beAfo/B+y70oX1GIKsGJldZkznopZrY8jUKRM2MhHzzWXD7vzvzokI+CiosCjoKh1qfbRvAsbIk5O57aHjzodzYmmr7uvJ1QUrO/1PHEPSqg="
+        "3QBd82mvrtLt85Y73Ue64r7LK5YrTGM+Z4FJzwRFOkzEn+9KE36cSIpxObnsT0j9wikZj/UC4jaYHknwR9IhmOtT2hHncWobhKwodegR2R3xNCeRQg2tXpCxbEH5G8C4VDwOsx+h3bMzBCDN5XPN0fVPkjLSl8DcETVGHPsoa3MTSm0jp+KvITNZmWDjYehIKIkszpU5HFXfDlllP7aXmAzL3OcMDsN9OHtC+Gcyv9FlHEA/taNZytva4qjeUr0bQJKlscVcTh3Af5mcb991FIE+vCn/adSgU72kdIqYSuw="
       ]
     },
     "decrypted": {
-      "Id": "35552b8a-780c-4e62-addd-ddc5c8201355",
-      "Date": "2026-12-13T00:00:00Z",
+      "Id": "553c2988-4907-4781-82d7-23afce56e971",
+      "Date": "2026-12-14T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "truce",
-      "NormalizedPassword": "truce",
+      "Password": "puppy",
+      "NormalizedPassword": "puppy",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-13T13:08:47.3760000+05:30",
-    "hash": "4912e4566adcb8f67f7fc64ef2446441",
+    "dtu": "2026-12-14T13:35:22.6230000+05:30",
+    "hash": "22daf86dc040c36ecfa6d54df0bc8d43",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
