@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T08:05:22.623Z",
+  "generatedAt": "2026-12-15T14:14:42.863Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 14
+    "day": 15
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 26
+        "QuantidadeDeFases": 28
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -393851,379 +393851,379 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-14",
+      "key": "2026-12-15",
       "year": 2026,
       "month": 12,
-      "day": 14,
+      "day": 15,
       "small": {
-        "puzzleId": "fa0b1913-8832-4768-a45e-88b74232ff52",
+        "puzzleId": "6cb3cfc8-803e-499e-b7b7-ee1a0af00e72",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "55b0c7ad-e720-4595-b734-55203940f04b",
-            "clue": "Molecule discovered by Friedrich Miescher",
-            "answer": "dna",
-            "normalized": "dna"
+            "id": "858d7fa5-a804-4865-b8f0-46ddfd29b61a",
+            "clue": "Chemical formula for caesium chloride",
+            "answer": "cscl",
+            "normalized": "cscl"
           },
           {
-            "id": "41528498-6a05-45db-92e4-c90b55b21c5c",
-            "clue": "Quick look through a small opening",
-            "answer": "peep",
-            "normalized": "peep"
+            "id": "517034bb-8054-48b6-bdb1-d8c6c459336b",
+            "clue": "Companion who offers support during childbirth",
+            "answer": "doula",
+            "normalized": "doula"
           },
           {
-            "id": "5c74640c-8d44-4d47-989d-8ac3e4cf85ca",
-            "clue": "Group of witches",
-            "answer": "coven",
-            "normalized": "coven"
+            "id": "f1551281-8c5d-456e-9b12-6cede99a11d7",
+            "clue": "Community strongly linked with East Bengal FC",
+            "answer": "bangal",
+            "normalized": "bangal"
           },
           {
-            "id": "5bbdd1ae-ac3d-400c-b437-c9260ab62a86",
-            "clue": "Cell capable of making new ones on its own",
-            "answer": "spore",
-            "normalized": "spore"
+            "id": "65f4888e-dea4-49ed-a33d-f8f26cd273b6",
+            "clue": "Celestial maidens depicted on Khajuraho's walls",
+            "answer": "apsara",
+            "normalized": "apsara"
           },
           {
-            "id": "1e934d13-8829-4f0a-b07b-9440c4538b2b",
-            "clue": "Spiritual board used to talk to ghosts",
-            "answer": "ouija",
-            "normalized": "ouija"
+            "id": "4554e36f-ed5c-4593-9469-3e4f52d75701",
+            "clue": "She sells seashells on the sea here",
+            "answer": "shore",
+            "normalized": "shore"
           },
           {
-            "id": "0f0fecc1-f92a-4a64-a23b-62655eb9bc00",
-            "clue": "Showing affection in public",
-            "answer": "pda",
-            "normalized": "pda"
+            "id": "7ad3ea76-c1ff-4a14-b0e0-703fe5b18fb9",
+            "clue": "Small bay at a seashore",
+            "answer": "inlet",
+            "normalized": "inlet"
           },
           {
-            "id": "eebb6792-2e3f-48db-a9dd-127f930e9439",
-            "clue": "Lacking form completely",
-            "answer": "devoid",
-            "normalized": "devoid"
+            "id": "9afed7a1-8c40-4475-98d0-8eaf29a43776",
+            "clue": "Hard objects found in fruits",
+            "answer": "seeds",
+            "normalized": "seeds"
           },
           {
-            "id": "2ab63e0d-3039-4709-948a-4ed255aa3533",
-            "clue": "Biopic for which Sonam Kapoor won a National Award",
-            "answer": "neerja",
-            "normalized": "neerja"
+            "id": "ebd2e7f7-0045-4fc7-942d-851075fcae0c",
+            "clue": "Device on which video games can be played",
+            "answer": "console",
+            "normalized": "console"
           },
           {
-            "id": "0c87292b-56c0-4188-b610-b296355c2717",
-            "clue": "Breathing disorder, especially during sleep",
-            "answer": "apnea",
-            "normalized": "apnea"
+            "id": "3f6f37c5-eb58-4fd6-b08a-01ac20516a49",
+            "clue": "Sweetened",
+            "answer": "sugared",
+            "normalized": "sugared"
           },
           {
-            "id": "81230bbf-07cb-4e43-b758-453a0f9e34c1",
-            "clue": "Alert or advert that appears on a computer screen",
-            "answer": "pop up",
-            "normalized": "popup"
+            "id": "b632c80f-6203-4658-9bb3-424c4052947e",
+            "clue": "Red wines from Bordeaux",
+            "answer": "clarets",
+            "normalized": "clarets"
           },
           {
-            "id": "95812422-dfd8-4fce-8298-5f3d4968ed3a",
-            "clue": "Initials for chief security officer",
-            "answer": "cso",
-            "normalized": "cso"
+            "id": "c3a68b49-36cd-4ea9-b2f2-4814e6e48b84",
+            "clue": "__ __ Land, popular modern musical",
+            "answer": "lala",
+            "normalized": "lala"
+          },
+          {
+            "id": "51fef702-1327-470f-bae9-acc09bfe7f2e",
+            "clue": "Red headed detective from Scooby Doo",
+            "answer": "daphne",
+            "normalized": "daphne"
+          },
+          {
+            "id": "6e038385-d4bf-4977-93a3-e4dacd5a8abf",
+            "clue": "Underlying foundation for an idea or relationship",
+            "answer": "basis",
+            "normalized": "basis"
           }
         ],
-        "track": "PC|LenCinY2026M12D14F0V000"
+        "track": "PC|LenCinY2026M12D15F0V000"
       },
       "mid": {
-        "puzzleId": "f26dd668-ec0b-4089-ba71-0c9b893292d5",
+        "puzzleId": "ed708c62-5bc6-4f2a-a667-6c6dcc2aa616",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "aa0d3388-46ad-40c5-b37f-3ab41210b440",
-            "clue": "Spicy tomato sauce and a Latin American dance",
-            "answer": "salsa",
-            "normalized": "salsa"
+            "id": "82db0eff-9428-4174-be83-801c26b6b7e2",
+            "clue": "As expected",
+            "answer": "duly",
+            "normalized": "duly"
           },
           {
-            "id": "e06b5507-8132-46c7-afe6-28681955ec4d",
-            "clue": "Von __, family name of The Sound of Music children",
-            "answer": "trapp",
-            "normalized": "trapp"
+            "id": "c327e85d-b3d2-4a43-b519-756d30281a9e",
+            "clue": "Parathas can be stuffed with this",
+            "answer": "aloo",
+            "normalized": "aloo"
           },
           {
-            "id": "b1038661-26c5-4cff-9bf1-3d01f77d52fe",
-            "clue": "Protest song by The Cranberries",
-            "answer": "zombie",
-            "normalized": "zombie"
+            "id": "d04e60b5-f5b2-4c9e-aa7e-0b634969887c",
+            "clue": "Garden bushes with woody stems",
+            "answer": "shrubs",
+            "normalized": "shrubs"
           },
           {
-            "id": "a4923e65-7725-4123-b2b7-f4e64f6ba28b",
-            "clue": "A knight's form of address",
-            "answer": "sir",
-            "normalized": "sir"
+            "id": "f2747fa4-f57f-48ea-adc4-efbc3fd630f1",
+            "clue": "__ to follow; big shoes to fill",
+            "answer": "hard act",
+            "normalized": "hardact"
           },
           {
-            "id": "79222435-28ed-4ddf-ba9f-af3185e989d3",
-            "clue": "Male plural pronoun for \"they\" in French",
-            "answer": "ils",
-            "normalized": "ils"
+            "id": "d173ef84-018a-4188-8bd1-a5cb433748c0",
+            "clue": "Pokemon Horsea evolves into",
+            "answer": "seadra",
+            "normalized": "seadra"
           },
           {
-            "id": "00f9cf52-535f-4cd6-9e34-058783500bb8",
-            "clue": "Rabbit, leopard or toucan, for example",
-            "answer": "animal",
-            "normalized": "animal"
+            "id": "e5e3e10e-9235-474e-b22a-004a16cba692",
+            "clue": "Make a loud bellow like a lion",
+            "answer": "roar",
+            "normalized": "roar"
           },
           {
-            "id": "a47643dd-1411-45e6-988a-81cad198f3aa",
-            "clue": "Perfect, exactly what is required or wished for",
-            "answer": "ideal",
-            "normalized": "ideal"
+            "id": "f7adbbe2-b762-4df1-93d5-1f234d0fc8d9",
+            "clue": "Sesame Street character who likes to be tickled",
+            "answer": "elmo",
+            "normalized": "elmo"
           },
           {
-            "id": "cb076b28-1b09-4b9d-9fd2-8f93477f45f2",
-            "clue": "Endures, withstands",
-            "answer": "lasts",
-            "normalized": "lasts"
+            "id": "70cf5b2e-a02c-4cb3-afb2-4026ae2d6cca",
+            "clue": "A short written line",
+            "answer": "dash",
+            "normalized": "dash"
           },
           {
-            "id": "771da608-5a3b-4a8a-b7d8-8b054a747e07",
-            "clue": "Tales from books",
-            "answer": "stories",
-            "normalized": "stories"
+            "id": "49175bc3-5061-4599-b8f3-c47f6c33a43e",
+            "clue": "River that flows through Kalyan-Dombivli",
+            "answer": "ulhas",
+            "normalized": "ulhas"
           },
           {
-            "id": "00a729f3-9137-4d9b-b1bd-0bc91588162f",
-            "clue": "Part of the body covered by a shirt sleeve",
-            "answer": "arm",
-            "normalized": "arm"
+            "id": "5a0d5979-3ef8-4336-bd80-c8f481c1fb04",
+            "clue": "Two and a Half Men co-creator, Chuck __",
+            "answer": "lorre",
+            "normalized": "lorre"
           },
           {
-            "id": "13ecc730-1a09-4892-a143-4a179f5f5c26",
-            "clue": "Sounds pronounced with the lips",
-            "answer": "labials",
-            "normalized": "labials"
+            "id": "1380faf0-3291-4037-b0b2-c30ebeccecde",
+            "clue": "Enter if __, often seen on Halloween signs",
+            "answer": "you dare",
+            "normalized": "youdare"
           },
           {
-            "id": "e27afdcd-e9cf-445b-a6a3-a7f5b1e4150a",
-            "clue": "When you accidentally allow liquid to fall",
-            "answer": "spill",
-            "normalized": "spill"
+            "id": "4b8b0b30-6e8d-4741-97dd-3e8f205333ed",
+            "clue": "The determined captain of the Bombers team",
+            "answer": "badol",
+            "normalized": "badol"
           },
           {
-            "id": "61f7d524-118e-4d64-84e7-b410c7391e4e",
-            "clue": "Planet of the __, sci-fi movie with primates",
-            "answer": "apes",
-            "normalized": "apes"
+            "id": "5e890c36-2ea7-459b-98c9-7f58dc6fcf54",
+            "clue": "A nuclear reactor's emergency shutdown button",
+            "answer": "scram",
+            "normalized": "scram"
           },
           {
-            "id": "7b1173d7-f12f-43f7-a20d-04b9569f2a6a",
-            "clue": "An inspiring song from Bhaag Milkha Bhaag",
-            "answer": "zinda",
-            "normalized": "zinda"
-          },
-          {
-            "id": "0eb07afc-b789-4759-822b-a54940c000e0",
-            "clue": "To travel in a boat or succeed without effort",
-            "answer": "sail",
-            "normalized": "sail"
-          },
-          {
-            "id": "fe827a33-f3f1-427a-81db-d20e8d9a4995",
-            "clue": "Rough patch of cloth on which to wipe shoes",
-            "answer": "mat",
-            "normalized": "mat"
+            "id": "4abcc7df-62da-4242-9c69-a8c64cdc049a",
+            "clue": "Israeli company taken over by Sun Pharmaceutical",
+            "answer": "taro",
+            "normalized": "taro"
           }
         ],
-        "track": "PC|LenCinY2026M12D14F1V000"
+        "track": "PC|LenCinY2026M12D15F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-14",
+      "key": "2026-12-15",
       "year": 2026,
       "month": 12,
-      "day": 14,
+      "day": 15,
       "small": {
-        "puzzleId": "fa0b1913-8832-4768-a45e-88b74232ff52",
+        "puzzleId": "6cb3cfc8-803e-499e-b7b7-ee1a0af00e72",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "55b0c7ad-e720-4595-b734-55203940f04b",
-            "clue": "Molecule discovered by Friedrich Miescher",
-            "answer": "dna",
-            "normalized": "dna"
+            "id": "858d7fa5-a804-4865-b8f0-46ddfd29b61a",
+            "clue": "Chemical formula for caesium chloride",
+            "answer": "cscl",
+            "normalized": "cscl"
           },
           {
-            "id": "41528498-6a05-45db-92e4-c90b55b21c5c",
-            "clue": "Quick look through a small opening",
-            "answer": "peep",
-            "normalized": "peep"
+            "id": "517034bb-8054-48b6-bdb1-d8c6c459336b",
+            "clue": "Companion who offers support during childbirth",
+            "answer": "doula",
+            "normalized": "doula"
           },
           {
-            "id": "5c74640c-8d44-4d47-989d-8ac3e4cf85ca",
-            "clue": "Group of witches",
-            "answer": "coven",
-            "normalized": "coven"
+            "id": "f1551281-8c5d-456e-9b12-6cede99a11d7",
+            "clue": "Community strongly linked with East Bengal FC",
+            "answer": "bangal",
+            "normalized": "bangal"
           },
           {
-            "id": "5bbdd1ae-ac3d-400c-b437-c9260ab62a86",
-            "clue": "Cell capable of making new ones on its own",
-            "answer": "spore",
-            "normalized": "spore"
+            "id": "65f4888e-dea4-49ed-a33d-f8f26cd273b6",
+            "clue": "Celestial maidens depicted on Khajuraho's walls",
+            "answer": "apsara",
+            "normalized": "apsara"
           },
           {
-            "id": "1e934d13-8829-4f0a-b07b-9440c4538b2b",
-            "clue": "Spiritual board used to talk to ghosts",
-            "answer": "ouija",
-            "normalized": "ouija"
+            "id": "4554e36f-ed5c-4593-9469-3e4f52d75701",
+            "clue": "She sells seashells on the sea here",
+            "answer": "shore",
+            "normalized": "shore"
           },
           {
-            "id": "0f0fecc1-f92a-4a64-a23b-62655eb9bc00",
-            "clue": "Showing affection in public",
-            "answer": "pda",
-            "normalized": "pda"
+            "id": "7ad3ea76-c1ff-4a14-b0e0-703fe5b18fb9",
+            "clue": "Small bay at a seashore",
+            "answer": "inlet",
+            "normalized": "inlet"
           },
           {
-            "id": "eebb6792-2e3f-48db-a9dd-127f930e9439",
-            "clue": "Lacking form completely",
-            "answer": "devoid",
-            "normalized": "devoid"
+            "id": "9afed7a1-8c40-4475-98d0-8eaf29a43776",
+            "clue": "Hard objects found in fruits",
+            "answer": "seeds",
+            "normalized": "seeds"
           },
           {
-            "id": "2ab63e0d-3039-4709-948a-4ed255aa3533",
-            "clue": "Biopic for which Sonam Kapoor won a National Award",
-            "answer": "neerja",
-            "normalized": "neerja"
+            "id": "ebd2e7f7-0045-4fc7-942d-851075fcae0c",
+            "clue": "Device on which video games can be played",
+            "answer": "console",
+            "normalized": "console"
           },
           {
-            "id": "0c87292b-56c0-4188-b610-b296355c2717",
-            "clue": "Breathing disorder, especially during sleep",
-            "answer": "apnea",
-            "normalized": "apnea"
+            "id": "3f6f37c5-eb58-4fd6-b08a-01ac20516a49",
+            "clue": "Sweetened",
+            "answer": "sugared",
+            "normalized": "sugared"
           },
           {
-            "id": "81230bbf-07cb-4e43-b758-453a0f9e34c1",
-            "clue": "Alert or advert that appears on a computer screen",
-            "answer": "pop up",
-            "normalized": "popup"
+            "id": "b632c80f-6203-4658-9bb3-424c4052947e",
+            "clue": "Red wines from Bordeaux",
+            "answer": "clarets",
+            "normalized": "clarets"
           },
           {
-            "id": "95812422-dfd8-4fce-8298-5f3d4968ed3a",
-            "clue": "Initials for chief security officer",
-            "answer": "cso",
-            "normalized": "cso"
+            "id": "c3a68b49-36cd-4ea9-b2f2-4814e6e48b84",
+            "clue": "__ __ Land, popular modern musical",
+            "answer": "lala",
+            "normalized": "lala"
+          },
+          {
+            "id": "51fef702-1327-470f-bae9-acc09bfe7f2e",
+            "clue": "Red headed detective from Scooby Doo",
+            "answer": "daphne",
+            "normalized": "daphne"
+          },
+          {
+            "id": "6e038385-d4bf-4977-93a3-e4dacd5a8abf",
+            "clue": "Underlying foundation for an idea or relationship",
+            "answer": "basis",
+            "normalized": "basis"
           }
         ],
-        "track": "PC|LenCinY2026M12D14F0V000"
+        "track": "PC|LenCinY2026M12D15F0V000"
       },
       "mid": {
-        "puzzleId": "f26dd668-ec0b-4089-ba71-0c9b893292d5",
+        "puzzleId": "ed708c62-5bc6-4f2a-a667-6c6dcc2aa616",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "aa0d3388-46ad-40c5-b37f-3ab41210b440",
-            "clue": "Spicy tomato sauce and a Latin American dance",
-            "answer": "salsa",
-            "normalized": "salsa"
+            "id": "82db0eff-9428-4174-be83-801c26b6b7e2",
+            "clue": "As expected",
+            "answer": "duly",
+            "normalized": "duly"
           },
           {
-            "id": "e06b5507-8132-46c7-afe6-28681955ec4d",
-            "clue": "Von __, family name of The Sound of Music children",
-            "answer": "trapp",
-            "normalized": "trapp"
+            "id": "c327e85d-b3d2-4a43-b519-756d30281a9e",
+            "clue": "Parathas can be stuffed with this",
+            "answer": "aloo",
+            "normalized": "aloo"
           },
           {
-            "id": "b1038661-26c5-4cff-9bf1-3d01f77d52fe",
-            "clue": "Protest song by The Cranberries",
-            "answer": "zombie",
-            "normalized": "zombie"
+            "id": "d04e60b5-f5b2-4c9e-aa7e-0b634969887c",
+            "clue": "Garden bushes with woody stems",
+            "answer": "shrubs",
+            "normalized": "shrubs"
           },
           {
-            "id": "a4923e65-7725-4123-b2b7-f4e64f6ba28b",
-            "clue": "A knight's form of address",
-            "answer": "sir",
-            "normalized": "sir"
+            "id": "f2747fa4-f57f-48ea-adc4-efbc3fd630f1",
+            "clue": "__ to follow; big shoes to fill",
+            "answer": "hard act",
+            "normalized": "hardact"
           },
           {
-            "id": "79222435-28ed-4ddf-ba9f-af3185e989d3",
-            "clue": "Male plural pronoun for \"they\" in French",
-            "answer": "ils",
-            "normalized": "ils"
+            "id": "d173ef84-018a-4188-8bd1-a5cb433748c0",
+            "clue": "Pokemon Horsea evolves into",
+            "answer": "seadra",
+            "normalized": "seadra"
           },
           {
-            "id": "00f9cf52-535f-4cd6-9e34-058783500bb8",
-            "clue": "Rabbit, leopard or toucan, for example",
-            "answer": "animal",
-            "normalized": "animal"
+            "id": "e5e3e10e-9235-474e-b22a-004a16cba692",
+            "clue": "Make a loud bellow like a lion",
+            "answer": "roar",
+            "normalized": "roar"
           },
           {
-            "id": "a47643dd-1411-45e6-988a-81cad198f3aa",
-            "clue": "Perfect, exactly what is required or wished for",
-            "answer": "ideal",
-            "normalized": "ideal"
+            "id": "f7adbbe2-b762-4df1-93d5-1f234d0fc8d9",
+            "clue": "Sesame Street character who likes to be tickled",
+            "answer": "elmo",
+            "normalized": "elmo"
           },
           {
-            "id": "cb076b28-1b09-4b9d-9fd2-8f93477f45f2",
-            "clue": "Endures, withstands",
-            "answer": "lasts",
-            "normalized": "lasts"
+            "id": "70cf5b2e-a02c-4cb3-afb2-4026ae2d6cca",
+            "clue": "A short written line",
+            "answer": "dash",
+            "normalized": "dash"
           },
           {
-            "id": "771da608-5a3b-4a8a-b7d8-8b054a747e07",
-            "clue": "Tales from books",
-            "answer": "stories",
-            "normalized": "stories"
+            "id": "49175bc3-5061-4599-b8f3-c47f6c33a43e",
+            "clue": "River that flows through Kalyan-Dombivli",
+            "answer": "ulhas",
+            "normalized": "ulhas"
           },
           {
-            "id": "00a729f3-9137-4d9b-b1bd-0bc91588162f",
-            "clue": "Part of the body covered by a shirt sleeve",
-            "answer": "arm",
-            "normalized": "arm"
+            "id": "5a0d5979-3ef8-4336-bd80-c8f481c1fb04",
+            "clue": "Two and a Half Men co-creator, Chuck __",
+            "answer": "lorre",
+            "normalized": "lorre"
           },
           {
-            "id": "13ecc730-1a09-4892-a143-4a179f5f5c26",
-            "clue": "Sounds pronounced with the lips",
-            "answer": "labials",
-            "normalized": "labials"
+            "id": "1380faf0-3291-4037-b0b2-c30ebeccecde",
+            "clue": "Enter if __, often seen on Halloween signs",
+            "answer": "you dare",
+            "normalized": "youdare"
           },
           {
-            "id": "e27afdcd-e9cf-445b-a6a3-a7f5b1e4150a",
-            "clue": "When you accidentally allow liquid to fall",
-            "answer": "spill",
-            "normalized": "spill"
+            "id": "4b8b0b30-6e8d-4741-97dd-3e8f205333ed",
+            "clue": "The determined captain of the Bombers team",
+            "answer": "badol",
+            "normalized": "badol"
           },
           {
-            "id": "61f7d524-118e-4d64-84e7-b410c7391e4e",
-            "clue": "Planet of the __, sci-fi movie with primates",
-            "answer": "apes",
-            "normalized": "apes"
+            "id": "5e890c36-2ea7-459b-98c9-7f58dc6fcf54",
+            "clue": "A nuclear reactor's emergency shutdown button",
+            "answer": "scram",
+            "normalized": "scram"
           },
           {
-            "id": "7b1173d7-f12f-43f7-a20d-04b9569f2a6a",
-            "clue": "An inspiring song from Bhaag Milkha Bhaag",
-            "answer": "zinda",
-            "normalized": "zinda"
-          },
-          {
-            "id": "0eb07afc-b789-4759-822b-a54940c000e0",
-            "clue": "To travel in a boat or succeed without effort",
-            "answer": "sail",
-            "normalized": "sail"
-          },
-          {
-            "id": "fe827a33-f3f1-427a-81db-d20e8d9a4995",
-            "clue": "Rough patch of cloth on which to wipe shoes",
-            "answer": "mat",
-            "normalized": "mat"
+            "id": "4abcc7df-62da-4242-9c69-a8c64cdc049a",
+            "clue": "Israeli company taken over by Sun Pharmaceutical",
+            "answer": "taro",
+            "normalized": "taro"
           }
         ],
-        "track": "PC|LenCinY2026M12D14F1V000"
+        "track": "PC|LenCinY2026M12D15F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394429,21 +394429,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "3QBd82mvrtLt85Y73Ue64r7LK5YrTGM+Z4FJzwRFOkzEn+9KE36cSIpxObnsT0j9wikZj/UC4jaYHknwR9IhmOtT2hHncWobhKwodegR2R3xNCeRQg2tXpCxbEH5G8C4VDwOsx+h3bMzBCDN5XPN0fVPkjLSl8DcETVGHPsoa3MTSm0jp+KvITNZmWDjYehIKIkszpU5HFXfDlllP7aXmAzL3OcMDsN9OHtC+Gcyv9FlHEA/taNZytva4qjeUr0bQJKlscVcTh3Af5mcb991FIE+vCn/adSgU72kdIqYSuw="
+        "kvy0//bTZznVXH24FmjrLcb1LiEh+9C9BTpfJvMpU2I0h/gGubv5hYEJcmg8ci9HK5U2M6naffk7tyOGNUx9+tusJjvS0jS4mlYEv/ZmbW/9gEVVvOwh+pdwZoYKE9/ffN7xO7OFN6NFFAgB0LVaJyCJ+xTdJN6IdmNUPSRjCSHGtdYC3WbpAPeZxnO9KyB7ivXLT+QdYKtQ7WAFBS47+jfJ44sgRfShcaIc4sePFjVwTa2SEzniW3eBuSJr0YZscAsv/wc+EMKcmJSwzjNomLbzS6b3q3JHsEW0+tk6tR8="
       ]
     },
     "decrypted": {
-      "Id": "553c2988-4907-4781-82d7-23afce56e971",
-      "Date": "2026-12-14T00:00:00Z",
+      "Id": "b63e83b2-b45b-45b6-99db-5c77ef59f659",
+      "Date": "2026-12-15T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "puppy",
-      "NormalizedPassword": "puppy",
+      "Password": "glass",
+      "NormalizedPassword": "glass",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-14T13:35:22.6230000+05:30",
-    "hash": "22daf86dc040c36ecfa6d54df0bc8d43",
+    "dtu": "2026-12-15T19:44:42.8630000+05:30",
+    "hash": "a64eb5419d54b003111ba529cf414e49",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
