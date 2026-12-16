@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T14:14:42.863Z",
+  "generatedAt": "2026-12-16T08:44:36.608Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 15
+    "day": 16
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 28
+        "QuantidadeDeFases": 30
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -393851,379 +393851,355 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-15",
+      "key": "2026-12-16",
       "year": 2026,
       "month": 12,
-      "day": 15,
+      "day": 16,
       "small": {
-        "puzzleId": "6cb3cfc8-803e-499e-b7b7-ee1a0af00e72",
+        "puzzleId": "9924c765-2ddf-4321-9c48-b3b2bb3e8444",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "858d7fa5-a804-4865-b8f0-46ddfd29b61a",
-            "clue": "Chemical formula for caesium chloride",
-            "answer": "cscl",
-            "normalized": "cscl"
+            "id": "047d46f7-dd07-4179-a72a-5d14799e2188",
+            "clue": "Panama's ISO currency code",
+            "answer": "pab",
+            "normalized": "pab"
           },
           {
-            "id": "517034bb-8054-48b6-bdb1-d8c6c459336b",
-            "clue": "Companion who offers support during childbirth",
-            "answer": "doula",
-            "normalized": "doula"
+            "id": "c6b3c68e-e9fa-455a-a4af-bdb026827952",
+            "clue": "__ fide, Latin phrase meaning \"in good faith\"",
+            "answer": "bona",
+            "normalized": "bona"
           },
           {
-            "id": "f1551281-8c5d-456e-9b12-6cede99a11d7",
-            "clue": "Community strongly linked with East Bengal FC",
-            "answer": "bangal",
-            "normalized": "bangal"
+            "id": "b4310c1c-4772-41e1-b2e9-5d4bb48222eb",
+            "clue": "A type of folk art from the Kumaon Hills",
+            "answer": "aipan",
+            "normalized": "aipan"
           },
           {
-            "id": "65f4888e-dea4-49ed-a33d-f8f26cd273b6",
-            "clue": "Celestial maidens depicted on Khajuraho's walls",
-            "answer": "apsara",
-            "normalized": "apsara"
+            "id": "f7c58cc0-17ec-4fa4-8dc1-d51dd3454d38",
+            "clue": "Had a strong unpleasant smell",
+            "answer": "stunk",
+            "normalized": "stunk"
           },
           {
-            "id": "4554e36f-ed5c-4593-9469-3e4f52d75701",
-            "clue": "She sells seashells on the sea here",
-            "answer": "shore",
-            "normalized": "shore"
+            "id": "75625026-1361-48a1-b15b-bd90be467ac0",
+            "clue": "17th-century London diarist Samuel",
+            "answer": "pepys",
+            "normalized": "pepys"
           },
           {
-            "id": "7ad3ea76-c1ff-4a14-b0e0-703fe5b18fb9",
-            "clue": "Small bay at a seashore",
-            "answer": "inlet",
-            "normalized": "inlet"
+            "id": "968148cd-0b77-4847-a8c7-23d33cf45805",
+            "clue": "Cameron Crowe helmed John Cusack film __ Anything",
+            "answer": "say",
+            "normalized": "say"
           },
           {
-            "id": "9afed7a1-8c40-4475-98d0-8eaf29a43776",
-            "clue": "Hard objects found in fruits",
-            "answer": "seeds",
-            "normalized": "seeds"
+            "id": "5a08226b-259a-4294-a5b9-ec35ac1afd2b",
+            "clue": "Online ads that open in new windows",
+            "answer": "pop ups",
+            "normalized": "popups"
           },
           {
-            "id": "ebd2e7f7-0045-4fc7-942d-851075fcae0c",
-            "clue": "Device on which video games can be played",
-            "answer": "console",
-            "normalized": "console"
+            "id": "48173685-2fc3-42b1-ba24-7da92f78766d",
+            "clue": "Alia Bhatt's role in the movie '2 States'",
+            "answer": "ananya",
+            "normalized": "ananya"
           },
           {
-            "id": "3f6f37c5-eb58-4fd6-b08a-01ac20516a49",
-            "clue": "Sweetened",
-            "answer": "sugared",
-            "normalized": "sugared"
+            "id": "750b1219-62dd-4827-9667-bc8565af73a6",
+            "clue": "Artist whose painting self-shredded at auction",
+            "answer": "banksy",
+            "normalized": "banksy"
           },
           {
-            "id": "b632c80f-6203-4658-9bb3-424c4052947e",
-            "clue": "Red wines from Bordeaux",
-            "answer": "clarets",
-            "normalized": "clarets"
+            "id": "18f55ea5-edc9-4b2f-8131-e70e7715b122",
+            "clue": "Mosquitoes do this to humans",
+            "answer": "bite",
+            "normalized": "bite"
           },
           {
-            "id": "c3a68b49-36cd-4ea9-b2f2-4814e6e48b84",
-            "clue": "__ __ Land, popular modern musical",
-            "answer": "lala",
-            "normalized": "lala"
-          },
-          {
-            "id": "51fef702-1327-470f-bae9-acc09bfe7f2e",
-            "clue": "Red headed detective from Scooby Doo",
-            "answer": "daphne",
-            "normalized": "daphne"
-          },
-          {
-            "id": "6e038385-d4bf-4977-93a3-e4dacd5a8abf",
-            "clue": "Underlying foundation for an idea or relationship",
-            "answer": "basis",
-            "normalized": "basis"
+            "id": "ab412199-428c-41b0-aaea-770c6c823a87",
+            "clue": "Type of small venomous snake",
+            "answer": "asp",
+            "normalized": "asp"
           }
         ],
-        "track": "PC|LenCinY2026M12D15F0V000"
+        "track": "PC|LenCinY2026M12D16F0V000"
       },
       "mid": {
-        "puzzleId": "ed708c62-5bc6-4f2a-a667-6c6dcc2aa616",
+        "puzzleId": "93326407-f118-4ee2-a189-b300a4500201",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "82db0eff-9428-4174-be83-801c26b6b7e2",
-            "clue": "As expected",
-            "answer": "duly",
-            "normalized": "duly"
+            "id": "0697ae9a-1a29-4e29-a370-c0a168d30581",
+            "clue": "Heroine of the Disney animation Wish",
+            "answer": "asha",
+            "normalized": "asha"
           },
           {
-            "id": "c327e85d-b3d2-4a43-b519-756d30281a9e",
-            "clue": "Parathas can be stuffed with this",
-            "answer": "aloo",
-            "normalized": "aloo"
+            "id": "130b09d0-fd3d-4abe-9157-7e47f9eeb4ab",
+            "clue": "Large brown seabird found in icy climates",
+            "answer": "skua",
+            "normalized": "skua"
           },
           {
-            "id": "d04e60b5-f5b2-4c9e-aa7e-0b634969887c",
-            "clue": "Garden bushes with woody stems",
-            "answer": "shrubs",
-            "normalized": "shrubs"
+            "id": "3e91bc3b-437c-46d6-a570-19ccaed2dde9",
+            "clue": "Opposite of low",
+            "answer": "high",
+            "normalized": "high"
           },
           {
-            "id": "f2747fa4-f57f-48ea-adc4-efbc3fd630f1",
-            "clue": "__ to follow; big shoes to fill",
-            "answer": "hard act",
-            "normalized": "hardact"
+            "id": "65871e06-b4cb-4391-8381-875bc84d0dc1",
+            "clue": "Mythological creatures similar to elves or fairies",
+            "answer": "sprites",
+            "normalized": "sprites"
           },
           {
-            "id": "d173ef84-018a-4188-8bd1-a5cb433748c0",
-            "clue": "Pokemon Horsea evolves into",
-            "answer": "seadra",
-            "normalized": "seadra"
+            "id": "94a877f0-a44e-40f1-bc55-0c9b62906570",
+            "clue": "Largest association for the technical professions",
+            "answer": "ieee",
+            "normalized": "ieee"
           },
           {
-            "id": "e5e3e10e-9235-474e-b22a-004a16cba692",
-            "clue": "Make a loud bellow like a lion",
-            "answer": "roar",
-            "normalized": "roar"
+            "id": "6d05fca5-45b8-4e80-b84f-b9672a53248f",
+            "clue": "Main character in Divergent",
+            "answer": "tris",
+            "normalized": "tris"
           },
           {
-            "id": "f7adbbe2-b762-4df1-93d5-1f234d0fc8d9",
-            "clue": "Sesame Street character who likes to be tickled",
-            "answer": "elmo",
-            "normalized": "elmo"
+            "id": "87628f00-4361-42c9-9769-962f60e80c6a",
+            "clue": "Extra information that helps to complete a puzzle",
+            "answer": "hint",
+            "normalized": "hint"
           },
           {
-            "id": "70cf5b2e-a02c-4cb3-afb2-4026ae2d6cca",
-            "clue": "A short written line",
-            "answer": "dash",
-            "normalized": "dash"
+            "id": "c58d904f-d154-4755-86d1-d51727d070c8",
+            "clue": "The most pale black; similar hue to fire remains",
+            "answer": "ashiest",
+            "normalized": "ashiest"
           },
           {
-            "id": "49175bc3-5061-4599-b8f3-c47f6c33a43e",
-            "clue": "River that flows through Kalyan-Dombivli",
-            "answer": "ulhas",
-            "normalized": "ulhas"
+            "id": "3d279189-199c-45b8-8aea-9c860b7b3e66",
+            "clue": "Short theatrical sketch",
+            "answer": "skit",
+            "normalized": "skit"
           },
           {
-            "id": "5a0d5979-3ef8-4336-bd80-c8f481c1fb04",
-            "clue": "Two and a Half Men co-creator, Chuck __",
-            "answer": "lorre",
-            "normalized": "lorre"
+            "id": "edb2dac9-1a16-4174-9b6a-a6a7f85f93bf",
+            "clue": "Vast",
+            "answer": "huge",
+            "normalized": "huge"
           },
           {
-            "id": "1380faf0-3291-4037-b0b2-c30ebeccecde",
-            "clue": "Enter if __, often seen on Halloween signs",
-            "answer": "you dare",
-            "normalized": "youdare"
+            "id": "99678272-0e65-49e8-8e33-0e2bd3cea0bf",
+            "clue": "They accompany \"oohs\" from a crowd of spectators",
+            "answer": "aahs",
+            "normalized": "aahs"
           },
           {
-            "id": "4b8b0b30-6e8d-4741-97dd-3e8f205333ed",
-            "clue": "The determined captain of the Bombers team",
-            "answer": "badol",
-            "normalized": "badol"
+            "id": "da5e81c5-c3e5-49e2-997d-b04c209db7a9",
+            "clue": "Villainous order in the Star Wars universe",
+            "answer": "sith",
+            "normalized": "sith"
           },
           {
-            "id": "5e890c36-2ea7-459b-98c9-7f58dc6fcf54",
-            "clue": "A nuclear reactor's emergency shutdown button",
-            "answer": "scram",
-            "normalized": "scram"
+            "id": "d1c16f0c-2359-4818-886d-09000a323a84",
+            "clue": "Beautiful fairy from Persian folklore",
+            "answer": "peri",
+            "normalized": "peri"
           },
           {
-            "id": "4abcc7df-62da-4242-9c69-a8c64cdc049a",
-            "clue": "Israeli company taken over by Sun Pharmaceutical",
-            "answer": "taro",
-            "normalized": "taro"
+            "id": "e09388d8-17ce-4cdb-a366-13b6ee7880fd",
+            "clue": "Strap used for directing a horse",
+            "answer": "rein",
+            "normalized": "rein"
           }
         ],
-        "track": "PC|LenCinY2026M12D15F1V000"
+        "track": "PC|LenCinY2026M12D16F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-15",
+      "key": "2026-12-16",
       "year": 2026,
       "month": 12,
-      "day": 15,
+      "day": 16,
       "small": {
-        "puzzleId": "6cb3cfc8-803e-499e-b7b7-ee1a0af00e72",
+        "puzzleId": "9924c765-2ddf-4321-9c48-b3b2bb3e8444",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "858d7fa5-a804-4865-b8f0-46ddfd29b61a",
-            "clue": "Chemical formula for caesium chloride",
-            "answer": "cscl",
-            "normalized": "cscl"
+            "id": "047d46f7-dd07-4179-a72a-5d14799e2188",
+            "clue": "Panama's ISO currency code",
+            "answer": "pab",
+            "normalized": "pab"
           },
           {
-            "id": "517034bb-8054-48b6-bdb1-d8c6c459336b",
-            "clue": "Companion who offers support during childbirth",
-            "answer": "doula",
-            "normalized": "doula"
+            "id": "c6b3c68e-e9fa-455a-a4af-bdb026827952",
+            "clue": "__ fide, Latin phrase meaning \"in good faith\"",
+            "answer": "bona",
+            "normalized": "bona"
           },
           {
-            "id": "f1551281-8c5d-456e-9b12-6cede99a11d7",
-            "clue": "Community strongly linked with East Bengal FC",
-            "answer": "bangal",
-            "normalized": "bangal"
+            "id": "b4310c1c-4772-41e1-b2e9-5d4bb48222eb",
+            "clue": "A type of folk art from the Kumaon Hills",
+            "answer": "aipan",
+            "normalized": "aipan"
           },
           {
-            "id": "65f4888e-dea4-49ed-a33d-f8f26cd273b6",
-            "clue": "Celestial maidens depicted on Khajuraho's walls",
-            "answer": "apsara",
-            "normalized": "apsara"
+            "id": "f7c58cc0-17ec-4fa4-8dc1-d51dd3454d38",
+            "clue": "Had a strong unpleasant smell",
+            "answer": "stunk",
+            "normalized": "stunk"
           },
           {
-            "id": "4554e36f-ed5c-4593-9469-3e4f52d75701",
-            "clue": "She sells seashells on the sea here",
-            "answer": "shore",
-            "normalized": "shore"
+            "id": "75625026-1361-48a1-b15b-bd90be467ac0",
+            "clue": "17th-century London diarist Samuel",
+            "answer": "pepys",
+            "normalized": "pepys"
           },
           {
-            "id": "7ad3ea76-c1ff-4a14-b0e0-703fe5b18fb9",
-            "clue": "Small bay at a seashore",
-            "answer": "inlet",
-            "normalized": "inlet"
+            "id": "968148cd-0b77-4847-a8c7-23d33cf45805",
+            "clue": "Cameron Crowe helmed John Cusack film __ Anything",
+            "answer": "say",
+            "normalized": "say"
           },
           {
-            "id": "9afed7a1-8c40-4475-98d0-8eaf29a43776",
-            "clue": "Hard objects found in fruits",
-            "answer": "seeds",
-            "normalized": "seeds"
+            "id": "5a08226b-259a-4294-a5b9-ec35ac1afd2b",
+            "clue": "Online ads that open in new windows",
+            "answer": "pop ups",
+            "normalized": "popups"
           },
           {
-            "id": "ebd2e7f7-0045-4fc7-942d-851075fcae0c",
-            "clue": "Device on which video games can be played",
-            "answer": "console",
-            "normalized": "console"
+            "id": "48173685-2fc3-42b1-ba24-7da92f78766d",
+            "clue": "Alia Bhatt's role in the movie '2 States'",
+            "answer": "ananya",
+            "normalized": "ananya"
           },
           {
-            "id": "3f6f37c5-eb58-4fd6-b08a-01ac20516a49",
-            "clue": "Sweetened",
-            "answer": "sugared",
-            "normalized": "sugared"
+            "id": "750b1219-62dd-4827-9667-bc8565af73a6",
+            "clue": "Artist whose painting self-shredded at auction",
+            "answer": "banksy",
+            "normalized": "banksy"
           },
           {
-            "id": "b632c80f-6203-4658-9bb3-424c4052947e",
-            "clue": "Red wines from Bordeaux",
-            "answer": "clarets",
-            "normalized": "clarets"
+            "id": "18f55ea5-edc9-4b2f-8131-e70e7715b122",
+            "clue": "Mosquitoes do this to humans",
+            "answer": "bite",
+            "normalized": "bite"
           },
           {
-            "id": "c3a68b49-36cd-4ea9-b2f2-4814e6e48b84",
-            "clue": "__ __ Land, popular modern musical",
-            "answer": "lala",
-            "normalized": "lala"
-          },
-          {
-            "id": "51fef702-1327-470f-bae9-acc09bfe7f2e",
-            "clue": "Red headed detective from Scooby Doo",
-            "answer": "daphne",
-            "normalized": "daphne"
-          },
-          {
-            "id": "6e038385-d4bf-4977-93a3-e4dacd5a8abf",
-            "clue": "Underlying foundation for an idea or relationship",
-            "answer": "basis",
-            "normalized": "basis"
+            "id": "ab412199-428c-41b0-aaea-770c6c823a87",
+            "clue": "Type of small venomous snake",
+            "answer": "asp",
+            "normalized": "asp"
           }
         ],
-        "track": "PC|LenCinY2026M12D15F0V000"
+        "track": "PC|LenCinY2026M12D16F0V000"
       },
       "mid": {
-        "puzzleId": "ed708c62-5bc6-4f2a-a667-6c6dcc2aa616",
+        "puzzleId": "93326407-f118-4ee2-a189-b300a4500201",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "82db0eff-9428-4174-be83-801c26b6b7e2",
-            "clue": "As expected",
-            "answer": "duly",
-            "normalized": "duly"
+            "id": "0697ae9a-1a29-4e29-a370-c0a168d30581",
+            "clue": "Heroine of the Disney animation Wish",
+            "answer": "asha",
+            "normalized": "asha"
           },
           {
-            "id": "c327e85d-b3d2-4a43-b519-756d30281a9e",
-            "clue": "Parathas can be stuffed with this",
-            "answer": "aloo",
-            "normalized": "aloo"
+            "id": "130b09d0-fd3d-4abe-9157-7e47f9eeb4ab",
+            "clue": "Large brown seabird found in icy climates",
+            "answer": "skua",
+            "normalized": "skua"
           },
           {
-            "id": "d04e60b5-f5b2-4c9e-aa7e-0b634969887c",
-            "clue": "Garden bushes with woody stems",
-            "answer": "shrubs",
-            "normalized": "shrubs"
+            "id": "3e91bc3b-437c-46d6-a570-19ccaed2dde9",
+            "clue": "Opposite of low",
+            "answer": "high",
+            "normalized": "high"
           },
           {
-            "id": "f2747fa4-f57f-48ea-adc4-efbc3fd630f1",
-            "clue": "__ to follow; big shoes to fill",
-            "answer": "hard act",
-            "normalized": "hardact"
+            "id": "65871e06-b4cb-4391-8381-875bc84d0dc1",
+            "clue": "Mythological creatures similar to elves or fairies",
+            "answer": "sprites",
+            "normalized": "sprites"
           },
           {
-            "id": "d173ef84-018a-4188-8bd1-a5cb433748c0",
-            "clue": "Pokemon Horsea evolves into",
-            "answer": "seadra",
-            "normalized": "seadra"
+            "id": "94a877f0-a44e-40f1-bc55-0c9b62906570",
+            "clue": "Largest association for the technical professions",
+            "answer": "ieee",
+            "normalized": "ieee"
           },
           {
-            "id": "e5e3e10e-9235-474e-b22a-004a16cba692",
-            "clue": "Make a loud bellow like a lion",
-            "answer": "roar",
-            "normalized": "roar"
+            "id": "6d05fca5-45b8-4e80-b84f-b9672a53248f",
+            "clue": "Main character in Divergent",
+            "answer": "tris",
+            "normalized": "tris"
           },
           {
-            "id": "f7adbbe2-b762-4df1-93d5-1f234d0fc8d9",
-            "clue": "Sesame Street character who likes to be tickled",
-            "answer": "elmo",
-            "normalized": "elmo"
+            "id": "87628f00-4361-42c9-9769-962f60e80c6a",
+            "clue": "Extra information that helps to complete a puzzle",
+            "answer": "hint",
+            "normalized": "hint"
           },
           {
-            "id": "70cf5b2e-a02c-4cb3-afb2-4026ae2d6cca",
-            "clue": "A short written line",
-            "answer": "dash",
-            "normalized": "dash"
+            "id": "c58d904f-d154-4755-86d1-d51727d070c8",
+            "clue": "The most pale black; similar hue to fire remains",
+            "answer": "ashiest",
+            "normalized": "ashiest"
           },
           {
-            "id": "49175bc3-5061-4599-b8f3-c47f6c33a43e",
-            "clue": "River that flows through Kalyan-Dombivli",
-            "answer": "ulhas",
-            "normalized": "ulhas"
+            "id": "3d279189-199c-45b8-8aea-9c860b7b3e66",
+            "clue": "Short theatrical sketch",
+            "answer": "skit",
+            "normalized": "skit"
           },
           {
-            "id": "5a0d5979-3ef8-4336-bd80-c8f481c1fb04",
-            "clue": "Two and a Half Men co-creator, Chuck __",
-            "answer": "lorre",
-            "normalized": "lorre"
+            "id": "edb2dac9-1a16-4174-9b6a-a6a7f85f93bf",
+            "clue": "Vast",
+            "answer": "huge",
+            "normalized": "huge"
           },
           {
-            "id": "1380faf0-3291-4037-b0b2-c30ebeccecde",
-            "clue": "Enter if __, often seen on Halloween signs",
-            "answer": "you dare",
-            "normalized": "youdare"
+            "id": "99678272-0e65-49e8-8e33-0e2bd3cea0bf",
+            "clue": "They accompany \"oohs\" from a crowd of spectators",
+            "answer": "aahs",
+            "normalized": "aahs"
           },
           {
-            "id": "4b8b0b30-6e8d-4741-97dd-3e8f205333ed",
-            "clue": "The determined captain of the Bombers team",
-            "answer": "badol",
-            "normalized": "badol"
+            "id": "da5e81c5-c3e5-49e2-997d-b04c209db7a9",
+            "clue": "Villainous order in the Star Wars universe",
+            "answer": "sith",
+            "normalized": "sith"
           },
           {
-            "id": "5e890c36-2ea7-459b-98c9-7f58dc6fcf54",
-            "clue": "A nuclear reactor's emergency shutdown button",
-            "answer": "scram",
-            "normalized": "scram"
+            "id": "d1c16f0c-2359-4818-886d-09000a323a84",
+            "clue": "Beautiful fairy from Persian folklore",
+            "answer": "peri",
+            "normalized": "peri"
           },
           {
-            "id": "4abcc7df-62da-4242-9c69-a8c64cdc049a",
-            "clue": "Israeli company taken over by Sun Pharmaceutical",
-            "answer": "taro",
-            "normalized": "taro"
+            "id": "e09388d8-17ce-4cdb-a366-13b6ee7880fd",
+            "clue": "Strap used for directing a horse",
+            "answer": "rein",
+            "normalized": "rein"
           }
         ],
-        "track": "PC|LenCinY2026M12D15F1V000"
+        "track": "PC|LenCinY2026M12D16F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394429,21 +394405,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "kvy0//bTZznVXH24FmjrLcb1LiEh+9C9BTpfJvMpU2I0h/gGubv5hYEJcmg8ci9HK5U2M6naffk7tyOGNUx9+tusJjvS0jS4mlYEv/ZmbW/9gEVVvOwh+pdwZoYKE9/ffN7xO7OFN6NFFAgB0LVaJyCJ+xTdJN6IdmNUPSRjCSHGtdYC3WbpAPeZxnO9KyB7ivXLT+QdYKtQ7WAFBS47+jfJ44sgRfShcaIc4sePFjVwTa2SEzniW3eBuSJr0YZscAsv/wc+EMKcmJSwzjNomLbzS6b3q3JHsEW0+tk6tR8="
+        "opAbrzRqDn7787zBBV5B3oyS4O+j/M3Yyn6AyZrx3hT9cYgHHWNE8wIrkbE+QSsHJM0C2NsJ0VhXZAe8qvycKnKEu7WrOhxN1R2jQDx+wZXnpJIre8f7Jy/g3DrfypUOEldZBiWWpcg3TtfLAPH+miHhGTnl3AZrkWVrisDeXV9qaqxzDNhLYH+PU8fJ9SLE28VF0ADcTixHZwXUrJ9YP03J1agF+FOt9GLQmvDH91pox3Y0BDAD4AoaeVl4jFSD4OKPw6fDr5NZzgHeuXl/fIk4GIvMbPgXzoEK0PLbbAs="
       ]
     },
     "decrypted": {
-      "Id": "b63e83b2-b45b-45b6-99db-5c77ef59f659",
-      "Date": "2026-12-15T00:00:00Z",
+      "Id": "115d442c-a754-4e5d-a74f-f65a34000ea0",
+      "Date": "2026-12-16T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "glass",
-      "NormalizedPassword": "glass",
+      "Password": "royal",
+      "NormalizedPassword": "royal",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-15T19:44:42.8630000+05:30",
-    "hash": "a64eb5419d54b003111ba529cf414e49",
+    "dtu": "2026-12-16T14:14:36.6080000+05:30",
+    "hash": "10d305b2820c5c9723e74e9c9791a11a",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
