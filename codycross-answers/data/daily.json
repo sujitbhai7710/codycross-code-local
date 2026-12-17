@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T08:44:36.608Z",
+  "generatedAt": "2026-12-17T00:25:46.934Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 16
+    "day": 17
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 30
+        "QuantidadeDeFases": 32
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -393851,355 +393851,391 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-16",
+      "key": "2026-12-17",
       "year": 2026,
       "month": 12,
-      "day": 16,
+      "day": 17,
       "small": {
-        "puzzleId": "9924c765-2ddf-4321-9c48-b3b2bb3e8444",
+        "puzzleId": "f64d65b6-01b6-46ee-af8c-b56fafc71c4c",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "047d46f7-dd07-4179-a72a-5d14799e2188",
-            "clue": "Panama's ISO currency code",
-            "answer": "pab",
-            "normalized": "pab"
+            "id": "08568172-0b7d-4037-bfd0-20ebad66c040",
+            "clue": "Epic hero who founded Rameswaram Temple",
+            "answer": "rama",
+            "normalized": "rama"
           },
           {
-            "id": "c6b3c68e-e9fa-455a-a4af-bdb026827952",
-            "clue": "__ fide, Latin phrase meaning \"in good faith\"",
-            "answer": "bona",
-            "normalized": "bona"
+            "id": "52dc15d2-8ead-44cb-abd1-8c0e3c7915a1",
+            "clue": "Darkseid's name before he became a villain",
+            "answer": "uxas",
+            "normalized": "uxas"
           },
           {
-            "id": "b4310c1c-4772-41e1-b2e9-5d4bb48222eb",
-            "clue": "A type of folk art from the Kumaon Hills",
-            "answer": "aipan",
-            "normalized": "aipan"
+            "id": "04ef0d9f-ede5-4196-a633-090ebbf8c473",
+            "clue": "Annoy, pester; effort",
+            "answer": "bother",
+            "normalized": "bother"
           },
           {
-            "id": "f7c58cc0-17ec-4fa4-8dc1-d51dd3454d38",
-            "clue": "Had a strong unpleasant smell",
-            "answer": "stunk",
-            "normalized": "stunk"
+            "id": "77c5f274-0d1e-4df0-b720-7058b607459d",
+            "clue": "Snide; mocking sarcastically",
+            "answer": "snarky",
+            "normalized": "snarky"
           },
           {
-            "id": "75625026-1361-48a1-b15b-bd90be467ac0",
-            "clue": "17th-century London diarist Samuel",
-            "answer": "pepys",
-            "normalized": "pepys"
+            "id": "f22151cd-9456-4ea2-89d4-7d53c915f5f3",
+            "clue": "The trusted group that owns Tanishq",
+            "answer": "tata",
+            "normalized": "tata"
           },
           {
-            "id": "968148cd-0b77-4847-a8c7-23d33cf45805",
-            "clue": "Cameron Crowe helmed John Cusack film __ Anything",
-            "answer": "say",
-            "normalized": "say"
+            "id": "f1fcb0b3-fd28-488a-a0d1-3f507b519ae5",
+            "clue": "SRK's cheerful character in Kal Ho Naa Ho",
+            "answer": "aman",
+            "normalized": "aman"
           },
           {
-            "id": "5a08226b-259a-4294-a5b9-ec35ac1afd2b",
-            "clue": "Online ads that open in new windows",
-            "answer": "pop ups",
-            "normalized": "popups"
+            "id": "2ea4e375-09dc-4513-8633-1ef88f20cd87",
+            "clue": "Abrades, comes into contact against",
+            "answer": "rubs",
+            "normalized": "rubs"
           },
           {
-            "id": "48173685-2fc3-42b1-ba24-7da92f78766d",
-            "clue": "Alia Bhatt's role in the movie '2 States'",
-            "answer": "ananya",
-            "normalized": "ananya"
+            "id": "c6f8b474-8584-48c4-a21e-b63b650791a2",
+            "clue": "The thin, thread-like part of a nerve cell",
+            "answer": "axon",
+            "normalized": "axon"
           },
           {
-            "id": "750b1219-62dd-4827-9667-bc8565af73a6",
-            "clue": "Artist whose painting self-shredded at auction",
-            "answer": "banksy",
-            "normalized": "banksy"
+            "id": "0f39e3b6-1cf4-4160-b3e8-1e8bff02b24e",
+            "clue": "Hakuna __; Timon and Pumbaa's Swahili catchphrase",
+            "answer": "matata",
+            "normalized": "matata"
           },
           {
-            "id": "18f55ea5-edc9-4b2f-8131-e70e7715b122",
-            "clue": "Mosquitoes do this to humans",
-            "answer": "bite",
-            "normalized": "bite"
+            "id": "6719da43-e721-4b8a-9c1a-781b42712f02",
+            "clue": "South Asian religious retreat; anagram of Marsha",
+            "answer": "ashram",
+            "normalized": "ashram"
           },
           {
-            "id": "ab412199-428c-41b0-aaea-770c6c823a87",
-            "clue": "Type of small venomous snake",
-            "answer": "asp",
-            "normalized": "asp"
+            "id": "ae9febe1-c7f7-49ab-ad06-1f592ebef9cd",
+            "clue": "Kareena Kapoor's role in Golmaal Returns",
+            "answer": "ekta",
+            "normalized": "ekta"
+          },
+          {
+            "id": "e810193e-b3f5-4773-9831-c0782a68ff36",
+            "clue": "Reynolds, who played Deadpool on the big screen",
+            "answer": "ryan",
+            "normalized": "ryan"
           }
         ],
-        "track": "PC|LenCinY2026M12D16F0V000"
+        "track": "PC|LenCinY2026M12D17F0V000"
       },
       "mid": {
-        "puzzleId": "93326407-f118-4ee2-a189-b300a4500201",
+        "puzzleId": "3e838a57-2c88-41fe-967d-9da67a7e0842",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "0697ae9a-1a29-4e29-a370-c0a168d30581",
-            "clue": "Heroine of the Disney animation Wish",
-            "answer": "asha",
-            "normalized": "asha"
+            "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
+            "clue": "Initialism for database management systems",
+            "answer": "dbms",
+            "normalized": "dbms"
           },
           {
-            "id": "130b09d0-fd3d-4abe-9157-7e47f9eeb4ab",
-            "clue": "Large brown seabird found in icy climates",
-            "answer": "skua",
-            "normalized": "skua"
+            "id": "2328cd5c-46a9-4994-acd8-1100787d5628",
+            "clue": "Central Asia's depleted sea",
+            "answer": "aral",
+            "normalized": "aral"
           },
           {
-            "id": "3e91bc3b-437c-46d6-a570-19ccaed2dde9",
-            "clue": "Opposite of low",
-            "answer": "high",
-            "normalized": "high"
+            "id": "1fb83545-bf87-462f-ac43-ad7fbec8c6b8",
+            "clue": "Another positive reply to 'Kya scene hai?'",
+            "answer": "badiya",
+            "normalized": "badiya"
           },
           {
-            "id": "65871e06-b4cb-4391-8381-875bc84d0dc1",
-            "clue": "Mythological creatures similar to elves or fairies",
-            "answer": "sprites",
-            "normalized": "sprites"
+            "id": "2ff864f0-920b-43cc-9c7c-d5fef00ebb85",
+            "clue": "Marksman shooter, works from a concealed position",
+            "answer": "sniper",
+            "normalized": "sniper"
           },
           {
-            "id": "94a877f0-a44e-40f1-bc55-0c9b62906570",
-            "clue": "Largest association for the technical professions",
-            "answer": "ieee",
-            "normalized": "ieee"
+            "id": "aebbdb87-9e07-4395-bf66-24b209f66c36",
+            "clue": "Sixth book of the New Testament, by Paul",
+            "answer": "romans",
+            "normalized": "romans"
           },
           {
-            "id": "6d05fca5-45b8-4e80-b84f-b9672a53248f",
-            "clue": "Main character in Divergent",
-            "answer": "tris",
-            "normalized": "tris"
+            "id": "18b6667d-0a14-444a-9f08-3dabf586f225",
+            "clue": "Sickle cell __, inherited red blood cell disorder",
+            "answer": "anemia",
+            "normalized": "anemia"
           },
           {
-            "id": "87628f00-4361-42c9-9769-962f60e80c6a",
-            "clue": "Extra information that helps to complete a puzzle",
-            "answer": "hint",
-            "normalized": "hint"
+            "id": "503d99de-c4ff-4e22-9140-7d2438f13109",
+            "clue": "Losing 2022 Wimbledon men's finalist Kyrgios",
+            "answer": "nick",
+            "normalized": "nick"
           },
           {
-            "id": "c58d904f-d154-4755-86d1-d51727d070c8",
-            "clue": "The most pale black; similar hue to fire remains",
-            "answer": "ashiest",
-            "normalized": "ashiest"
+            "id": "28fa2a46-f3dc-4660-9552-0b79814871c5",
+            "clue": "I understand",
+            "answer": "i see",
+            "normalized": "isee"
           },
           {
-            "id": "3d279189-199c-45b8-8aea-9c860b7b3e66",
-            "clue": "Short theatrical sketch",
-            "answer": "skit",
-            "normalized": "skit"
+            "id": "253091f9-8982-4b3f-ad7e-95c0f00260db",
+            "clue": "Gently pats or touches",
+            "answer": "dabs",
+            "normalized": "dabs"
           },
           {
-            "id": "edb2dac9-1a16-4174-9b6a-a6a7f85f93bf",
-            "clue": "Vast",
-            "answer": "huge",
-            "normalized": "huge"
+            "id": "81749e8d-54f6-40f2-9079-688b0525b65d",
+            "clue": "Edible grain husk removed from flour after milling",
+            "answer": "bran",
+            "normalized": "bran"
           },
           {
-            "id": "99678272-0e65-49e8-8e33-0e2bd3cea0bf",
-            "clue": "They accompany \"oohs\" from a crowd of spectators",
-            "answer": "aahs",
-            "normalized": "aahs"
+            "id": "cffbfacf-c167-407e-952e-2c9936141751",
+            "clue": "Name of the Golden Chariot's lounge bar",
+            "answer": "madira",
+            "normalized": "madira"
           },
           {
-            "id": "da5e81c5-c3e5-49e2-997d-b04c209db7a9",
-            "clue": "Villainous order in the Star Wars universe",
-            "answer": "sith",
-            "normalized": "sith"
+            "id": "1c7a112c-1914-49b3-9b9c-01ef86f062ca",
+            "clue": "Shoe style with no laces or buckles",
+            "answer": "slip on",
+            "normalized": "slipon"
           },
           {
-            "id": "d1c16f0c-2359-4818-886d-09000a323a84",
-            "clue": "Beautiful fairy from Persian folklore",
-            "answer": "peri",
-            "normalized": "peri"
+            "id": "fdedeb24-fafc-46cf-8d12-2e2a1736d0f8",
+            "clue": "Inhabitant of the country whose capital is Sana'a",
+            "answer": "yemeni",
+            "normalized": "yemeni"
           },
           {
-            "id": "e09388d8-17ce-4cdb-a366-13b6ee7880fd",
-            "clue": "Strap used for directing a horse",
-            "answer": "rein",
-            "normalized": "rein"
+            "id": "8306a59d-c456-453d-b33b-27a210c0f194",
+            "clue": "Male fragrance named after a Musketeer",
+            "answer": "aramis",
+            "normalized": "aramis"
+          },
+          {
+            "id": "2be08e99-b07f-4838-b866-73e23a0e9904",
+            "clue": "Have a __ day, phrase often said to shop customers",
+            "answer": "nice",
+            "normalized": "nice"
+          },
+          {
+            "id": "006cbca9-d32e-442b-af93-d535cac382aa",
+            "clue": "Japanese rice wine served at Wasabi by Morimoto",
+            "answer": "sake",
+            "normalized": "sake"
           }
         ],
-        "track": "PC|LenCinY2026M12D16F1V000"
+        "track": "PC|LenCinY2026M12D17F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-16",
+      "key": "2026-12-17",
       "year": 2026,
       "month": 12,
-      "day": 16,
+      "day": 17,
       "small": {
-        "puzzleId": "9924c765-2ddf-4321-9c48-b3b2bb3e8444",
+        "puzzleId": "f64d65b6-01b6-46ee-af8c-b56fafc71c4c",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "047d46f7-dd07-4179-a72a-5d14799e2188",
-            "clue": "Panama's ISO currency code",
-            "answer": "pab",
-            "normalized": "pab"
+            "id": "08568172-0b7d-4037-bfd0-20ebad66c040",
+            "clue": "Epic hero who founded Rameswaram Temple",
+            "answer": "rama",
+            "normalized": "rama"
           },
           {
-            "id": "c6b3c68e-e9fa-455a-a4af-bdb026827952",
-            "clue": "__ fide, Latin phrase meaning \"in good faith\"",
-            "answer": "bona",
-            "normalized": "bona"
+            "id": "52dc15d2-8ead-44cb-abd1-8c0e3c7915a1",
+            "clue": "Darkseid's name before he became a villain",
+            "answer": "uxas",
+            "normalized": "uxas"
           },
           {
-            "id": "b4310c1c-4772-41e1-b2e9-5d4bb48222eb",
-            "clue": "A type of folk art from the Kumaon Hills",
-            "answer": "aipan",
-            "normalized": "aipan"
+            "id": "04ef0d9f-ede5-4196-a633-090ebbf8c473",
+            "clue": "Annoy, pester; effort",
+            "answer": "bother",
+            "normalized": "bother"
           },
           {
-            "id": "f7c58cc0-17ec-4fa4-8dc1-d51dd3454d38",
-            "clue": "Had a strong unpleasant smell",
-            "answer": "stunk",
-            "normalized": "stunk"
+            "id": "77c5f274-0d1e-4df0-b720-7058b607459d",
+            "clue": "Snide; mocking sarcastically",
+            "answer": "snarky",
+            "normalized": "snarky"
           },
           {
-            "id": "75625026-1361-48a1-b15b-bd90be467ac0",
-            "clue": "17th-century London diarist Samuel",
-            "answer": "pepys",
-            "normalized": "pepys"
+            "id": "f22151cd-9456-4ea2-89d4-7d53c915f5f3",
+            "clue": "The trusted group that owns Tanishq",
+            "answer": "tata",
+            "normalized": "tata"
           },
           {
-            "id": "968148cd-0b77-4847-a8c7-23d33cf45805",
-            "clue": "Cameron Crowe helmed John Cusack film __ Anything",
-            "answer": "say",
-            "normalized": "say"
+            "id": "f1fcb0b3-fd28-488a-a0d1-3f507b519ae5",
+            "clue": "SRK's cheerful character in Kal Ho Naa Ho",
+            "answer": "aman",
+            "normalized": "aman"
           },
           {
-            "id": "5a08226b-259a-4294-a5b9-ec35ac1afd2b",
-            "clue": "Online ads that open in new windows",
-            "answer": "pop ups",
-            "normalized": "popups"
+            "id": "2ea4e375-09dc-4513-8633-1ef88f20cd87",
+            "clue": "Abrades, comes into contact against",
+            "answer": "rubs",
+            "normalized": "rubs"
           },
           {
-            "id": "48173685-2fc3-42b1-ba24-7da92f78766d",
-            "clue": "Alia Bhatt's role in the movie '2 States'",
-            "answer": "ananya",
-            "normalized": "ananya"
+            "id": "c6f8b474-8584-48c4-a21e-b63b650791a2",
+            "clue": "The thin, thread-like part of a nerve cell",
+            "answer": "axon",
+            "normalized": "axon"
           },
           {
-            "id": "750b1219-62dd-4827-9667-bc8565af73a6",
-            "clue": "Artist whose painting self-shredded at auction",
-            "answer": "banksy",
-            "normalized": "banksy"
+            "id": "0f39e3b6-1cf4-4160-b3e8-1e8bff02b24e",
+            "clue": "Hakuna __; Timon and Pumbaa's Swahili catchphrase",
+            "answer": "matata",
+            "normalized": "matata"
           },
           {
-            "id": "18f55ea5-edc9-4b2f-8131-e70e7715b122",
-            "clue": "Mosquitoes do this to humans",
-            "answer": "bite",
-            "normalized": "bite"
+            "id": "6719da43-e721-4b8a-9c1a-781b42712f02",
+            "clue": "South Asian religious retreat; anagram of Marsha",
+            "answer": "ashram",
+            "normalized": "ashram"
           },
           {
-            "id": "ab412199-428c-41b0-aaea-770c6c823a87",
-            "clue": "Type of small venomous snake",
-            "answer": "asp",
-            "normalized": "asp"
+            "id": "ae9febe1-c7f7-49ab-ad06-1f592ebef9cd",
+            "clue": "Kareena Kapoor's role in Golmaal Returns",
+            "answer": "ekta",
+            "normalized": "ekta"
+          },
+          {
+            "id": "e810193e-b3f5-4773-9831-c0782a68ff36",
+            "clue": "Reynolds, who played Deadpool on the big screen",
+            "answer": "ryan",
+            "normalized": "ryan"
           }
         ],
-        "track": "PC|LenCinY2026M12D16F0V000"
+        "track": "PC|LenCinY2026M12D17F0V000"
       },
       "mid": {
-        "puzzleId": "93326407-f118-4ee2-a189-b300a4500201",
+        "puzzleId": "3e838a57-2c88-41fe-967d-9da67a7e0842",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "0697ae9a-1a29-4e29-a370-c0a168d30581",
-            "clue": "Heroine of the Disney animation Wish",
-            "answer": "asha",
-            "normalized": "asha"
+            "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
+            "clue": "Initialism for database management systems",
+            "answer": "dbms",
+            "normalized": "dbms"
           },
           {
-            "id": "130b09d0-fd3d-4abe-9157-7e47f9eeb4ab",
-            "clue": "Large brown seabird found in icy climates",
-            "answer": "skua",
-            "normalized": "skua"
+            "id": "2328cd5c-46a9-4994-acd8-1100787d5628",
+            "clue": "Central Asia's depleted sea",
+            "answer": "aral",
+            "normalized": "aral"
           },
           {
-            "id": "3e91bc3b-437c-46d6-a570-19ccaed2dde9",
-            "clue": "Opposite of low",
-            "answer": "high",
-            "normalized": "high"
+            "id": "1fb83545-bf87-462f-ac43-ad7fbec8c6b8",
+            "clue": "Another positive reply to 'Kya scene hai?'",
+            "answer": "badiya",
+            "normalized": "badiya"
           },
           {
-            "id": "65871e06-b4cb-4391-8381-875bc84d0dc1",
-            "clue": "Mythological creatures similar to elves or fairies",
-            "answer": "sprites",
-            "normalized": "sprites"
+            "id": "2ff864f0-920b-43cc-9c7c-d5fef00ebb85",
+            "clue": "Marksman shooter, works from a concealed position",
+            "answer": "sniper",
+            "normalized": "sniper"
           },
           {
-            "id": "94a877f0-a44e-40f1-bc55-0c9b62906570",
-            "clue": "Largest association for the technical professions",
-            "answer": "ieee",
-            "normalized": "ieee"
+            "id": "aebbdb87-9e07-4395-bf66-24b209f66c36",
+            "clue": "Sixth book of the New Testament, by Paul",
+            "answer": "romans",
+            "normalized": "romans"
           },
           {
-            "id": "6d05fca5-45b8-4e80-b84f-b9672a53248f",
-            "clue": "Main character in Divergent",
-            "answer": "tris",
-            "normalized": "tris"
+            "id": "18b6667d-0a14-444a-9f08-3dabf586f225",
+            "clue": "Sickle cell __, inherited red blood cell disorder",
+            "answer": "anemia",
+            "normalized": "anemia"
           },
           {
-            "id": "87628f00-4361-42c9-9769-962f60e80c6a",
-            "clue": "Extra information that helps to complete a puzzle",
-            "answer": "hint",
-            "normalized": "hint"
+            "id": "503d99de-c4ff-4e22-9140-7d2438f13109",
+            "clue": "Losing 2022 Wimbledon men's finalist Kyrgios",
+            "answer": "nick",
+            "normalized": "nick"
           },
           {
-            "id": "c58d904f-d154-4755-86d1-d51727d070c8",
-            "clue": "The most pale black; similar hue to fire remains",
-            "answer": "ashiest",
-            "normalized": "ashiest"
+            "id": "28fa2a46-f3dc-4660-9552-0b79814871c5",
+            "clue": "I understand",
+            "answer": "i see",
+            "normalized": "isee"
           },
           {
-            "id": "3d279189-199c-45b8-8aea-9c860b7b3e66",
-            "clue": "Short theatrical sketch",
-            "answer": "skit",
-            "normalized": "skit"
+            "id": "253091f9-8982-4b3f-ad7e-95c0f00260db",
+            "clue": "Gently pats or touches",
+            "answer": "dabs",
+            "normalized": "dabs"
           },
           {
-            "id": "edb2dac9-1a16-4174-9b6a-a6a7f85f93bf",
-            "clue": "Vast",
-            "answer": "huge",
-            "normalized": "huge"
+            "id": "81749e8d-54f6-40f2-9079-688b0525b65d",
+            "clue": "Edible grain husk removed from flour after milling",
+            "answer": "bran",
+            "normalized": "bran"
           },
           {
-            "id": "99678272-0e65-49e8-8e33-0e2bd3cea0bf",
-            "clue": "They accompany \"oohs\" from a crowd of spectators",
-            "answer": "aahs",
-            "normalized": "aahs"
+            "id": "cffbfacf-c167-407e-952e-2c9936141751",
+            "clue": "Name of the Golden Chariot's lounge bar",
+            "answer": "madira",
+            "normalized": "madira"
           },
           {
-            "id": "da5e81c5-c3e5-49e2-997d-b04c209db7a9",
-            "clue": "Villainous order in the Star Wars universe",
-            "answer": "sith",
-            "normalized": "sith"
+            "id": "1c7a112c-1914-49b3-9b9c-01ef86f062ca",
+            "clue": "Shoe style with no laces or buckles",
+            "answer": "slip on",
+            "normalized": "slipon"
           },
           {
-            "id": "d1c16f0c-2359-4818-886d-09000a323a84",
-            "clue": "Beautiful fairy from Persian folklore",
-            "answer": "peri",
-            "normalized": "peri"
+            "id": "fdedeb24-fafc-46cf-8d12-2e2a1736d0f8",
+            "clue": "Inhabitant of the country whose capital is Sana'a",
+            "answer": "yemeni",
+            "normalized": "yemeni"
           },
           {
-            "id": "e09388d8-17ce-4cdb-a366-13b6ee7880fd",
-            "clue": "Strap used for directing a horse",
-            "answer": "rein",
-            "normalized": "rein"
+            "id": "8306a59d-c456-453d-b33b-27a210c0f194",
+            "clue": "Male fragrance named after a Musketeer",
+            "answer": "aramis",
+            "normalized": "aramis"
+          },
+          {
+            "id": "2be08e99-b07f-4838-b866-73e23a0e9904",
+            "clue": "Have a __ day, phrase often said to shop customers",
+            "answer": "nice",
+            "normalized": "nice"
+          },
+          {
+            "id": "006cbca9-d32e-442b-af93-d535cac382aa",
+            "clue": "Japanese rice wine served at Wasabi by Morimoto",
+            "answer": "sake",
+            "normalized": "sake"
           }
         ],
-        "track": "PC|LenCinY2026M12D16F1V000"
+        "track": "PC|LenCinY2026M12D17F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394405,21 +394441,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "opAbrzRqDn7787zBBV5B3oyS4O+j/M3Yyn6AyZrx3hT9cYgHHWNE8wIrkbE+QSsHJM0C2NsJ0VhXZAe8qvycKnKEu7WrOhxN1R2jQDx+wZXnpJIre8f7Jy/g3DrfypUOEldZBiWWpcg3TtfLAPH+miHhGTnl3AZrkWVrisDeXV9qaqxzDNhLYH+PU8fJ9SLE28VF0ADcTixHZwXUrJ9YP03J1agF+FOt9GLQmvDH91pox3Y0BDAD4AoaeVl4jFSD4OKPw6fDr5NZzgHeuXl/fIk4GIvMbPgXzoEK0PLbbAs="
+        "m/59Wldbn6iSYS17k6wm0V7GEehQk3erhRSJDZNeLDlEM7HQIlj4Ik0YJ7uxXVWjDFs3VNIFfu3ehNIx19/qlLiCg5hSrLnU2eWK9JepVXrq1UwTKmmevW/j8DIs4bCS7zg+tWIIaBhc95jqLV9mcFdvTwdCHoMJEKKne6bNNT9aIHRZDbZgKsWS/j/g5Do2PQ4omnDtkUvkZKPeIFLMd1+cmDwXx73bpaRBk7L+6Ntwm80eCqcbnD967zHiYKbHbqaEiWU+G3nAqCt/Rx9Yl2wFG656ZmK4zBkHKvpeYzY="
       ]
     },
     "decrypted": {
-      "Id": "115d442c-a754-4e5d-a74f-f65a34000ea0",
-      "Date": "2026-12-16T00:00:00Z",
+      "Id": "45c66eb3-566c-42b5-925b-0f5c4af7de43",
+      "Date": "2026-12-17T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "royal",
-      "NormalizedPassword": "royal",
+      "Password": "curry",
+      "NormalizedPassword": "curry",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-16T14:14:36.6080000+05:30",
-    "hash": "10d305b2820c5c9723e74e9c9791a11a",
+    "dtu": "2026-12-17T05:55:46.9340000+05:30",
+    "hash": "e0a46c96ad2380883a942cf08d5a53eb",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
