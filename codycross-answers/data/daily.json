@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T22:20:10.820Z",
+  "generatedAt": "2026-12-18T22:15:16.649Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 18
+    "day": 19
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 32
+        "QuantidadeDeFases": 34
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -180831,7 +180831,7 @@
             },
             {
               "id": "ab8a4c1f-0d66-4401-b4eb-599322b7e886",
-              "clue": "I'm so hungry, I could eat __; ambitious idiom",
+              "clue": "Idiom: I'm so hungry, I could eat __!",
               "answer": "a horse",
               "normalized": "ahorse"
             },
@@ -393851,367 +393851,391 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-18",
+      "key": "2026-12-19",
       "year": 2026,
       "month": 12,
-      "day": 18,
+      "day": 19,
       "small": {
-        "puzzleId": "ba93a44d-a51e-4759-951c-a4f242c4e819",
+        "puzzleId": "3bc5d50b-d4ca-489d-90cf-d14c39e6a0b6",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "bc08b693-c061-4d81-8183-c4a95b346358",
-            "clue": "Relaxing service offered on the Deccan Odyssey",
-            "answer": "spa",
-            "normalized": "spa"
+            "id": "b1ca5bd9-009f-4135-8ea0-8e658d7d841e",
+            "clue": "For toddlers, these are often measured in months",
+            "answer": "ages",
+            "normalized": "ages"
           },
           {
-            "id": "3fa663ed-423d-460e-8b56-2a0a64a8d24d",
-            "clue": "Weather that probably includes rain, thunder",
-            "answer": "storm",
-            "normalized": "storm"
+            "id": "782f4cf9-25cd-47d7-bce1-2e8c4a8822b7",
+            "clue": "The 'half' Kumbh Mela held every six years",
+            "answer": "ardh",
+            "normalized": "ardh"
           },
           {
-            "id": "e950cadc-44d3-444e-8224-9441542ab5e2",
-            "clue": "A popular safari gate for Pench National Park",
-            "answer": "turia",
-            "normalized": "turia"
+            "id": "a5f828e9-c8cb-46c5-a5a4-cee4f0c7a907",
+            "clue": "Another word for a woman or lady",
+            "answer": "madam",
+            "normalized": "madam"
           },
           {
-            "id": "6c160fba-7e1e-4c8e-9be1-d1d4408d2d2d",
-            "clue": "Shabana Azmi's debut film by Shyam Benegal",
-            "answer": "ankur",
-            "normalized": "ankur"
+            "id": "de8acc7c-475d-468f-a8eb-8f21e487dd9d",
+            "clue": "Jumps into a swimming pool from a board",
+            "answer": "dives",
+            "normalized": "dives"
           },
           {
-            "id": "94d6b7b9-0bd0-4230-a67d-32c6d3ca700d",
-            "clue": "Exercise venues with treadmills and weight benches",
-            "answer": "gyms",
-            "normalized": "gyms"
+            "id": "9ce24b45-a9d4-44b0-8b55-2c3d282e7660",
+            "clue": "S. S. Rajamouli's fantasy film about a housefly",
+            "answer": "eega",
+            "normalized": "eega"
           },
           {
-            "id": "78e807b5-8109-4ec6-a472-39c5d86f965d",
-            "clue": "Pricked by a bee",
-            "answer": "stung",
-            "normalized": "stung"
+            "id": "c0ecc5aa-28b8-47d1-b957-d753455a338f",
+            "clue": "Pull a heavy object behind you",
+            "answer": "drag",
+            "normalized": "drag"
           },
           {
-            "id": "9586ad24-70df-47c7-949f-b3c110c71186",
-            "clue": "Looney Tunes' stuttering swine, __ Pig",
-            "answer": "porky",
-            "normalized": "porky"
+            "id": "7fdd15ca-3f44-4447-9bee-dc2ef25a4912",
+            "clue": "An air-to-air missile for short",
+            "answer": "aam",
+            "normalized": "aam"
           },
           {
-            "id": "fdf8aa56-06c1-4e50-b467-4bb6db220257",
-            "clue": "Suffix meaning a place for something",
-            "answer": "arium",
-            "normalized": "arium"
+            "id": "69c35f33-468b-47fa-8c37-b95ebb4eaba5",
+            "clue": "Student who already has their Bachelor's degree",
+            "answer": "grad",
+            "normalized": "grad"
           },
           {
-            "id": "647b16e8-5b5d-49de-829e-e7754a2420bc",
-            "clue": "State Transit Authority",
-            "answer": "sta",
-            "normalized": "sta"
+            "id": "aecf972b-a243-4642-a689-53b36a5b9aa3",
+            "clue": "Moved in a circular way like water",
+            "answer": "eddied",
+            "normalized": "eddied"
           },
           {
-            "id": "621fc8ca-7725-4142-8144-9b5e00bc789b",
-            "clue": "Solar System body known as the Red Planet",
-            "answer": "mars",
-            "normalized": "mars"
+            "id": "61c038da-9210-4a5a-8163-b53194a32647",
+            "clue": "Buzzy electric razor",
+            "answer": "shaver",
+            "normalized": "shaver"
+          },
+          {
+            "id": "e4b2c22c-b355-401c-bb92-5765552e0c28",
+            "clue": "Exceedingly large",
+            "answer": "mega",
+            "normalized": "mega"
+          },
+          {
+            "id": "7e6ab66a-31c2-41e5-87d7-267c50867c94",
+            "clue": "Screen Actors Guild acronym",
+            "answer": "sag",
+            "normalized": "sag"
           }
         ],
-        "track": "PC|LenCinY2026M12D18F0V000"
+        "track": "PC|LenCinY2026M12D19F0V000"
       },
       "mid": {
-        "puzzleId": "00ea41e9-378a-40ac-8083-3adb17f8416c",
+        "puzzleId": "01db4569-1531-4712-8c60-d1f24eac3ea9",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "0b0d1e38-bbb9-4254-a9ab-2053de3d9995",
-            "clue": "Movie actor, Heathers star Christian __",
-            "answer": "slater",
-            "normalized": "slater"
+            "id": "3619ec6d-75b2-4831-b19b-1eddc8ffd935",
+            "clue": "Honey-based alcoholic drink from olden days",
+            "answer": "mead",
+            "normalized": "mead"
           },
           {
-            "id": "751c5258-6973-4a39-9367-38c7d95c812b",
-            "clue": "His Principle, in business, is the 80/20 rule",
-            "answer": "pareto",
-            "normalized": "pareto"
+            "id": "271891c9-0370-4026-9a83-f8aab9a09113",
+            "clue": "Played for time, or a car that wouldn't start",
+            "answer": "stalled",
+            "normalized": "stalled"
           },
           {
-            "id": "8413fdbb-fb6d-4b79-be35-39f3efd2a11e",
-            "clue": "Unsaturated hydrocarbons with double bonds",
-            "answer": "alkenes",
-            "normalized": "alkenes"
+            "id": "ae6b13bf-30a6-4a1b-8806-6b5b31971d44",
+            "clue": "Limit between bronzed and pale skin",
+            "answer": "tan line",
+            "normalized": "tanline"
           },
           {
-            "id": "5e8d5757-ab60-44e2-8402-e1690bdc1e81",
-            "clue": "International body that honoured Sardar Singh",
-            "answer": "fih",
-            "normalized": "fih"
+            "id": "2742d720-1f02-4874-b528-8e61ccbeac07",
+            "clue": "\"Et\" in French or \"y\" in Spanish",
+            "answer": "and",
+            "normalized": "and"
           },
           {
-            "id": "10e4f7a8-9ff7-401c-9acd-47f3c3fb15f4",
-            "clue": "__ Lanka",
-            "answer": "sri",
-            "normalized": "sri"
+            "id": "01080f5b-1992-45e8-a8a7-da2a8f839aea",
+            "clue": "South Korean car manufacturer with Sportage model",
+            "answer": "kia",
+            "normalized": "kia"
           },
           {
-            "id": "6a52cc42-bea0-468e-bf2a-63a9373447bb",
-            "clue": "Of or relating to sea lions",
-            "answer": "otarine",
-            "normalized": "otarine"
+            "id": "4cc85cfb-8532-48a4-8845-227dd7bf0fe8",
+            "clue": "Another nobleman's tomb in Humayun's Tomb complex",
+            "answer": "isa khan",
+            "normalized": "isakhan"
           },
           {
-            "id": "b219284b-039c-483e-ab44-012483cf9d3d",
-            "clue": "White crescent at the base of the fingernail",
-            "answer": "lunula",
-            "normalized": "lunula"
+            "id": "74e0afbe-2888-4f91-8818-e0cbc85987af",
+            "clue": "Legally withdraws a rule",
+            "answer": "repeals",
+            "normalized": "repeals"
           },
           {
-            "id": "f0951235-ae66-446a-b818-ffba026c5a38",
-            "clue": "The so-called new birthstone for August as of 2016",
-            "answer": "spinel",
-            "normalized": "spinel"
+            "id": "f629151e-6b11-4797-9761-9931ce6608ef",
+            "clue": "Bread served with Chicken Tikka Masala",
+            "answer": "naan",
+            "normalized": "naan"
           },
           {
-            "id": "61cd528c-5671-48c1-83ca-5e0ba706ce84",
-            "clue": "End a relationship",
-            "answer": "split up",
-            "normalized": "splitup"
+            "id": "f81919b6-1185-487d-aaf7-3b9b76a05877",
+            "clue": "Sacred hall for Sankirtana rituals",
+            "answer": "mandapa",
+            "normalized": "mandapa"
           },
           {
-            "id": "a588799d-400a-4281-abd3-cfed0778d7a0",
-            "clue": "Footwear brand that originated in Faridabad",
-            "answer": "lakhani",
-            "normalized": "lakhani"
+            "id": "9146562b-4240-4469-8d7c-ec602f19ed78",
+            "clue": "Old unit of length for textiles",
+            "answer": "ell",
+            "normalized": "ell"
           },
           {
-            "id": "0bcc8773-266e-435d-87b3-f7d4e61bf7a7",
-            "clue": "Unit of measure equal to 100 square metres",
-            "answer": "are",
-            "normalized": "are"
+            "id": "6ea3ab4f-517a-4009-bf8d-6c88053c951d",
+            "clue": "Jai Dixit's funny sidekick in Dhoom 3",
+            "answer": "ali khan",
+            "normalized": "alikhan"
           },
           {
-            "id": "f38ccfed-0172-4877-9943-50e784410c9d",
-            "clue": "__ strength, a material's maximum stretching force",
-            "answer": "tensile",
-            "normalized": "tensile"
+            "id": "aee4da56-7329-49f0-9b17-df7b3a8270aa",
+            "clue": "Refusal to accept the truth",
+            "answer": "denial",
+            "normalized": "denial"
           },
           {
-            "id": "346938f4-2413-4005-9d03-11600cb12433",
-            "clue": "Lasting forever, having no end",
-            "answer": "eternal",
-            "normalized": "eternal"
+            "id": "76c60381-9c89-4bac-9631-aa2b38918ab4",
+            "clue": "A single step; sounds like stare",
+            "answer": "stair",
+            "normalized": "stair"
           },
           {
-            "id": "429cbc81-0fda-424a-a968-9a1cc48c8514",
-            "clue": "Model Huntington-Whiteley or actress Perez",
-            "answer": "rosie",
-            "normalized": "rosie"
+            "id": "04749e14-b17e-4c0c-8746-ceecd1d1a7b2",
+            "clue": "Akbar's legendary court musician from Gwalior",
+            "answer": "tansen",
+            "normalized": "tansen"
           },
           {
-            "id": "c8f3310b-d1e4-48bd-981d-993e509eb66a",
-            "clue": "Acronym for adult fans of Lego",
-            "answer": "afols",
-            "normalized": "afols"
+            "id": "161915c8-7bd4-452b-bd01-5bffdd2b8cb4",
+            "clue": "Faculty heads",
+            "answer": "deans",
+            "normalized": "deans"
           },
           {
-            "id": "63830c1c-6cc8-4cd1-af12-7375da7cc53e",
-            "clue": "One might say \"gotta __\" even if walking away",
-            "answer": "run",
-            "normalized": "run"
+            "id": "e27b13cc-40ad-4cfa-a185-8307db73ac8f",
+            "clue": "Green-brown parrot native to New Zealand forests",
+            "answer": "kea",
+            "normalized": "kea"
           }
         ],
-        "track": "PC|LenCinY2026M12D18F1V000"
+        "track": "PC|LenCinY2026M12D19F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-18",
+      "key": "2026-12-19",
       "year": 2026,
       "month": 12,
-      "day": 18,
+      "day": 19,
       "small": {
-        "puzzleId": "ba93a44d-a51e-4759-951c-a4f242c4e819",
+        "puzzleId": "3bc5d50b-d4ca-489d-90cf-d14c39e6a0b6",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "bc08b693-c061-4d81-8183-c4a95b346358",
-            "clue": "Relaxing service offered on the Deccan Odyssey",
-            "answer": "spa",
-            "normalized": "spa"
+            "id": "b1ca5bd9-009f-4135-8ea0-8e658d7d841e",
+            "clue": "For toddlers, these are often measured in months",
+            "answer": "ages",
+            "normalized": "ages"
           },
           {
-            "id": "3fa663ed-423d-460e-8b56-2a0a64a8d24d",
-            "clue": "Weather that probably includes rain, thunder",
-            "answer": "storm",
-            "normalized": "storm"
+            "id": "782f4cf9-25cd-47d7-bce1-2e8c4a8822b7",
+            "clue": "The 'half' Kumbh Mela held every six years",
+            "answer": "ardh",
+            "normalized": "ardh"
           },
           {
-            "id": "e950cadc-44d3-444e-8224-9441542ab5e2",
-            "clue": "A popular safari gate for Pench National Park",
-            "answer": "turia",
-            "normalized": "turia"
+            "id": "a5f828e9-c8cb-46c5-a5a4-cee4f0c7a907",
+            "clue": "Another word for a woman or lady",
+            "answer": "madam",
+            "normalized": "madam"
           },
           {
-            "id": "6c160fba-7e1e-4c8e-9be1-d1d4408d2d2d",
-            "clue": "Shabana Azmi's debut film by Shyam Benegal",
-            "answer": "ankur",
-            "normalized": "ankur"
+            "id": "de8acc7c-475d-468f-a8eb-8f21e487dd9d",
+            "clue": "Jumps into a swimming pool from a board",
+            "answer": "dives",
+            "normalized": "dives"
           },
           {
-            "id": "94d6b7b9-0bd0-4230-a67d-32c6d3ca700d",
-            "clue": "Exercise venues with treadmills and weight benches",
-            "answer": "gyms",
-            "normalized": "gyms"
+            "id": "9ce24b45-a9d4-44b0-8b55-2c3d282e7660",
+            "clue": "S. S. Rajamouli's fantasy film about a housefly",
+            "answer": "eega",
+            "normalized": "eega"
           },
           {
-            "id": "78e807b5-8109-4ec6-a472-39c5d86f965d",
-            "clue": "Pricked by a bee",
-            "answer": "stung",
-            "normalized": "stung"
+            "id": "c0ecc5aa-28b8-47d1-b957-d753455a338f",
+            "clue": "Pull a heavy object behind you",
+            "answer": "drag",
+            "normalized": "drag"
           },
           {
-            "id": "9586ad24-70df-47c7-949f-b3c110c71186",
-            "clue": "Looney Tunes' stuttering swine, __ Pig",
-            "answer": "porky",
-            "normalized": "porky"
+            "id": "7fdd15ca-3f44-4447-9bee-dc2ef25a4912",
+            "clue": "An air-to-air missile for short",
+            "answer": "aam",
+            "normalized": "aam"
           },
           {
-            "id": "fdf8aa56-06c1-4e50-b467-4bb6db220257",
-            "clue": "Suffix meaning a place for something",
-            "answer": "arium",
-            "normalized": "arium"
+            "id": "69c35f33-468b-47fa-8c37-b95ebb4eaba5",
+            "clue": "Student who already has their Bachelor's degree",
+            "answer": "grad",
+            "normalized": "grad"
           },
           {
-            "id": "647b16e8-5b5d-49de-829e-e7754a2420bc",
-            "clue": "State Transit Authority",
-            "answer": "sta",
-            "normalized": "sta"
+            "id": "aecf972b-a243-4642-a689-53b36a5b9aa3",
+            "clue": "Moved in a circular way like water",
+            "answer": "eddied",
+            "normalized": "eddied"
           },
           {
-            "id": "621fc8ca-7725-4142-8144-9b5e00bc789b",
-            "clue": "Solar System body known as the Red Planet",
-            "answer": "mars",
-            "normalized": "mars"
+            "id": "61c038da-9210-4a5a-8163-b53194a32647",
+            "clue": "Buzzy electric razor",
+            "answer": "shaver",
+            "normalized": "shaver"
+          },
+          {
+            "id": "e4b2c22c-b355-401c-bb92-5765552e0c28",
+            "clue": "Exceedingly large",
+            "answer": "mega",
+            "normalized": "mega"
+          },
+          {
+            "id": "7e6ab66a-31c2-41e5-87d7-267c50867c94",
+            "clue": "Screen Actors Guild acronym",
+            "answer": "sag",
+            "normalized": "sag"
           }
         ],
-        "track": "PC|LenCinY2026M12D18F0V000"
+        "track": "PC|LenCinY2026M12D19F0V000"
       },
       "mid": {
-        "puzzleId": "00ea41e9-378a-40ac-8083-3adb17f8416c",
+        "puzzleId": "01db4569-1531-4712-8c60-d1f24eac3ea9",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "0b0d1e38-bbb9-4254-a9ab-2053de3d9995",
-            "clue": "Movie actor, Heathers star Christian __",
-            "answer": "slater",
-            "normalized": "slater"
+            "id": "3619ec6d-75b2-4831-b19b-1eddc8ffd935",
+            "clue": "Honey-based alcoholic drink from olden days",
+            "answer": "mead",
+            "normalized": "mead"
           },
           {
-            "id": "751c5258-6973-4a39-9367-38c7d95c812b",
-            "clue": "His Principle, in business, is the 80/20 rule",
-            "answer": "pareto",
-            "normalized": "pareto"
+            "id": "271891c9-0370-4026-9a83-f8aab9a09113",
+            "clue": "Played for time, or a car that wouldn't start",
+            "answer": "stalled",
+            "normalized": "stalled"
           },
           {
-            "id": "8413fdbb-fb6d-4b79-be35-39f3efd2a11e",
-            "clue": "Unsaturated hydrocarbons with double bonds",
-            "answer": "alkenes",
-            "normalized": "alkenes"
+            "id": "ae6b13bf-30a6-4a1b-8806-6b5b31971d44",
+            "clue": "Limit between bronzed and pale skin",
+            "answer": "tan line",
+            "normalized": "tanline"
           },
           {
-            "id": "5e8d5757-ab60-44e2-8402-e1690bdc1e81",
-            "clue": "International body that honoured Sardar Singh",
-            "answer": "fih",
-            "normalized": "fih"
+            "id": "2742d720-1f02-4874-b528-8e61ccbeac07",
+            "clue": "\"Et\" in French or \"y\" in Spanish",
+            "answer": "and",
+            "normalized": "and"
           },
           {
-            "id": "10e4f7a8-9ff7-401c-9acd-47f3c3fb15f4",
-            "clue": "__ Lanka",
-            "answer": "sri",
-            "normalized": "sri"
+            "id": "01080f5b-1992-45e8-a8a7-da2a8f839aea",
+            "clue": "South Korean car manufacturer with Sportage model",
+            "answer": "kia",
+            "normalized": "kia"
           },
           {
-            "id": "6a52cc42-bea0-468e-bf2a-63a9373447bb",
-            "clue": "Of or relating to sea lions",
-            "answer": "otarine",
-            "normalized": "otarine"
+            "id": "4cc85cfb-8532-48a4-8845-227dd7bf0fe8",
+            "clue": "Another nobleman's tomb in Humayun's Tomb complex",
+            "answer": "isa khan",
+            "normalized": "isakhan"
           },
           {
-            "id": "b219284b-039c-483e-ab44-012483cf9d3d",
-            "clue": "White crescent at the base of the fingernail",
-            "answer": "lunula",
-            "normalized": "lunula"
+            "id": "74e0afbe-2888-4f91-8818-e0cbc85987af",
+            "clue": "Legally withdraws a rule",
+            "answer": "repeals",
+            "normalized": "repeals"
           },
           {
-            "id": "f0951235-ae66-446a-b818-ffba026c5a38",
-            "clue": "The so-called new birthstone for August as of 2016",
-            "answer": "spinel",
-            "normalized": "spinel"
+            "id": "f629151e-6b11-4797-9761-9931ce6608ef",
+            "clue": "Bread served with Chicken Tikka Masala",
+            "answer": "naan",
+            "normalized": "naan"
           },
           {
-            "id": "61cd528c-5671-48c1-83ca-5e0ba706ce84",
-            "clue": "End a relationship",
-            "answer": "split up",
-            "normalized": "splitup"
+            "id": "f81919b6-1185-487d-aaf7-3b9b76a05877",
+            "clue": "Sacred hall for Sankirtana rituals",
+            "answer": "mandapa",
+            "normalized": "mandapa"
           },
           {
-            "id": "a588799d-400a-4281-abd3-cfed0778d7a0",
-            "clue": "Footwear brand that originated in Faridabad",
-            "answer": "lakhani",
-            "normalized": "lakhani"
+            "id": "9146562b-4240-4469-8d7c-ec602f19ed78",
+            "clue": "Old unit of length for textiles",
+            "answer": "ell",
+            "normalized": "ell"
           },
           {
-            "id": "0bcc8773-266e-435d-87b3-f7d4e61bf7a7",
-            "clue": "Unit of measure equal to 100 square metres",
-            "answer": "are",
-            "normalized": "are"
+            "id": "6ea3ab4f-517a-4009-bf8d-6c88053c951d",
+            "clue": "Jai Dixit's funny sidekick in Dhoom 3",
+            "answer": "ali khan",
+            "normalized": "alikhan"
           },
           {
-            "id": "f38ccfed-0172-4877-9943-50e784410c9d",
-            "clue": "__ strength, a material's maximum stretching force",
-            "answer": "tensile",
-            "normalized": "tensile"
+            "id": "aee4da56-7329-49f0-9b17-df7b3a8270aa",
+            "clue": "Refusal to accept the truth",
+            "answer": "denial",
+            "normalized": "denial"
           },
           {
-            "id": "346938f4-2413-4005-9d03-11600cb12433",
-            "clue": "Lasting forever, having no end",
-            "answer": "eternal",
-            "normalized": "eternal"
+            "id": "76c60381-9c89-4bac-9631-aa2b38918ab4",
+            "clue": "A single step; sounds like stare",
+            "answer": "stair",
+            "normalized": "stair"
           },
           {
-            "id": "429cbc81-0fda-424a-a968-9a1cc48c8514",
-            "clue": "Model Huntington-Whiteley or actress Perez",
-            "answer": "rosie",
-            "normalized": "rosie"
+            "id": "04749e14-b17e-4c0c-8746-ceecd1d1a7b2",
+            "clue": "Akbar's legendary court musician from Gwalior",
+            "answer": "tansen",
+            "normalized": "tansen"
           },
           {
-            "id": "c8f3310b-d1e4-48bd-981d-993e509eb66a",
-            "clue": "Acronym for adult fans of Lego",
-            "answer": "afols",
-            "normalized": "afols"
+            "id": "161915c8-7bd4-452b-bd01-5bffdd2b8cb4",
+            "clue": "Faculty heads",
+            "answer": "deans",
+            "normalized": "deans"
           },
           {
-            "id": "63830c1c-6cc8-4cd1-af12-7375da7cc53e",
-            "clue": "One might say \"gotta __\" even if walking away",
-            "answer": "run",
-            "normalized": "run"
+            "id": "e27b13cc-40ad-4cfa-a185-8307db73ac8f",
+            "clue": "Green-brown parrot native to New Zealand forests",
+            "answer": "kea",
+            "normalized": "kea"
           }
         ],
-        "track": "PC|LenCinY2026M12D18F1V000"
+        "track": "PC|LenCinY2026M12D19F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394417,21 +394441,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "XY2fw6O9fYvq72pKFoaB4rBlVWL/qp6jI+lndQj2XoD3zaeVTJBaXNaHCnf7BhGigBoX4aVhiLK/oM612JlvhkeJtnLS9EL626Wq3ldRDhYG2vf0sWL7Sc/qdh6lb2CSLi7OIqRlwKhVVtx5ebXOYsGBFg2fq9rB4oLAx98oD4ZzxOQKs+z7xhWiu3IXb+6sdX5uRIeF1DTEzcFjs7fhjkoz4RyTUmySKAE+0YegfVMlowAaiQ+Q4pka/4rtZu9WBc2938VjdDdvdZ4814yUwLu50y0KJLgKl3UaseyidKI="
+        "i4aBXe3qfaS8R8UFhn8BypL8ngPEk8mWgTf9dTNo1H4eSW1iBDrHYZQ5UAWCV9B1WW9iqN+bv5PoOCDMiq4T1/oOaYNXHM7ajBaWFRzt5cBQ6eIpEZDoWg1aphJM5a59nFDlkNmKirz0d9PKtZb6yHt3f8igwCcrzQqZqm6n6MSZo0hYEe7Jy5I4Z8kjnHl2WQsTjM9Ji4OmwrBxQQLLUtTd4jzt7DmoNiaNXfitSAZE9aeaXWCigprDfw68oNgWy5vRspJJoxAtfrx9e97s1KJO37ymTSWpbJJ6u0vjjI4="
       ]
     },
     "decrypted": {
-      "Id": "cbadfe76-6b99-4b7a-bc5a-7bf0de97227c",
-      "Date": "2026-12-18T00:00:00Z",
+      "Id": "fa22c889-5eff-43b6-8d81-eee7276565d1",
+      "Date": "2026-12-19T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "smart",
-      "NormalizedPassword": "smart",
+      "Password": "creek",
+      "NormalizedPassword": "creek",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-18T03:50:10.8200000+05:30",
-    "hash": "9c263d1553c439b5ed4906b2f5807f07",
+    "dtu": "2026-12-19T03:45:16.6490000+05:30",
+    "hash": "487b6302ac6235ced06fc5958e442883",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
