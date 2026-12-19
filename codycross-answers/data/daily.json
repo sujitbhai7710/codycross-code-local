@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T22:15:16.649Z",
+  "generatedAt": "2026-12-19T21:32:17.366Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 19
+    "day": 20
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 34
+        "QuantidadeDeFases": 36
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -151033,7 +151033,7 @@
             },
             {
               "id": "ab8a4c1f-0d66-4401-b4eb-599322b7e886",
-              "clue": "I'm so hungry, I could eat __; ambitious idiom",
+              "clue": "Idiom: I'm so hungry, I could eat __!",
               "answer": "a horse",
               "normalized": "ahorse"
             },
@@ -393851,391 +393851,367 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-19",
+      "key": "2026-12-20",
       "year": 2026,
       "month": 12,
-      "day": 19,
+      "day": 20,
       "small": {
-        "puzzleId": "3bc5d50b-d4ca-489d-90cf-d14c39e6a0b6",
+        "puzzleId": "76028512-dfc9-433f-89bc-f5b9647f3bc0",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "b1ca5bd9-009f-4135-8ea0-8e658d7d841e",
-            "clue": "For toddlers, these are often measured in months",
-            "answer": "ages",
-            "normalized": "ages"
+            "id": "28271249-9cb3-4a8b-9073-f8a0d3b45127",
+            "clue": "Text message",
+            "answer": "sms",
+            "normalized": "sms"
           },
           {
-            "id": "782f4cf9-25cd-47d7-bce1-2e8c4a8822b7",
-            "clue": "The 'half' Kumbh Mela held every six years",
-            "answer": "ardh",
-            "normalized": "ardh"
+            "id": "ffd6d304-01dc-47f9-98ef-ee31f0397b27",
+            "clue": "Watery ditch around a castle",
+            "answer": "moat",
+            "normalized": "moat"
           },
           {
-            "id": "a5f828e9-c8cb-46c5-a5a4-cee4f0c7a907",
-            "clue": "Another word for a woman or lady",
-            "answer": "madam",
-            "normalized": "madam"
+            "id": "e3e7f668-3b98-4e8f-9201-00b439da78cb",
+            "clue": "Sleeping Beauty's real name",
+            "answer": "aurora",
+            "normalized": "aurora"
           },
           {
-            "id": "de8acc7c-475d-468f-a8eb-8f21e487dd9d",
-            "clue": "Jumps into a swimming pool from a board",
-            "answer": "dives",
-            "normalized": "dives"
+            "id": "0c8563f9-4dff-407f-9d61-60033aabf081",
+            "clue": "Put a file onto a server",
+            "answer": "upload",
+            "normalized": "upload"
           },
           {
-            "id": "9ce24b45-a9d4-44b0-8b55-2c3d282e7660",
-            "clue": "S. S. Rajamouli's fantasy film about a housefly",
-            "answer": "eega",
-            "normalized": "eega"
+            "id": "73eb27d5-a92a-43c5-8bf6-e4950c8e1fa7",
+            "clue": "Selects, chooses",
+            "answer": "opts",
+            "normalized": "opts"
           },
           {
-            "id": "c0ecc5aa-28b8-47d1-b957-d753455a338f",
-            "clue": "Pull a heavy object behind you",
-            "answer": "drag",
-            "normalized": "drag"
+            "id": "fe2d23a9-0a4a-496c-9af2-1d5d886bb950",
+            "clue": "Stock exchange where JSW Steel is listed",
+            "answer": "nse",
+            "normalized": "nse"
           },
           {
-            "id": "7fdd15ca-3f44-4447-9bee-dc2ef25a4912",
-            "clue": "An air-to-air missile for short",
-            "answer": "aam",
-            "normalized": "aam"
+            "id": "eb8a9e08-87f0-43d3-a49b-9dff0ec76dfc",
+            "clue": "Liquid food dish often of the chicken noodle type",
+            "answer": "soup",
+            "normalized": "soup"
           },
           {
-            "id": "69c35f33-468b-47fa-8c37-b95ebb4eaba5",
-            "clue": "Student who already has their Bachelor's degree",
-            "answer": "grad",
-            "normalized": "grad"
+            "id": "cff610be-cafd-4364-b04f-d7715f8c3b53",
+            "clue": "Actor __ Brando",
+            "answer": "marlon",
+            "normalized": "marlon"
           },
           {
-            "id": "aecf972b-a243-4642-a689-53b36a5b9aa3",
-            "clue": "Moved in a circular way like water",
-            "answer": "eddied",
-            "normalized": "eddied"
+            "id": "240bb788-c34b-4ae5-90f9-99e54bfbccf7",
+            "clue": "Bends down, crouches",
+            "answer": "stoops",
+            "normalized": "stoops"
           },
           {
-            "id": "61c038da-9210-4a5a-8163-b53194a32647",
-            "clue": "Buzzy electric razor",
-            "answer": "shaver",
-            "normalized": "shaver"
+            "id": "54bc8714-5866-4282-9504-aefcdf85bba4",
+            "clue": "Spotted short-haired Egyptian cat breed",
+            "answer": "mau",
+            "normalized": "mau"
           },
           {
-            "id": "e4b2c22c-b355-401c-bb92-5765552e0c28",
-            "clue": "Exceedingly large",
-            "answer": "mega",
-            "normalized": "mega"
+            "id": "8433ed42-570b-4ba8-b01a-03e8df5d6e68",
+            "clue": "Charge per hour or day",
+            "answer": "rate",
+            "normalized": "rate"
           },
           {
-            "id": "7e6ab66a-31c2-41e5-87d7-267c50867c94",
-            "clue": "Screen Actors Guild acronym",
-            "answer": "sag",
-            "normalized": "sag"
+            "id": "850ff8a4-b708-43b6-92df-d166fc288fa7",
+            "clue": "Contents of a newspapers' classifieds pages",
+            "answer": "ads",
+            "normalized": "ads"
           }
         ],
-        "track": "PC|LenCinY2026M12D19F0V000"
+        "track": "PC|LenCinY2026M12D20F0V000"
       },
       "mid": {
-        "puzzleId": "01db4569-1531-4712-8c60-d1f24eac3ea9",
+        "puzzleId": "f598a1ea-0252-4050-a4bb-d9858c594639",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "3619ec6d-75b2-4831-b19b-1eddc8ffd935",
-            "clue": "Honey-based alcoholic drink from olden days",
-            "answer": "mead",
-            "normalized": "mead"
+            "id": "015ac87b-1d5e-4da2-8fec-e20b7da22f36",
+            "clue": "Indonesian island known for retreats",
+            "answer": "bali",
+            "normalized": "bali"
           },
           {
-            "id": "271891c9-0370-4026-9a83-f8aab9a09113",
-            "clue": "Played for time, or a car that wouldn't start",
-            "answer": "stalled",
-            "normalized": "stalled"
+            "id": "910df817-702f-4565-b8ba-62f2da27d933",
+            "clue": "Archaic term for soon or shortly",
+            "answer": "anon",
+            "normalized": "anon"
           },
           {
-            "id": "ae6b13bf-30a6-4a1b-8806-6b5b31971d44",
-            "clue": "Limit between bronzed and pale skin",
-            "answer": "tan line",
-            "normalized": "tanline"
+            "id": "9970ea64-2597-4b45-b084-77071ad623ed",
+            "clue": "Organic matter used as a source of energy",
+            "answer": "biomass",
+            "normalized": "biomass"
           },
           {
-            "id": "2742d720-1f02-4874-b528-8e61ccbeac07",
-            "clue": "\"Et\" in French or \"y\" in Spanish",
-            "answer": "and",
-            "normalized": "and"
+            "id": "3894167c-c6f1-4181-a1ed-9a1c9ae985f7",
+            "clue": "Unable to stand upright without assistance",
+            "answer": "astasia",
+            "normalized": "astasia"
           },
           {
-            "id": "01080f5b-1992-45e8-a8a7-da2a8f839aea",
-            "clue": "South Korean car manufacturer with Sportage model",
-            "answer": "kia",
-            "normalized": "kia"
+            "id": "86329939-8970-424e-897e-991ba2d3074d",
+            "clue": "Lounging at home, away from work",
+            "answer": "resting",
+            "normalized": "resting"
           },
           {
-            "id": "4cc85cfb-8532-48a4-8845-227dd7bf0fe8",
-            "clue": "Another nobleman's tomb in Humayun's Tomb complex",
-            "answer": "isa khan",
-            "normalized": "isakhan"
+            "id": "5631878d-cd5e-47c9-be7b-c21fbb0bada8",
+            "clue": "Border, fringe",
+            "answer": "edge",
+            "normalized": "edge"
           },
           {
-            "id": "74e0afbe-2888-4f91-8818-e0cbc85987af",
-            "clue": "Legally withdraws a rule",
-            "answer": "repeals",
-            "normalized": "repeals"
+            "id": "83767d3f-0d13-42bf-9ba7-3c45e6d47c6d",
+            "clue": "Witnesses or experiences visually",
+            "answer": "sees",
+            "normalized": "sees"
           },
           {
-            "id": "f629151e-6b11-4797-9761-9931ce6608ef",
-            "clue": "Bread served with Chicken Tikka Masala",
-            "answer": "naan",
-            "normalized": "naan"
+            "id": "4ce8febb-64f4-4fba-873a-72a4ac8b1a60",
+            "clue": "Elephant married to Celeste in children's books",
+            "answer": "babar",
+            "normalized": "babar"
           },
           {
-            "id": "f81919b6-1185-487d-aaf7-3b9b76a05877",
-            "clue": "Sacred hall for Sankirtana rituals",
-            "answer": "mandapa",
-            "normalized": "mandapa"
+            "id": "343d7822-262c-4ab7-a261-68019571a0b1",
+            "clue": "Seed with a similar flavour to liquorice",
+            "answer": "anise",
+            "normalized": "anise"
           },
           {
-            "id": "9146562b-4240-4469-8d7c-ec602f19ed78",
-            "clue": "Old unit of length for textiles",
-            "answer": "ell",
-            "normalized": "ell"
+            "id": "70913864-a5d3-446a-9216-1daec0f78270",
+            "clue": "Steals; sounds like lutes",
+            "answer": "loots",
+            "normalized": "loots"
           },
           {
-            "id": "6ea3ab4f-517a-4009-bf8d-6c88053c951d",
-            "clue": "Jai Dixit's funny sidekick in Dhoom 3",
-            "answer": "ali khan",
-            "normalized": "alikhan"
+            "id": "7039d6c3-9348-4320-9f54-17e889213584",
+            "clue": "People who live in prison",
+            "answer": "inmates",
+            "normalized": "inmates"
           },
           {
-            "id": "aee4da56-7329-49f0-9b17-df7b3a8270aa",
-            "clue": "Refusal to accept the truth",
-            "answer": "denial",
-            "normalized": "denial"
+            "id": "90f5988b-722b-453d-87c3-2f0070b5e1cd",
+            "clue": "Apart from, excluding",
+            "answer": "aside",
+            "normalized": "aside"
           },
           {
-            "id": "76c60381-9c89-4bac-9631-aa2b38918ab4",
-            "clue": "A single step; sounds like stare",
-            "answer": "stair",
-            "normalized": "stair"
+            "id": "4b9ca66c-8b7b-430f-9afc-f65c74240c08",
+            "clue": "Scorch, lightly burn",
+            "answer": "singe",
+            "normalized": "singe"
           },
           {
-            "id": "04749e14-b17e-4c0c-8746-ceecd1d1a7b2",
-            "clue": "Akbar's legendary court musician from Gwalior",
-            "answer": "tansen",
-            "normalized": "tansen"
-          },
-          {
-            "id": "161915c8-7bd4-452b-bd01-5bffdd2b8cb4",
-            "clue": "Faculty heads",
-            "answer": "deans",
-            "normalized": "deans"
-          },
-          {
-            "id": "e27b13cc-40ad-4cfa-a185-8307db73ac8f",
-            "clue": "Green-brown parrot native to New Zealand forests",
-            "answer": "kea",
-            "normalized": "kea"
+            "id": "36401a76-bb5e-4e6b-bde5-0782c291b76d",
+            "clue": "Wise philosophers, for example",
+            "answer": "sages",
+            "normalized": "sages"
           }
         ],
-        "track": "PC|LenCinY2026M12D19F1V000"
+        "track": "PC|LenCinY2026M12D20F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-19",
+      "key": "2026-12-20",
       "year": 2026,
       "month": 12,
-      "day": 19,
+      "day": 20,
       "small": {
-        "puzzleId": "3bc5d50b-d4ca-489d-90cf-d14c39e6a0b6",
+        "puzzleId": "76028512-dfc9-433f-89bc-f5b9647f3bc0",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "b1ca5bd9-009f-4135-8ea0-8e658d7d841e",
-            "clue": "For toddlers, these are often measured in months",
-            "answer": "ages",
-            "normalized": "ages"
+            "id": "28271249-9cb3-4a8b-9073-f8a0d3b45127",
+            "clue": "Text message",
+            "answer": "sms",
+            "normalized": "sms"
           },
           {
-            "id": "782f4cf9-25cd-47d7-bce1-2e8c4a8822b7",
-            "clue": "The 'half' Kumbh Mela held every six years",
-            "answer": "ardh",
-            "normalized": "ardh"
+            "id": "ffd6d304-01dc-47f9-98ef-ee31f0397b27",
+            "clue": "Watery ditch around a castle",
+            "answer": "moat",
+            "normalized": "moat"
           },
           {
-            "id": "a5f828e9-c8cb-46c5-a5a4-cee4f0c7a907",
-            "clue": "Another word for a woman or lady",
-            "answer": "madam",
-            "normalized": "madam"
+            "id": "e3e7f668-3b98-4e8f-9201-00b439da78cb",
+            "clue": "Sleeping Beauty's real name",
+            "answer": "aurora",
+            "normalized": "aurora"
           },
           {
-            "id": "de8acc7c-475d-468f-a8eb-8f21e487dd9d",
-            "clue": "Jumps into a swimming pool from a board",
-            "answer": "dives",
-            "normalized": "dives"
+            "id": "0c8563f9-4dff-407f-9d61-60033aabf081",
+            "clue": "Put a file onto a server",
+            "answer": "upload",
+            "normalized": "upload"
           },
           {
-            "id": "9ce24b45-a9d4-44b0-8b55-2c3d282e7660",
-            "clue": "S. S. Rajamouli's fantasy film about a housefly",
-            "answer": "eega",
-            "normalized": "eega"
+            "id": "73eb27d5-a92a-43c5-8bf6-e4950c8e1fa7",
+            "clue": "Selects, chooses",
+            "answer": "opts",
+            "normalized": "opts"
           },
           {
-            "id": "c0ecc5aa-28b8-47d1-b957-d753455a338f",
-            "clue": "Pull a heavy object behind you",
-            "answer": "drag",
-            "normalized": "drag"
+            "id": "fe2d23a9-0a4a-496c-9af2-1d5d886bb950",
+            "clue": "Stock exchange where JSW Steel is listed",
+            "answer": "nse",
+            "normalized": "nse"
           },
           {
-            "id": "7fdd15ca-3f44-4447-9bee-dc2ef25a4912",
-            "clue": "An air-to-air missile for short",
-            "answer": "aam",
-            "normalized": "aam"
+            "id": "eb8a9e08-87f0-43d3-a49b-9dff0ec76dfc",
+            "clue": "Liquid food dish often of the chicken noodle type",
+            "answer": "soup",
+            "normalized": "soup"
           },
           {
-            "id": "69c35f33-468b-47fa-8c37-b95ebb4eaba5",
-            "clue": "Student who already has their Bachelor's degree",
-            "answer": "grad",
-            "normalized": "grad"
+            "id": "cff610be-cafd-4364-b04f-d7715f8c3b53",
+            "clue": "Actor __ Brando",
+            "answer": "marlon",
+            "normalized": "marlon"
           },
           {
-            "id": "aecf972b-a243-4642-a689-53b36a5b9aa3",
-            "clue": "Moved in a circular way like water",
-            "answer": "eddied",
-            "normalized": "eddied"
+            "id": "240bb788-c34b-4ae5-90f9-99e54bfbccf7",
+            "clue": "Bends down, crouches",
+            "answer": "stoops",
+            "normalized": "stoops"
           },
           {
-            "id": "61c038da-9210-4a5a-8163-b53194a32647",
-            "clue": "Buzzy electric razor",
-            "answer": "shaver",
-            "normalized": "shaver"
+            "id": "54bc8714-5866-4282-9504-aefcdf85bba4",
+            "clue": "Spotted short-haired Egyptian cat breed",
+            "answer": "mau",
+            "normalized": "mau"
           },
           {
-            "id": "e4b2c22c-b355-401c-bb92-5765552e0c28",
-            "clue": "Exceedingly large",
-            "answer": "mega",
-            "normalized": "mega"
+            "id": "8433ed42-570b-4ba8-b01a-03e8df5d6e68",
+            "clue": "Charge per hour or day",
+            "answer": "rate",
+            "normalized": "rate"
           },
           {
-            "id": "7e6ab66a-31c2-41e5-87d7-267c50867c94",
-            "clue": "Screen Actors Guild acronym",
-            "answer": "sag",
-            "normalized": "sag"
+            "id": "850ff8a4-b708-43b6-92df-d166fc288fa7",
+            "clue": "Contents of a newspapers' classifieds pages",
+            "answer": "ads",
+            "normalized": "ads"
           }
         ],
-        "track": "PC|LenCinY2026M12D19F0V000"
+        "track": "PC|LenCinY2026M12D20F0V000"
       },
       "mid": {
-        "puzzleId": "01db4569-1531-4712-8c60-d1f24eac3ea9",
+        "puzzleId": "f598a1ea-0252-4050-a4bb-d9858c594639",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "3619ec6d-75b2-4831-b19b-1eddc8ffd935",
-            "clue": "Honey-based alcoholic drink from olden days",
-            "answer": "mead",
-            "normalized": "mead"
+            "id": "015ac87b-1d5e-4da2-8fec-e20b7da22f36",
+            "clue": "Indonesian island known for retreats",
+            "answer": "bali",
+            "normalized": "bali"
           },
           {
-            "id": "271891c9-0370-4026-9a83-f8aab9a09113",
-            "clue": "Played for time, or a car that wouldn't start",
-            "answer": "stalled",
-            "normalized": "stalled"
+            "id": "910df817-702f-4565-b8ba-62f2da27d933",
+            "clue": "Archaic term for soon or shortly",
+            "answer": "anon",
+            "normalized": "anon"
           },
           {
-            "id": "ae6b13bf-30a6-4a1b-8806-6b5b31971d44",
-            "clue": "Limit between bronzed and pale skin",
-            "answer": "tan line",
-            "normalized": "tanline"
+            "id": "9970ea64-2597-4b45-b084-77071ad623ed",
+            "clue": "Organic matter used as a source of energy",
+            "answer": "biomass",
+            "normalized": "biomass"
           },
           {
-            "id": "2742d720-1f02-4874-b528-8e61ccbeac07",
-            "clue": "\"Et\" in French or \"y\" in Spanish",
-            "answer": "and",
-            "normalized": "and"
+            "id": "3894167c-c6f1-4181-a1ed-9a1c9ae985f7",
+            "clue": "Unable to stand upright without assistance",
+            "answer": "astasia",
+            "normalized": "astasia"
           },
           {
-            "id": "01080f5b-1992-45e8-a8a7-da2a8f839aea",
-            "clue": "South Korean car manufacturer with Sportage model",
-            "answer": "kia",
-            "normalized": "kia"
+            "id": "86329939-8970-424e-897e-991ba2d3074d",
+            "clue": "Lounging at home, away from work",
+            "answer": "resting",
+            "normalized": "resting"
           },
           {
-            "id": "4cc85cfb-8532-48a4-8845-227dd7bf0fe8",
-            "clue": "Another nobleman's tomb in Humayun's Tomb complex",
-            "answer": "isa khan",
-            "normalized": "isakhan"
+            "id": "5631878d-cd5e-47c9-be7b-c21fbb0bada8",
+            "clue": "Border, fringe",
+            "answer": "edge",
+            "normalized": "edge"
           },
           {
-            "id": "74e0afbe-2888-4f91-8818-e0cbc85987af",
-            "clue": "Legally withdraws a rule",
-            "answer": "repeals",
-            "normalized": "repeals"
+            "id": "83767d3f-0d13-42bf-9ba7-3c45e6d47c6d",
+            "clue": "Witnesses or experiences visually",
+            "answer": "sees",
+            "normalized": "sees"
           },
           {
-            "id": "f629151e-6b11-4797-9761-9931ce6608ef",
-            "clue": "Bread served with Chicken Tikka Masala",
-            "answer": "naan",
-            "normalized": "naan"
+            "id": "4ce8febb-64f4-4fba-873a-72a4ac8b1a60",
+            "clue": "Elephant married to Celeste in children's books",
+            "answer": "babar",
+            "normalized": "babar"
           },
           {
-            "id": "f81919b6-1185-487d-aaf7-3b9b76a05877",
-            "clue": "Sacred hall for Sankirtana rituals",
-            "answer": "mandapa",
-            "normalized": "mandapa"
+            "id": "343d7822-262c-4ab7-a261-68019571a0b1",
+            "clue": "Seed with a similar flavour to liquorice",
+            "answer": "anise",
+            "normalized": "anise"
           },
           {
-            "id": "9146562b-4240-4469-8d7c-ec602f19ed78",
-            "clue": "Old unit of length for textiles",
-            "answer": "ell",
-            "normalized": "ell"
+            "id": "70913864-a5d3-446a-9216-1daec0f78270",
+            "clue": "Steals; sounds like lutes",
+            "answer": "loots",
+            "normalized": "loots"
           },
           {
-            "id": "6ea3ab4f-517a-4009-bf8d-6c88053c951d",
-            "clue": "Jai Dixit's funny sidekick in Dhoom 3",
-            "answer": "ali khan",
-            "normalized": "alikhan"
+            "id": "7039d6c3-9348-4320-9f54-17e889213584",
+            "clue": "People who live in prison",
+            "answer": "inmates",
+            "normalized": "inmates"
           },
           {
-            "id": "aee4da56-7329-49f0-9b17-df7b3a8270aa",
-            "clue": "Refusal to accept the truth",
-            "answer": "denial",
-            "normalized": "denial"
+            "id": "90f5988b-722b-453d-87c3-2f0070b5e1cd",
+            "clue": "Apart from, excluding",
+            "answer": "aside",
+            "normalized": "aside"
           },
           {
-            "id": "76c60381-9c89-4bac-9631-aa2b38918ab4",
-            "clue": "A single step; sounds like stare",
-            "answer": "stair",
-            "normalized": "stair"
+            "id": "4b9ca66c-8b7b-430f-9afc-f65c74240c08",
+            "clue": "Scorch, lightly burn",
+            "answer": "singe",
+            "normalized": "singe"
           },
           {
-            "id": "04749e14-b17e-4c0c-8746-ceecd1d1a7b2",
-            "clue": "Akbar's legendary court musician from Gwalior",
-            "answer": "tansen",
-            "normalized": "tansen"
-          },
-          {
-            "id": "161915c8-7bd4-452b-bd01-5bffdd2b8cb4",
-            "clue": "Faculty heads",
-            "answer": "deans",
-            "normalized": "deans"
-          },
-          {
-            "id": "e27b13cc-40ad-4cfa-a185-8307db73ac8f",
-            "clue": "Green-brown parrot native to New Zealand forests",
-            "answer": "kea",
-            "normalized": "kea"
+            "id": "36401a76-bb5e-4e6b-bde5-0782c291b76d",
+            "clue": "Wise philosophers, for example",
+            "answer": "sages",
+            "normalized": "sages"
           }
         ],
-        "track": "PC|LenCinY2026M12D19F1V000"
+        "track": "PC|LenCinY2026M12D20F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394441,21 +394417,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "i4aBXe3qfaS8R8UFhn8BypL8ngPEk8mWgTf9dTNo1H4eSW1iBDrHYZQ5UAWCV9B1WW9iqN+bv5PoOCDMiq4T1/oOaYNXHM7ajBaWFRzt5cBQ6eIpEZDoWg1aphJM5a59nFDlkNmKirz0d9PKtZb6yHt3f8igwCcrzQqZqm6n6MSZo0hYEe7Jy5I4Z8kjnHl2WQsTjM9Ji4OmwrBxQQLLUtTd4jzt7DmoNiaNXfitSAZE9aeaXWCigprDfw68oNgWy5vRspJJoxAtfrx9e97s1KJO37ymTSWpbJJ6u0vjjI4="
+        "V9XB/WxGOkEpxq+LNCcXWbrlms62tIcwMkOJmpEL9y+NE9NU756PVDU/HaTiOmxUa7kEAa0LgsYDzEkVnuh2pt3DQCfTRCxBcuOjL3uSl3aRIZNMQEtBq9DQWiIOGXE4CPK1AMxBFr8hHaWkp7HWS5vEPSOM+yfblTN9dFhUKdVI78GdWhnCPW/BXabtZE99e0rEwFghHb4FXf+XbWgTVmFosM4wnXg/tmal3YzXxIs9E7oX7v675H6DafzFr1SrnAecS9Xk1TioY3zRTgzSU9vUXoUHgH3i7JuxFGDukKY="
       ]
     },
     "decrypted": {
-      "Id": "fa22c889-5eff-43b6-8d81-eee7276565d1",
-      "Date": "2026-12-19T00:00:00Z",
+      "Id": "cafd5d51-f794-4bcd-989a-2068d873d926",
+      "Date": "2026-12-20T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "creek",
-      "NormalizedPassword": "creek",
+      "Password": "organ",
+      "NormalizedPassword": "organ",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-19T03:45:16.6490000+05:30",
-    "hash": "487b6302ac6235ced06fc5958e442883",
+    "dtu": "2026-12-20T03:02:17.3660000+05:30",
+    "hash": "e65d1defad63262c35c82058da1c88e6",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
