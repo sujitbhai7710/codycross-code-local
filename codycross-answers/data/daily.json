@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T21:32:17.366Z",
+  "generatedAt": "2026-12-20T21:49:17.477Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 20
+    "day": 21
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 36
+        "QuantidadeDeFases": 38
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -393851,367 +393851,367 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-20",
+      "key": "2026-12-21",
       "year": 2026,
       "month": 12,
-      "day": 20,
+      "day": 21,
       "small": {
-        "puzzleId": "76028512-dfc9-433f-89bc-f5b9647f3bc0",
+        "puzzleId": "5570abce-c372-4869-bb6f-c991a903eeed",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "28271249-9cb3-4a8b-9073-f8a0d3b45127",
-            "clue": "Text message",
-            "answer": "sms",
-            "normalized": "sms"
+            "id": "536372a8-d061-45b6-8204-33f8a5534d1a",
+            "clue": "Style-sheet language often used with HTML",
+            "answer": "css",
+            "normalized": "css"
           },
           {
-            "id": "ffd6d304-01dc-47f9-98ef-ee31f0397b27",
-            "clue": "Watery ditch around a castle",
-            "answer": "moat",
-            "normalized": "moat"
+            "id": "1d2cef91-6daf-48f9-92fe-0ea34ca59fef",
+            "clue": "Group of countries that export petroleum",
+            "answer": "opec",
+            "normalized": "opec"
           },
           {
-            "id": "e3e7f668-3b98-4e8f-9201-00b439da78cb",
-            "clue": "Sleeping Beauty's real name",
-            "answer": "aurora",
-            "normalized": "aurora"
+            "id": "b0322535-d3c2-4326-81ac-35ee38f90946",
+            "clue": "The legendary stone in the plot of Afsos",
+            "answer": "paras",
+            "normalized": "paras"
           },
           {
-            "id": "0c8563f9-4dff-407f-9d61-60033aabf081",
-            "clue": "Put a file onto a server",
-            "answer": "upload",
-            "normalized": "upload"
+            "id": "dcca2e71-0aef-4c1d-a78b-dcbf8564bac1",
+            "clue": "The sacred idol for Ganesh Chaturthi",
+            "answer": "murti",
+            "normalized": "murti"
           },
           {
-            "id": "73eb27d5-a92a-43c5-8bf6-e4950c8e1fa7",
-            "clue": "Selects, chooses",
-            "answer": "opts",
-            "normalized": "opts"
+            "id": "80d086cf-9be0-49ea-b473-f4e4564659f5",
+            "clue": "A mathematical average",
+            "answer": "mean",
+            "normalized": "mean"
           },
           {
-            "id": "fe2d23a9-0a4a-496c-9af2-1d5d886bb950",
-            "clue": "Stock exchange where JSW Steel is listed",
-            "answer": "nse",
-            "normalized": "nse"
+            "id": "f9d690a2-c52e-400d-a0e3-62022100ef72",
+            "clue": "Three-letter alpha code for Seychelles",
+            "answer": "syc",
+            "normalized": "syc"
           },
           {
-            "id": "eb8a9e08-87f0-43d3-a49b-9dff0ec76dfc",
-            "clue": "Liquid food dish often of the chicken noodle type",
-            "answer": "soup",
-            "normalized": "soup"
+            "id": "e37b7f0f-efd5-4eaa-9aa0-7fd1f7b7a84c",
+            "clue": "Currency code for the Colombian peso",
+            "answer": "cop",
+            "normalized": "cop"
           },
           {
-            "id": "cff610be-cafd-4364-b04f-d7715f8c3b53",
-            "clue": "Actor __ Brando",
-            "answer": "marlon",
-            "normalized": "marlon"
+            "id": "17fcf4b4-8535-40b9-90da-9e46c8ef83a6",
+            "clue": "Unwanted junk emails",
+            "answer": "spam",
+            "normalized": "spam"
           },
           {
-            "id": "240bb788-c34b-4ae5-90f9-99e54bfbccf7",
-            "clue": "Bends down, crouches",
-            "answer": "stoops",
-            "normalized": "stoops"
+            "id": "a783f2c2-d4a7-413f-9a71-ac14ff4bd4a6",
+            "clue": "Watery component of blood plasma",
+            "answer": "serum",
+            "normalized": "serum"
           },
           {
-            "id": "54bc8714-5866-4282-9504-aefcdf85bba4",
-            "clue": "Spotted short-haired Egyptian cat breed",
-            "answer": "mau",
-            "normalized": "mau"
+            "id": "72e57ffb-87c4-4b80-a6da-31aae8f120cf",
+            "clue": "Looks after a patient's needs",
+            "answer": "cares",
+            "normalized": "cares"
           },
           {
-            "id": "8433ed42-570b-4ba8-b01a-03e8df5d6e68",
-            "clue": "Charge per hour or day",
-            "answer": "rate",
-            "normalized": "rate"
+            "id": "025fd614-164c-4568-aa24-2651cefc0343",
+            "clue": "Strong wire rope holding up a pole or mast",
+            "answer": "stay",
+            "normalized": "stay"
           },
           {
-            "id": "850ff8a4-b708-43b6-92df-d166fc288fa7",
-            "clue": "Contents of a newspapers' classifieds pages",
-            "answer": "ads",
-            "normalized": "ads"
+            "id": "9b7c8b89-ea94-4425-97a9-e10de7eb1b37",
+            "clue": "Letters after incorporated companies",
+            "answer": "inc",
+            "normalized": "inc"
           }
         ],
-        "track": "PC|LenCinY2026M12D20F0V000"
+        "track": "PC|LenCinY2026M12D21F0V000"
       },
       "mid": {
-        "puzzleId": "f598a1ea-0252-4050-a4bb-d9858c594639",
+        "puzzleId": "808a54df-e8a1-4534-a455-53e86c5abe58",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "015ac87b-1d5e-4da2-8fec-e20b7da22f36",
-            "clue": "Indonesian island known for retreats",
-            "answer": "bali",
-            "normalized": "bali"
+            "id": "ed448a63-6078-49c9-a10d-3a99fc5544a6",
+            "clue": "Chemical formula for caesium fluoride",
+            "answer": "csf",
+            "normalized": "csf"
           },
           {
-            "id": "910df817-702f-4565-b8ba-62f2da27d933",
-            "clue": "Archaic term for soon or shortly",
-            "answer": "anon",
-            "normalized": "anon"
+            "id": "7b934a60-ea6e-4d21-a793-9aa84d4e71cc",
+            "clue": "Baby of the nocturnal bird of prey",
+            "answer": "owlet",
+            "normalized": "owlet"
           },
           {
-            "id": "9970ea64-2597-4b45-b084-77071ad623ed",
-            "clue": "Organic matter used as a source of energy",
-            "answer": "biomass",
-            "normalized": "biomass"
+            "id": "8d58f2dc-2cfe-47c6-9367-8c0b053c4689",
+            "clue": "Leader of the Typewriter ghost club",
+            "answer": "sameera",
+            "normalized": "sameera"
           },
           {
-            "id": "3894167c-c6f1-4181-a1ed-9a1c9ae985f7",
-            "clue": "Unable to stand upright without assistance",
-            "answer": "astasia",
-            "normalized": "astasia"
+            "id": "f221414a-da5b-44b1-815b-001b62a028f3",
+            "clue": "Subject of the 2006 movie Last King of Scotland",
+            "answer": "idi amin",
+            "normalized": "idiamin"
           },
           {
-            "id": "86329939-8970-424e-897e-991ba2d3074d",
-            "clue": "Lounging at home, away from work",
-            "answer": "resting",
-            "normalized": "resting"
+            "id": "0d4d1f9f-ba41-4b14-8208-dda584d96736",
+            "clue": "Hiring, leasing, like for mini-break flat or villa",
+            "answer": "renting",
+            "normalized": "renting"
           },
           {
-            "id": "5631878d-cd5e-47c9-be7b-c21fbb0bada8",
-            "clue": "Border, fringe",
-            "answer": "edge",
-            "normalized": "edge"
+            "id": "f823f5b9-f241-4a45-987e-f451654f2939",
+            "clue": "John Hammond's company in Jurassic Park",
+            "answer": "ingen",
+            "normalized": "ingen"
           },
           {
-            "id": "83767d3f-0d13-42bf-9ba7-3c45e6d47c6d",
-            "clue": "Witnesses or experiences visually",
-            "answer": "sees",
-            "normalized": "sees"
+            "id": "ee0559c8-43e3-4e70-bc97-23b27b67891d",
+            "clue": "Currency code for the Sudanese pound",
+            "answer": "sdg",
+            "normalized": "sdg"
           },
           {
-            "id": "4ce8febb-64f4-4fba-873a-72a4ac8b1a60",
-            "clue": "Elephant married to Celeste in children's books",
-            "answer": "babar",
-            "normalized": "babar"
+            "id": "98a98c0c-a379-45d1-8ca1-c578328cf2ae",
+            "clue": "__ and goings, arrivals and departures",
+            "answer": "comings",
+            "normalized": "comings"
           },
           {
-            "id": "343d7822-262c-4ab7-a261-68019571a0b1",
-            "clue": "Seed with a similar flavour to liquorice",
-            "answer": "anise",
-            "normalized": "anise"
+            "id": "5813062a-fe2b-4597-8277-ff7ee3835d0a",
+            "clue": "Perspired",
+            "answer": "sweated",
+            "normalized": "sweated"
           },
           {
-            "id": "70913864-a5d3-446a-9216-1daec0f78270",
-            "clue": "Steals; sounds like lutes",
-            "answer": "loots",
-            "normalized": "loots"
+            "id": "46c619e6-eb6e-4da7-a11a-d08c7c93ea0c",
+            "clue": "Penicillin developer: Alexander __",
+            "answer": "fleming",
+            "normalized": "fleming"
           },
           {
-            "id": "7039d6c3-9348-4320-9f54-17e889213584",
-            "clue": "People who live in prison",
-            "answer": "inmates",
-            "normalized": "inmates"
+            "id": "6f737e71-ee77-4277-88f9-806571bcb9b8",
+            "clue": "__ Brockovich, 2000 film starring Julia Roberts",
+            "answer": "erin",
+            "normalized": "erin"
           },
           {
-            "id": "90f5988b-722b-453d-87c3-2f0070b5e1cd",
-            "clue": "Apart from, excluding",
-            "answer": "aside",
-            "normalized": "aside"
+            "id": "3e9bf929-86e5-404c-a22e-946b5ef5e826",
+            "clue": "A type of surgeonfish that rhymes with hang",
+            "answer": "tang",
+            "normalized": "tang"
           },
           {
-            "id": "4b9ca66c-8b7b-430f-9afc-f65c74240c08",
-            "clue": "Scorch, lightly burn",
-            "answer": "singe",
-            "normalized": "singe"
+            "id": "a7f2fe97-e135-4f9f-a3f0-fa5ee749d96e",
+            "clue": "Voice-activated assistant on the iPhone",
+            "answer": "siri",
+            "normalized": "siri"
           },
           {
-            "id": "36401a76-bb5e-4e6b-bde5-0782c291b76d",
-            "clue": "Wise philosophers, for example",
-            "answer": "sages",
-            "normalized": "sages"
+            "id": "d97a1395-bb96-48f2-9c52-8395e7076351",
+            "clue": "Temporary capital of Yemen since 2015",
+            "answer": "aden",
+            "normalized": "aden"
           }
         ],
-        "track": "PC|LenCinY2026M12D20F1V000"
+        "track": "PC|LenCinY2026M12D21F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-20",
+      "key": "2026-12-21",
       "year": 2026,
       "month": 12,
-      "day": 20,
+      "day": 21,
       "small": {
-        "puzzleId": "76028512-dfc9-433f-89bc-f5b9647f3bc0",
+        "puzzleId": "5570abce-c372-4869-bb6f-c991a903eeed",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "28271249-9cb3-4a8b-9073-f8a0d3b45127",
-            "clue": "Text message",
-            "answer": "sms",
-            "normalized": "sms"
+            "id": "536372a8-d061-45b6-8204-33f8a5534d1a",
+            "clue": "Style-sheet language often used with HTML",
+            "answer": "css",
+            "normalized": "css"
           },
           {
-            "id": "ffd6d304-01dc-47f9-98ef-ee31f0397b27",
-            "clue": "Watery ditch around a castle",
-            "answer": "moat",
-            "normalized": "moat"
+            "id": "1d2cef91-6daf-48f9-92fe-0ea34ca59fef",
+            "clue": "Group of countries that export petroleum",
+            "answer": "opec",
+            "normalized": "opec"
           },
           {
-            "id": "e3e7f668-3b98-4e8f-9201-00b439da78cb",
-            "clue": "Sleeping Beauty's real name",
-            "answer": "aurora",
-            "normalized": "aurora"
+            "id": "b0322535-d3c2-4326-81ac-35ee38f90946",
+            "clue": "The legendary stone in the plot of Afsos",
+            "answer": "paras",
+            "normalized": "paras"
           },
           {
-            "id": "0c8563f9-4dff-407f-9d61-60033aabf081",
-            "clue": "Put a file onto a server",
-            "answer": "upload",
-            "normalized": "upload"
+            "id": "dcca2e71-0aef-4c1d-a78b-dcbf8564bac1",
+            "clue": "The sacred idol for Ganesh Chaturthi",
+            "answer": "murti",
+            "normalized": "murti"
           },
           {
-            "id": "73eb27d5-a92a-43c5-8bf6-e4950c8e1fa7",
-            "clue": "Selects, chooses",
-            "answer": "opts",
-            "normalized": "opts"
+            "id": "80d086cf-9be0-49ea-b473-f4e4564659f5",
+            "clue": "A mathematical average",
+            "answer": "mean",
+            "normalized": "mean"
           },
           {
-            "id": "fe2d23a9-0a4a-496c-9af2-1d5d886bb950",
-            "clue": "Stock exchange where JSW Steel is listed",
-            "answer": "nse",
-            "normalized": "nse"
+            "id": "f9d690a2-c52e-400d-a0e3-62022100ef72",
+            "clue": "Three-letter alpha code for Seychelles",
+            "answer": "syc",
+            "normalized": "syc"
           },
           {
-            "id": "eb8a9e08-87f0-43d3-a49b-9dff0ec76dfc",
-            "clue": "Liquid food dish often of the chicken noodle type",
-            "answer": "soup",
-            "normalized": "soup"
+            "id": "e37b7f0f-efd5-4eaa-9aa0-7fd1f7b7a84c",
+            "clue": "Currency code for the Colombian peso",
+            "answer": "cop",
+            "normalized": "cop"
           },
           {
-            "id": "cff610be-cafd-4364-b04f-d7715f8c3b53",
-            "clue": "Actor __ Brando",
-            "answer": "marlon",
-            "normalized": "marlon"
+            "id": "17fcf4b4-8535-40b9-90da-9e46c8ef83a6",
+            "clue": "Unwanted junk emails",
+            "answer": "spam",
+            "normalized": "spam"
           },
           {
-            "id": "240bb788-c34b-4ae5-90f9-99e54bfbccf7",
-            "clue": "Bends down, crouches",
-            "answer": "stoops",
-            "normalized": "stoops"
+            "id": "a783f2c2-d4a7-413f-9a71-ac14ff4bd4a6",
+            "clue": "Watery component of blood plasma",
+            "answer": "serum",
+            "normalized": "serum"
           },
           {
-            "id": "54bc8714-5866-4282-9504-aefcdf85bba4",
-            "clue": "Spotted short-haired Egyptian cat breed",
-            "answer": "mau",
-            "normalized": "mau"
+            "id": "72e57ffb-87c4-4b80-a6da-31aae8f120cf",
+            "clue": "Looks after a patient's needs",
+            "answer": "cares",
+            "normalized": "cares"
           },
           {
-            "id": "8433ed42-570b-4ba8-b01a-03e8df5d6e68",
-            "clue": "Charge per hour or day",
-            "answer": "rate",
-            "normalized": "rate"
+            "id": "025fd614-164c-4568-aa24-2651cefc0343",
+            "clue": "Strong wire rope holding up a pole or mast",
+            "answer": "stay",
+            "normalized": "stay"
           },
           {
-            "id": "850ff8a4-b708-43b6-92df-d166fc288fa7",
-            "clue": "Contents of a newspapers' classifieds pages",
-            "answer": "ads",
-            "normalized": "ads"
+            "id": "9b7c8b89-ea94-4425-97a9-e10de7eb1b37",
+            "clue": "Letters after incorporated companies",
+            "answer": "inc",
+            "normalized": "inc"
           }
         ],
-        "track": "PC|LenCinY2026M12D20F0V000"
+        "track": "PC|LenCinY2026M12D21F0V000"
       },
       "mid": {
-        "puzzleId": "f598a1ea-0252-4050-a4bb-d9858c594639",
+        "puzzleId": "808a54df-e8a1-4534-a455-53e86c5abe58",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "015ac87b-1d5e-4da2-8fec-e20b7da22f36",
-            "clue": "Indonesian island known for retreats",
-            "answer": "bali",
-            "normalized": "bali"
+            "id": "ed448a63-6078-49c9-a10d-3a99fc5544a6",
+            "clue": "Chemical formula for caesium fluoride",
+            "answer": "csf",
+            "normalized": "csf"
           },
           {
-            "id": "910df817-702f-4565-b8ba-62f2da27d933",
-            "clue": "Archaic term for soon or shortly",
-            "answer": "anon",
-            "normalized": "anon"
+            "id": "7b934a60-ea6e-4d21-a793-9aa84d4e71cc",
+            "clue": "Baby of the nocturnal bird of prey",
+            "answer": "owlet",
+            "normalized": "owlet"
           },
           {
-            "id": "9970ea64-2597-4b45-b084-77071ad623ed",
-            "clue": "Organic matter used as a source of energy",
-            "answer": "biomass",
-            "normalized": "biomass"
+            "id": "8d58f2dc-2cfe-47c6-9367-8c0b053c4689",
+            "clue": "Leader of the Typewriter ghost club",
+            "answer": "sameera",
+            "normalized": "sameera"
           },
           {
-            "id": "3894167c-c6f1-4181-a1ed-9a1c9ae985f7",
-            "clue": "Unable to stand upright without assistance",
-            "answer": "astasia",
-            "normalized": "astasia"
+            "id": "f221414a-da5b-44b1-815b-001b62a028f3",
+            "clue": "Subject of the 2006 movie Last King of Scotland",
+            "answer": "idi amin",
+            "normalized": "idiamin"
           },
           {
-            "id": "86329939-8970-424e-897e-991ba2d3074d",
-            "clue": "Lounging at home, away from work",
-            "answer": "resting",
-            "normalized": "resting"
+            "id": "0d4d1f9f-ba41-4b14-8208-dda584d96736",
+            "clue": "Hiring, leasing, like for mini-break flat or villa",
+            "answer": "renting",
+            "normalized": "renting"
           },
           {
-            "id": "5631878d-cd5e-47c9-be7b-c21fbb0bada8",
-            "clue": "Border, fringe",
-            "answer": "edge",
-            "normalized": "edge"
+            "id": "f823f5b9-f241-4a45-987e-f451654f2939",
+            "clue": "John Hammond's company in Jurassic Park",
+            "answer": "ingen",
+            "normalized": "ingen"
           },
           {
-            "id": "83767d3f-0d13-42bf-9ba7-3c45e6d47c6d",
-            "clue": "Witnesses or experiences visually",
-            "answer": "sees",
-            "normalized": "sees"
+            "id": "ee0559c8-43e3-4e70-bc97-23b27b67891d",
+            "clue": "Currency code for the Sudanese pound",
+            "answer": "sdg",
+            "normalized": "sdg"
           },
           {
-            "id": "4ce8febb-64f4-4fba-873a-72a4ac8b1a60",
-            "clue": "Elephant married to Celeste in children's books",
-            "answer": "babar",
-            "normalized": "babar"
+            "id": "98a98c0c-a379-45d1-8ca1-c578328cf2ae",
+            "clue": "__ and goings, arrivals and departures",
+            "answer": "comings",
+            "normalized": "comings"
           },
           {
-            "id": "343d7822-262c-4ab7-a261-68019571a0b1",
-            "clue": "Seed with a similar flavour to liquorice",
-            "answer": "anise",
-            "normalized": "anise"
+            "id": "5813062a-fe2b-4597-8277-ff7ee3835d0a",
+            "clue": "Perspired",
+            "answer": "sweated",
+            "normalized": "sweated"
           },
           {
-            "id": "70913864-a5d3-446a-9216-1daec0f78270",
-            "clue": "Steals; sounds like lutes",
-            "answer": "loots",
-            "normalized": "loots"
+            "id": "46c619e6-eb6e-4da7-a11a-d08c7c93ea0c",
+            "clue": "Penicillin developer: Alexander __",
+            "answer": "fleming",
+            "normalized": "fleming"
           },
           {
-            "id": "7039d6c3-9348-4320-9f54-17e889213584",
-            "clue": "People who live in prison",
-            "answer": "inmates",
-            "normalized": "inmates"
+            "id": "6f737e71-ee77-4277-88f9-806571bcb9b8",
+            "clue": "__ Brockovich, 2000 film starring Julia Roberts",
+            "answer": "erin",
+            "normalized": "erin"
           },
           {
-            "id": "90f5988b-722b-453d-87c3-2f0070b5e1cd",
-            "clue": "Apart from, excluding",
-            "answer": "aside",
-            "normalized": "aside"
+            "id": "3e9bf929-86e5-404c-a22e-946b5ef5e826",
+            "clue": "A type of surgeonfish that rhymes with hang",
+            "answer": "tang",
+            "normalized": "tang"
           },
           {
-            "id": "4b9ca66c-8b7b-430f-9afc-f65c74240c08",
-            "clue": "Scorch, lightly burn",
-            "answer": "singe",
-            "normalized": "singe"
+            "id": "a7f2fe97-e135-4f9f-a3f0-fa5ee749d96e",
+            "clue": "Voice-activated assistant on the iPhone",
+            "answer": "siri",
+            "normalized": "siri"
           },
           {
-            "id": "36401a76-bb5e-4e6b-bde5-0782c291b76d",
-            "clue": "Wise philosophers, for example",
-            "answer": "sages",
-            "normalized": "sages"
+            "id": "d97a1395-bb96-48f2-9c52-8395e7076351",
+            "clue": "Temporary capital of Yemen since 2015",
+            "answer": "aden",
+            "normalized": "aden"
           }
         ],
-        "track": "PC|LenCinY2026M12D20F1V000"
+        "track": "PC|LenCinY2026M12D21F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394417,21 +394417,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "V9XB/WxGOkEpxq+LNCcXWbrlms62tIcwMkOJmpEL9y+NE9NU756PVDU/HaTiOmxUa7kEAa0LgsYDzEkVnuh2pt3DQCfTRCxBcuOjL3uSl3aRIZNMQEtBq9DQWiIOGXE4CPK1AMxBFr8hHaWkp7HWS5vEPSOM+yfblTN9dFhUKdVI78GdWhnCPW/BXabtZE99e0rEwFghHb4FXf+XbWgTVmFosM4wnXg/tmal3YzXxIs9E7oX7v675H6DafzFr1SrnAecS9Xk1TioY3zRTgzSU9vUXoUHgH3i7JuxFGDukKY="
+        "RunBfTAXhsJjkQ8EHmPoJmAMV7fO6QYW9gBWf44/yBc2LhnRr0pgoh24XhvX+kMv5P4oBR3a3KMhGBxUOfA0g6cBYHiTdbHWSiKjGtFzwNd4kfnL6/7jZlR1CiFBHM5NxoLXuo1+hcl7tzZLD9eifPep1lmiB7Whw4MkC7lbLp/YuQhidjiA5C+swVu9d6KCA6jA+ryt2c+WqV/jjidL0ScsWrqRmC+huzHfORTIrc/fIq+8YWUtk0mZo8g7qizA+W92vATv6AsbwmPeiQ82fjwfBzujkBlw2+b1m1c7iU0="
       ]
     },
     "decrypted": {
-      "Id": "cafd5d51-f794-4bcd-989a-2068d873d926",
-      "Date": "2026-12-20T00:00:00Z",
+      "Id": "61678e7a-13f4-4ac8-88d0-dbace20b40aa",
+      "Date": "2026-12-21T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "organ",
-      "NormalizedPassword": "organ",
+      "Password": "quick",
+      "NormalizedPassword": "quick",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-20T03:02:17.3660000+05:30",
-    "hash": "e65d1defad63262c35c82058da1c88e6",
+    "dtu": "2026-12-21T03:19:17.4770000+05:30",
+    "hash": "97d614c596c901632f19cdc931183969",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
