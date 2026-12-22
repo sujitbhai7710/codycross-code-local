@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T21:49:17.477Z",
+  "generatedAt": "2026-12-22T00:53:24.502Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 21
+    "day": 22
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 38
+        "QuantidadeDeFases": 42
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -151207,83 +151207,77 @@
         "month": 10,
         "day": 7,
         "small": {
-          "puzzleId": "4ca063b4-5f81-41ec-9cd7-5093ab1d9cba",
+          "puzzleId": "e01f0a0c-3c6b-4ccd-b2ac-5ddf39b3f27e",
           "fase": 0,
           "size": 1,
           "status": 1,
           "version": 0,
           "answers": [
             {
-              "id": "1e788179-55fb-4eb7-97fe-9c0bd479ca18",
-              "clue": "World's first general purpose electronic computer",
-              "answer": "eniac",
-              "normalized": "eniac"
+              "id": "74265066-2092-4fd2-9e66-313498a4faab",
+              "clue": "__ stick, transfers data to electronic devices",
+              "answer": "usb",
+              "normalized": "usb"
             },
             {
-              "id": "e93aaa21-d925-47a7-9fed-471bff6bbe48",
-              "clue": "Animated Western featuring a chameleon",
-              "answer": "rango",
-              "normalized": "rango"
+              "id": "6afcb6e3-d62d-4cfa-b139-62f8347b5fb5",
+              "clue": "Ready, willing and __, prepared to tackle a task",
+              "answer": "able",
+              "normalized": "able"
             },
             {
-              "id": "9c39e91e-753f-449d-b8e6-4a0aeee5b5b7",
-              "clue": "40 __, circus employees who haven't been away from home",
-              "answer": "milers",
-              "normalized": "milers"
+              "id": "2bb32705-dc51-4104-9f0f-eef98f14e742",
+              "clue": "Another word for a vascular murmur",
+              "answer": "bruit",
+              "normalized": "bruit"
             },
             {
-              "id": "f0131963-eb2b-4bd0-8dc2-a550858e317a",
-              "clue": "State of bliss in Hindu philosophy",
-              "answer": "ananda",
-              "normalized": "ananda"
+              "id": "7b135d28-efec-4e37-be51-5b5ddd976331",
+              "clue": "Coloured dot worn on the foreheads of Hindus",
+              "answer": "bindi",
+              "normalized": "bindi"
             },
             {
-              "id": "c7784d39-53e5-4ff3-898f-531d8613cca6",
-              "clue": "A small piece of partly burned coal or wood",
-              "answer": "cinder",
-              "normalized": "cinder"
+              "id": "84c30e96-fcfa-4f82-aca4-53ba39ba02fe",
+              "clue": "Description of breath while waiting",
+              "answer": "bated",
+              "normalized": "bated"
             },
             {
-              "id": "b697bc19-7293-414b-8e75-1943bb0e64c7",
-              "clue": "Vinayak's monstrous great-grandmother in Tumbbad",
-              "answer": "dadi",
-              "normalized": "dadi"
+              "id": "d2eb853f-f8cf-4ef5-8d80-38b3129b30e5",
+              "clue": "Utilise or employ",
+              "answer": "use",
+              "normalized": "use"
             },
             {
-              "id": "85ad1b3d-dcc2-4bae-b4c0-412b8756d542",
-              "clue": "Red-clad telekinetic ninja from Mortal Kombat",
-              "answer": "ermac",
-              "normalized": "ermac"
+              "id": "e72f4a38-cd64-4602-9026-4f9d37ace0e3",
+              "clue": "Linux distribution means “I am because of you”",
+              "answer": "ubuntu",
+              "normalized": "ubuntu"
             },
             {
-              "id": "8e662c45-cdea-4db2-8ed0-20d3fea2b773",
-              "clue": "The Yamuna Bridge connects to this area",
-              "answer": "naini",
-              "normalized": "naini"
+              "id": "8ee91b27-78d2-49bb-b700-37c03ee85542",
+              "clue": "Hair __, grippers to hold back tresses",
+              "answer": "slides",
+              "normalized": "slides"
             },
             {
-              "id": "902ce6eb-d944-4b3c-9c36-1458890400fd",
-              "clue": "The Luni River has this type of drainage",
-              "answer": "inland",
-              "normalized": "inland"
+              "id": "89b100bd-8ef0-4dc2-a758-7e18ef5a06b7",
+              "clue": "Occur, like woe",
+              "answer": "betide",
+              "normalized": "betide"
             },
             {
-              "id": "5e32948e-9452-4193-b0df-cf85f8f27d1d",
-              "clue": "Plan of discussion topics for a formal meeting",
-              "answer": "agenda",
-              "normalized": "agenda"
+              "id": "51277406-7d63-4681-922d-1dabe4c7086c",
+              "clue": "Long operatic song for a solo voice",
+              "answer": "aria",
+              "normalized": "aria"
             },
             {
-              "id": "dad0ac43-8219-4af9-a05e-56ddb3c5b8b4",
-              "clue": "Tied something with smooth rope",
-              "answer": "corded",
-              "normalized": "corded"
-            },
-            {
-              "id": "f8a04750-6cf1-4cca-bf21-f073265c79f9",
-              "clue": "Colourful garment worn in India",
-              "answer": "sari",
-              "normalized": "sari"
+              "id": "6c8a1e84-a9fd-4652-aeb5-1fe7778d8e2b",
+              "clue": "Infrastructure program of Duterte administration",
+              "answer": "bbb",
+              "normalized": "bbb"
             }
           ],
           "track": "PC|LenCinY2024M10D7F0V000"
@@ -346057,83 +346051,71 @@
         "month": 11,
         "day": 16,
         "small": {
-          "puzzleId": "48c78fc2-c810-4d4a-8122-c9fcd88efa5b",
+          "puzzleId": "5341f3f6-6ab9-4d02-988b-4927aa5988d5",
           "fase": 0,
           "size": 1,
           "status": 1,
           "version": 0,
           "answers": [
             {
-              "id": "1e788179-55fb-4eb7-97fe-9c0bd479ca18",
-              "clue": "World's first general purpose electronic computer",
-              "answer": "eniac",
-              "normalized": "eniac"
+              "id": "46811f32-e551-4241-b7ab-e5c7e097d0e1",
+              "clue": "A prefix that means against or opposed to",
+              "answer": "anti",
+              "normalized": "anti"
             },
             {
-              "id": "e93aaa21-d925-47a7-9fed-471bff6bbe48",
-              "clue": "Animated Western featuring a chameleon",
-              "answer": "rango",
-              "normalized": "rango"
+              "id": "90da591d-7550-4dbd-accb-fdc85448815c",
+              "clue": "Told untruths",
+              "answer": "lied",
+              "normalized": "lied"
             },
             {
-              "id": "9c39e91e-753f-449d-b8e6-4a0aeee5b5b7",
-              "clue": "40 __, circus employees who haven't been away from home",
-              "answer": "milers",
-              "normalized": "milers"
+              "id": "5a06808f-32c6-49a7-a7c2-54db5460df72",
+              "clue": "Heavy music style with thrash guitars",
+              "answer": "metal",
+              "normalized": "metal"
             },
             {
-              "id": "f0131963-eb2b-4bd0-8dc2-a550858e317a",
-              "clue": "State of bliss in Hindu philosophy",
-              "answer": "ananda",
-              "normalized": "ananda"
+              "id": "f0316757-7614-47e4-8cb7-f8ff2db850f4",
+              "clue": "Rapid bus system connecting Hubli and Dharwad",
+              "answer": "brts",
+              "normalized": "brts"
             },
             {
-              "id": "f08709e6-bde8-4f2c-83e3-bcf35efb3157",
-              "clue": "__ cones, volcano types made from loose material",
-              "answer": "cinder",
-              "normalized": "cinder"
+              "id": "38999376-082a-4c63-a15d-d2f5bd965de2",
+              "clue": "Painful inflammation of the eyelid gland",
+              "answer": "stye",
+              "normalized": "stye"
             },
             {
-              "id": "b697bc19-7293-414b-8e75-1943bb0e64c7",
-              "clue": "Vinayak's monstrous great-grandmother in Tumbbad",
-              "answer": "dadi",
-              "normalized": "dadi"
+              "id": "d6a7db1b-d939-44de-9d55-360df0809386",
+              "clue": "Movie reviews might have this warning for spoilers",
+              "answer": "alert",
+              "normalized": "alert"
             },
             {
-              "id": "85ad1b3d-dcc2-4bae-b4c0-412b8756d542",
-              "clue": "Red-clad telekinetic ninja from Mortal Kombat",
-              "answer": "ermac",
-              "normalized": "ermac"
+              "id": "a4ed6f6a-60d0-4bfa-89cb-71ef48a2b703",
+              "clue": "Let's get down to the __-gritty",
+              "answer": "nitty",
+              "normalized": "nitty"
             },
             {
-              "id": "8e662c45-cdea-4db2-8ed0-20d3fea2b773",
-              "clue": "The Yamuna Bridge connects to this area",
-              "answer": "naini",
-              "normalized": "naini"
+              "id": "b34c1490-0ee9-4276-a36e-632533601bc0",
+              "clue": "Poke fun at or mock someone",
+              "answer": "tease",
+              "normalized": "tease"
             },
             {
-              "id": "4cd457b3-20bc-4881-8b82-bfdf9f538698",
-              "clue": "Not out at sea and away from the coast",
-              "answer": "inland",
-              "normalized": "inland"
+              "id": "d9c2c22e-201e-4199-b380-b923d179aa36",
+              "clue": "Abbreviation for International Date Line",
+              "answer": "idl",
+              "normalized": "idl"
             },
             {
-              "id": "59c7d284-7fb5-4e6e-ab0a-ec57f257b2a4",
-              "clue": "A list of items to be discussed at a meeting",
-              "answer": "agenda",
-              "normalized": "agenda"
-            },
-            {
-              "id": "dad0ac43-8219-4af9-a05e-56ddb3c5b8b4",
-              "clue": "Tied something with smooth rope",
-              "answer": "corded",
-              "normalized": "corded"
-            },
-            {
-              "id": "33a5c120-ab69-47d8-9cd7-364669a44ced",
-              "clue": "Indian women's garment",
-              "answer": "sari",
-              "normalized": "sari"
+              "id": "950cad48-10de-4652-ac0d-888e3e9ddf43",
+              "clue": "Megabits per second, in short",
+              "answer": "mbs",
+              "normalized": "mbs"
             }
           ],
           "track": "PC|LenCinY2021M11D16F0V000"
@@ -393851,367 +393833,355 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-21",
+      "key": "2026-12-22",
       "year": 2026,
       "month": 12,
-      "day": 21,
+      "day": 22,
       "small": {
-        "puzzleId": "5570abce-c372-4869-bb6f-c991a903eeed",
+        "puzzleId": "5c969e02-dbaa-469a-afb4-baa27ba9389e",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "536372a8-d061-45b6-8204-33f8a5534d1a",
-            "clue": "Style-sheet language often used with HTML",
-            "answer": "css",
-            "normalized": "css"
+            "id": "14335494-2f89-4ab2-81cd-2143da06f25e",
+            "clue": "First balls that need to be potted in snooker",
+            "answer": "reds",
+            "normalized": "reds"
           },
           {
-            "id": "1d2cef91-6daf-48f9-92fe-0ea34ca59fef",
-            "clue": "Group of countries that export petroleum",
-            "answer": "opec",
-            "normalized": "opec"
+            "id": "40ec082d-ec74-4289-bfba-868ff5286066",
+            "clue": "Assist a criminal",
+            "answer": "abet",
+            "normalized": "abet"
           },
           {
-            "id": "b0322535-d3c2-4326-81ac-35ee38f90946",
-            "clue": "The legendary stone in the plot of Afsos",
-            "answer": "paras",
-            "normalized": "paras"
+            "id": "b00ecde8-cee1-4d23-be2d-8e8a3266e838",
+            "clue": "Virologist Salk who developed a polio vaccine",
+            "answer": "jonas",
+            "normalized": "jonas"
           },
           {
-            "id": "dcca2e71-0aef-4c1d-a78b-dcbf8564bac1",
-            "clue": "The sacred idol for Ganesh Chaturthi",
-            "answer": "murti",
-            "normalized": "murti"
+            "id": "f82e8626-373f-4e0a-b776-737ff4f20cba",
+            "clue": "Distribute evenly; share and share __",
+            "answer": "alike",
+            "normalized": "alike"
           },
           {
-            "id": "80d086cf-9be0-49ea-b473-f4e4564659f5",
-            "clue": "A mathematical average",
-            "answer": "mean",
-            "normalized": "mean"
+            "id": "9e90ebc5-3ae0-4f53-99b7-2b2e22db8d62",
+            "clue": "Group of female animals sharing one mate",
+            "answer": "harem",
+            "normalized": "harem"
           },
           {
-            "id": "f9d690a2-c52e-400d-a0e3-62022100ef72",
-            "clue": "Three-letter alpha code for Seychelles",
-            "answer": "syc",
-            "normalized": "syc"
+            "id": "61a5d6f1-420b-49a4-a629-81668d4de358",
+            "clue": "Format of Rohit Sharma's three double centuries",
+            "answer": "odi",
+            "normalized": "odi"
           },
           {
-            "id": "e37b7f0f-efd5-4eaa-9aa0-7fd1f7b7a84c",
-            "clue": "Currency code for the Colombian peso",
-            "answer": "cop",
-            "normalized": "cop"
+            "id": "419842c4-2a34-46d5-9484-f3cedeedee60",
+            "clue": "Jasmine's pet tiger in Disney's Aladdin animation",
+            "answer": "rajah",
+            "normalized": "rajah"
           },
           {
-            "id": "17fcf4b4-8535-40b9-90da-9e46c8ef83a6",
-            "clue": "Unwanted junk emails",
-            "answer": "spam",
-            "normalized": "spam"
+            "id": "58dc3fa0-ad59-497a-b63d-45863cba79d1",
+            "clue": "Deadly virus first identified in Africa in 1976",
+            "answer": "ebola",
+            "normalized": "ebola"
           },
           {
-            "id": "a783f2c2-d4a7-413f-9a71-ac14ff4bd4a6",
-            "clue": "Watery component of blood plasma",
-            "answer": "serum",
-            "normalized": "serum"
+            "id": "081be485-51b5-437a-b5a7-f1ed75943da2",
+            "clue": "Robert, star of Raging Bull and Midnight Run",
+            "answer": "de niro",
+            "normalized": "deniro"
           },
           {
-            "id": "72e57ffb-87c4-4b80-a6da-31aae8f120cf",
-            "clue": "Looks after a patient's needs",
-            "answer": "cares",
-            "normalized": "cares"
+            "id": "1831d545-6187-4124-9a47-d9c22998619d",
+            "clue": "Wagered, as in a gambling game",
+            "answer": "staked",
+            "normalized": "staked"
           },
           {
-            "id": "025fd614-164c-4568-aa24-2651cefc0343",
-            "clue": "Strong wire rope holding up a pole or mast",
-            "answer": "stay",
-            "normalized": "stay"
-          },
-          {
-            "id": "9b7c8b89-ea94-4425-97a9-e10de7eb1b37",
-            "clue": "Letters after incorporated companies",
-            "answer": "inc",
-            "normalized": "inc"
+            "id": "23eb9484-9698-4bd0-8c85-38e58fc108d9",
+            "clue": "One leg of a competition before the final",
+            "answer": "semi",
+            "normalized": "semi"
           }
         ],
-        "track": "PC|LenCinY2026M12D21F0V000"
+        "track": "PC|LenCinY2026M12D22F0V000"
       },
       "mid": {
-        "puzzleId": "808a54df-e8a1-4534-a455-53e86c5abe58",
+        "puzzleId": "237683aa-93d4-40ae-a48d-27eb172020bc",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "ed448a63-6078-49c9-a10d-3a99fc5544a6",
-            "clue": "Chemical formula for caesium fluoride",
-            "answer": "csf",
-            "normalized": "csf"
+            "id": "b4597743-3324-41c4-9850-5737ba6dbe3b",
+            "clue": "Volcano in central Honshu, Japan",
+            "answer": "asama",
+            "normalized": "asama"
           },
           {
-            "id": "7b934a60-ea6e-4d21-a793-9aa84d4e71cc",
-            "clue": "Baby of the nocturnal bird of prey",
-            "answer": "owlet",
-            "normalized": "owlet"
+            "id": "549585dc-f764-453f-a05a-670e0512c84b",
+            "clue": "Having a sharp unpleasant taste or smell",
+            "answer": "acrid",
+            "normalized": "acrid"
           },
           {
-            "id": "8d58f2dc-2cfe-47c6-9367-8c0b053c4689",
-            "clue": "Leader of the Typewriter ghost club",
-            "answer": "sameera",
-            "normalized": "sameera"
+            "id": "01c243a3-6dfa-4df0-b934-933acaabaa3b",
+            "clue": "Hakuna Matata is this for Timon and Pumbaa",
+            "answer": "motto",
+            "normalized": "motto"
           },
           {
-            "id": "f221414a-da5b-44b1-815b-001b62a028f3",
-            "clue": "Subject of the 2006 movie Last King of Scotland",
-            "answer": "idi amin",
-            "normalized": "idiamin"
+            "id": "d356a4c6-5ab2-49cc-9148-0e5a90b1fc94",
+            "clue": "Book with Adam, Eve, and Jesus",
+            "answer": "bible",
+            "normalized": "bible"
           },
           {
-            "id": "0d4d1f9f-ba41-4b14-8208-dda584d96736",
-            "clue": "Hiring, leasing, like for mini-break flat or villa",
-            "answer": "renting",
-            "normalized": "renting"
+            "id": "57f41cc7-4a11-4c2e-a706-d92c1ecd8ec9",
+            "clue": "Contradict, misrepresent",
+            "answer": "belie",
+            "normalized": "belie"
           },
           {
-            "id": "f823f5b9-f241-4a45-987e-f451654f2939",
-            "clue": "John Hammond's company in Jurassic Park",
-            "answer": "ingen",
-            "normalized": "ingen"
+            "id": "83fbb966-e2b0-42a9-9136-8ef034fc6caf",
+            "clue": "Horses' neck hair",
+            "answer": "manes",
+            "normalized": "manes"
           },
           {
-            "id": "ee0559c8-43e3-4e70-bc97-23b27b67891d",
-            "clue": "Currency code for the Sudanese pound",
-            "answer": "sdg",
-            "normalized": "sdg"
+            "id": "6e54ad76-0497-49e4-ada5-265074a2bc4f",
+            "clue": "Squeeze juice from apples",
+            "answer": "press",
+            "normalized": "press"
           },
           {
-            "id": "98a98c0c-a379-45d1-8ca1-c578328cf2ae",
-            "clue": "__ and goings, arrivals and departures",
-            "answer": "comings",
-            "normalized": "comings"
+            "id": "d2de4154-f6cc-470d-8f82-377c9bad8cb1",
+            "clue": "The author who created Winnie the Pooh",
+            "answer": "aa milne",
+            "normalized": "aamilne"
           },
           {
-            "id": "5813062a-fe2b-4597-8277-ff7ee3835d0a",
-            "clue": "Perspired",
-            "answer": "sweated",
-            "normalized": "sweated"
+            "id": "b57596e1-ce08-4213-a8d6-cfb180a625d9",
+            "clue": "Gelatinous things used in kombucha production",
+            "answer": "scobies",
+            "normalized": "scobies"
           },
           {
-            "id": "46c619e6-eb6e-4da7-a11a-d08c7c93ea0c",
-            "clue": "Penicillin developer: Alexander __",
-            "answer": "fleming",
-            "normalized": "fleming"
+            "id": "04f43e08-b6a5-424a-a41e-e4aa015e3534",
+            "clue": "Guileless; uncreative",
+            "answer": "artless",
+            "normalized": "artless"
           },
           {
-            "id": "6f737e71-ee77-4277-88f9-806571bcb9b8",
-            "clue": "__ Brockovich, 2000 film starring Julia Roberts",
-            "answer": "erin",
-            "normalized": "erin"
+            "id": "1900f7d3-364c-4654-ae18-adc8f6a5a00f",
+            "clue": "Tiny parasite that lives on dust particles",
+            "answer": "mite",
+            "normalized": "mite"
           },
           {
-            "id": "3e9bf929-86e5-404c-a22e-946b5ef5e826",
-            "clue": "A type of surgeonfish that rhymes with hang",
-            "answer": "tang",
-            "normalized": "tang"
+            "id": "eadfa1a9-064a-47cb-b1c2-17bf673b628f",
+            "clue": "Without further __ is to end a delay",
+            "answer": "ado",
+            "normalized": "ado"
           },
           {
-            "id": "a7f2fe97-e135-4f9f-a3f0-fa5ee749d96e",
-            "clue": "Voice-activated assistant on the iPhone",
-            "answer": "siri",
-            "normalized": "siri"
+            "id": "e2f59841-921c-43d1-8a98-2d4509b38ba1",
+            "clue": "Put up with someone or something",
+            "answer": "bear",
+            "normalized": "bear"
           },
           {
-            "id": "d97a1395-bb96-48f2-9c52-8395e7076351",
-            "clue": "Temporary capital of Yemen since 2015",
-            "answer": "aden",
-            "normalized": "aden"
+            "id": "65395ac4-1c6c-4ad4-aaf9-5e44cd5d38d2",
+            "clue": "Aka a bitmap file",
+            "answer": "bmp",
+            "normalized": "bmp"
           }
         ],
-        "track": "PC|LenCinY2026M12D21F1V000"
+        "track": "PC|LenCinY2026M12D22F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-21",
+      "key": "2026-12-22",
       "year": 2026,
       "month": 12,
-      "day": 21,
+      "day": 22,
       "small": {
-        "puzzleId": "5570abce-c372-4869-bb6f-c991a903eeed",
+        "puzzleId": "5c969e02-dbaa-469a-afb4-baa27ba9389e",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "536372a8-d061-45b6-8204-33f8a5534d1a",
-            "clue": "Style-sheet language often used with HTML",
-            "answer": "css",
-            "normalized": "css"
+            "id": "14335494-2f89-4ab2-81cd-2143da06f25e",
+            "clue": "First balls that need to be potted in snooker",
+            "answer": "reds",
+            "normalized": "reds"
           },
           {
-            "id": "1d2cef91-6daf-48f9-92fe-0ea34ca59fef",
-            "clue": "Group of countries that export petroleum",
-            "answer": "opec",
-            "normalized": "opec"
+            "id": "40ec082d-ec74-4289-bfba-868ff5286066",
+            "clue": "Assist a criminal",
+            "answer": "abet",
+            "normalized": "abet"
           },
           {
-            "id": "b0322535-d3c2-4326-81ac-35ee38f90946",
-            "clue": "The legendary stone in the plot of Afsos",
-            "answer": "paras",
-            "normalized": "paras"
+            "id": "b00ecde8-cee1-4d23-be2d-8e8a3266e838",
+            "clue": "Virologist Salk who developed a polio vaccine",
+            "answer": "jonas",
+            "normalized": "jonas"
           },
           {
-            "id": "dcca2e71-0aef-4c1d-a78b-dcbf8564bac1",
-            "clue": "The sacred idol for Ganesh Chaturthi",
-            "answer": "murti",
-            "normalized": "murti"
+            "id": "f82e8626-373f-4e0a-b776-737ff4f20cba",
+            "clue": "Distribute evenly; share and share __",
+            "answer": "alike",
+            "normalized": "alike"
           },
           {
-            "id": "80d086cf-9be0-49ea-b473-f4e4564659f5",
-            "clue": "A mathematical average",
-            "answer": "mean",
-            "normalized": "mean"
+            "id": "9e90ebc5-3ae0-4f53-99b7-2b2e22db8d62",
+            "clue": "Group of female animals sharing one mate",
+            "answer": "harem",
+            "normalized": "harem"
           },
           {
-            "id": "f9d690a2-c52e-400d-a0e3-62022100ef72",
-            "clue": "Three-letter alpha code for Seychelles",
-            "answer": "syc",
-            "normalized": "syc"
+            "id": "61a5d6f1-420b-49a4-a629-81668d4de358",
+            "clue": "Format of Rohit Sharma's three double centuries",
+            "answer": "odi",
+            "normalized": "odi"
           },
           {
-            "id": "e37b7f0f-efd5-4eaa-9aa0-7fd1f7b7a84c",
-            "clue": "Currency code for the Colombian peso",
-            "answer": "cop",
-            "normalized": "cop"
+            "id": "419842c4-2a34-46d5-9484-f3cedeedee60",
+            "clue": "Jasmine's pet tiger in Disney's Aladdin animation",
+            "answer": "rajah",
+            "normalized": "rajah"
           },
           {
-            "id": "17fcf4b4-8535-40b9-90da-9e46c8ef83a6",
-            "clue": "Unwanted junk emails",
-            "answer": "spam",
-            "normalized": "spam"
+            "id": "58dc3fa0-ad59-497a-b63d-45863cba79d1",
+            "clue": "Deadly virus first identified in Africa in 1976",
+            "answer": "ebola",
+            "normalized": "ebola"
           },
           {
-            "id": "a783f2c2-d4a7-413f-9a71-ac14ff4bd4a6",
-            "clue": "Watery component of blood plasma",
-            "answer": "serum",
-            "normalized": "serum"
+            "id": "081be485-51b5-437a-b5a7-f1ed75943da2",
+            "clue": "Robert, star of Raging Bull and Midnight Run",
+            "answer": "de niro",
+            "normalized": "deniro"
           },
           {
-            "id": "72e57ffb-87c4-4b80-a6da-31aae8f120cf",
-            "clue": "Looks after a patient's needs",
-            "answer": "cares",
-            "normalized": "cares"
+            "id": "1831d545-6187-4124-9a47-d9c22998619d",
+            "clue": "Wagered, as in a gambling game",
+            "answer": "staked",
+            "normalized": "staked"
           },
           {
-            "id": "025fd614-164c-4568-aa24-2651cefc0343",
-            "clue": "Strong wire rope holding up a pole or mast",
-            "answer": "stay",
-            "normalized": "stay"
-          },
-          {
-            "id": "9b7c8b89-ea94-4425-97a9-e10de7eb1b37",
-            "clue": "Letters after incorporated companies",
-            "answer": "inc",
-            "normalized": "inc"
+            "id": "23eb9484-9698-4bd0-8c85-38e58fc108d9",
+            "clue": "One leg of a competition before the final",
+            "answer": "semi",
+            "normalized": "semi"
           }
         ],
-        "track": "PC|LenCinY2026M12D21F0V000"
+        "track": "PC|LenCinY2026M12D22F0V000"
       },
       "mid": {
-        "puzzleId": "808a54df-e8a1-4534-a455-53e86c5abe58",
+        "puzzleId": "237683aa-93d4-40ae-a48d-27eb172020bc",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "ed448a63-6078-49c9-a10d-3a99fc5544a6",
-            "clue": "Chemical formula for caesium fluoride",
-            "answer": "csf",
-            "normalized": "csf"
+            "id": "b4597743-3324-41c4-9850-5737ba6dbe3b",
+            "clue": "Volcano in central Honshu, Japan",
+            "answer": "asama",
+            "normalized": "asama"
           },
           {
-            "id": "7b934a60-ea6e-4d21-a793-9aa84d4e71cc",
-            "clue": "Baby of the nocturnal bird of prey",
-            "answer": "owlet",
-            "normalized": "owlet"
+            "id": "549585dc-f764-453f-a05a-670e0512c84b",
+            "clue": "Having a sharp unpleasant taste or smell",
+            "answer": "acrid",
+            "normalized": "acrid"
           },
           {
-            "id": "8d58f2dc-2cfe-47c6-9367-8c0b053c4689",
-            "clue": "Leader of the Typewriter ghost club",
-            "answer": "sameera",
-            "normalized": "sameera"
+            "id": "01c243a3-6dfa-4df0-b934-933acaabaa3b",
+            "clue": "Hakuna Matata is this for Timon and Pumbaa",
+            "answer": "motto",
+            "normalized": "motto"
           },
           {
-            "id": "f221414a-da5b-44b1-815b-001b62a028f3",
-            "clue": "Subject of the 2006 movie Last King of Scotland",
-            "answer": "idi amin",
-            "normalized": "idiamin"
+            "id": "d356a4c6-5ab2-49cc-9148-0e5a90b1fc94",
+            "clue": "Book with Adam, Eve, and Jesus",
+            "answer": "bible",
+            "normalized": "bible"
           },
           {
-            "id": "0d4d1f9f-ba41-4b14-8208-dda584d96736",
-            "clue": "Hiring, leasing, like for mini-break flat or villa",
-            "answer": "renting",
-            "normalized": "renting"
+            "id": "57f41cc7-4a11-4c2e-a706-d92c1ecd8ec9",
+            "clue": "Contradict, misrepresent",
+            "answer": "belie",
+            "normalized": "belie"
           },
           {
-            "id": "f823f5b9-f241-4a45-987e-f451654f2939",
-            "clue": "John Hammond's company in Jurassic Park",
-            "answer": "ingen",
-            "normalized": "ingen"
+            "id": "83fbb966-e2b0-42a9-9136-8ef034fc6caf",
+            "clue": "Horses' neck hair",
+            "answer": "manes",
+            "normalized": "manes"
           },
           {
-            "id": "ee0559c8-43e3-4e70-bc97-23b27b67891d",
-            "clue": "Currency code for the Sudanese pound",
-            "answer": "sdg",
-            "normalized": "sdg"
+            "id": "6e54ad76-0497-49e4-ada5-265074a2bc4f",
+            "clue": "Squeeze juice from apples",
+            "answer": "press",
+            "normalized": "press"
           },
           {
-            "id": "98a98c0c-a379-45d1-8ca1-c578328cf2ae",
-            "clue": "__ and goings, arrivals and departures",
-            "answer": "comings",
-            "normalized": "comings"
+            "id": "d2de4154-f6cc-470d-8f82-377c9bad8cb1",
+            "clue": "The author who created Winnie the Pooh",
+            "answer": "aa milne",
+            "normalized": "aamilne"
           },
           {
-            "id": "5813062a-fe2b-4597-8277-ff7ee3835d0a",
-            "clue": "Perspired",
-            "answer": "sweated",
-            "normalized": "sweated"
+            "id": "b57596e1-ce08-4213-a8d6-cfb180a625d9",
+            "clue": "Gelatinous things used in kombucha production",
+            "answer": "scobies",
+            "normalized": "scobies"
           },
           {
-            "id": "46c619e6-eb6e-4da7-a11a-d08c7c93ea0c",
-            "clue": "Penicillin developer: Alexander __",
-            "answer": "fleming",
-            "normalized": "fleming"
+            "id": "04f43e08-b6a5-424a-a41e-e4aa015e3534",
+            "clue": "Guileless; uncreative",
+            "answer": "artless",
+            "normalized": "artless"
           },
           {
-            "id": "6f737e71-ee77-4277-88f9-806571bcb9b8",
-            "clue": "__ Brockovich, 2000 film starring Julia Roberts",
-            "answer": "erin",
-            "normalized": "erin"
+            "id": "1900f7d3-364c-4654-ae18-adc8f6a5a00f",
+            "clue": "Tiny parasite that lives on dust particles",
+            "answer": "mite",
+            "normalized": "mite"
           },
           {
-            "id": "3e9bf929-86e5-404c-a22e-946b5ef5e826",
-            "clue": "A type of surgeonfish that rhymes with hang",
-            "answer": "tang",
-            "normalized": "tang"
+            "id": "eadfa1a9-064a-47cb-b1c2-17bf673b628f",
+            "clue": "Without further __ is to end a delay",
+            "answer": "ado",
+            "normalized": "ado"
           },
           {
-            "id": "a7f2fe97-e135-4f9f-a3f0-fa5ee749d96e",
-            "clue": "Voice-activated assistant on the iPhone",
-            "answer": "siri",
-            "normalized": "siri"
+            "id": "e2f59841-921c-43d1-8a98-2d4509b38ba1",
+            "clue": "Put up with someone or something",
+            "answer": "bear",
+            "normalized": "bear"
           },
           {
-            "id": "d97a1395-bb96-48f2-9c52-8395e7076351",
-            "clue": "Temporary capital of Yemen since 2015",
-            "answer": "aden",
-            "normalized": "aden"
+            "id": "65395ac4-1c6c-4ad4-aaf9-5e44cd5d38d2",
+            "clue": "Aka a bitmap file",
+            "answer": "bmp",
+            "normalized": "bmp"
           }
         ],
-        "track": "PC|LenCinY2026M12D21F1V000"
+        "track": "PC|LenCinY2026M12D22F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394417,21 +394387,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "RunBfTAXhsJjkQ8EHmPoJmAMV7fO6QYW9gBWf44/yBc2LhnRr0pgoh24XhvX+kMv5P4oBR3a3KMhGBxUOfA0g6cBYHiTdbHWSiKjGtFzwNd4kfnL6/7jZlR1CiFBHM5NxoLXuo1+hcl7tzZLD9eifPep1lmiB7Whw4MkC7lbLp/YuQhidjiA5C+swVu9d6KCA6jA+ryt2c+WqV/jjidL0ScsWrqRmC+huzHfORTIrc/fIq+8YWUtk0mZo8g7qizA+W92vATv6AsbwmPeiQ82fjwfBzujkBlw2+b1m1c7iU0="
+        "gaaHx0qSxiTdmix6E5TEc+xmVe3SbntRlFmlkju4Oo+OK8lsQ6wtEei1RijcVY4cjHUz3L9SiLQx3u6VGHWdh6jGkmsu6k4SU+e51lhYY8mRXYxHGeVz94k6hk8mJXlGVF5c1Gg+X9mao2pF8rhB+HaxdRp+drj5ldsCRdDFGoRj81CpImTarCvrpqEIOrK4ZKU0LblLN7e6fNDo7IaGK5ZetF50qmL6Pa1ndOL0Y8ml9FjWe3KHNqY552KmmAsvSv2eBdqaNN5zJ64e0/lVo0igSBuyd6VkpoVN+p48eAI="
       ]
     },
     "decrypted": {
-      "Id": "61678e7a-13f4-4ac8-88d0-dbace20b40aa",
-      "Date": "2026-12-21T00:00:00Z",
+      "Id": "e01802d9-4c72-4ce2-9645-20824b0e8639",
+      "Date": "2026-12-22T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "quick",
-      "NormalizedPassword": "quick",
+      "Password": "urban",
+      "NormalizedPassword": "urban",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-21T03:19:17.4770000+05:30",
-    "hash": "97d614c596c901632f19cdc931183969",
+    "dtu": "2026-12-22T06:23:24.5020000+05:30",
+    "hash": "b8df6bed88ebc4e733f177bdd3f25fca",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
