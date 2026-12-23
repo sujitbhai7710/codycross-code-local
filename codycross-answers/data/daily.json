@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T23:24:26.453Z",
+  "generatedAt": "2026-12-23T23:20:26.046Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 23
+    "day": 24
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 42
+        "QuantidadeDeFases": 44
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -151214,76 +151214,70 @@
           "version": 0,
           "answers": [
             {
-              "id": "1e788179-55fb-4eb7-97fe-9c0bd479ca18",
-              "clue": "World's first general purpose electronic computer",
-              "answer": "eniac",
-              "normalized": "eniac"
+              "id": "74265066-2092-4fd2-9e66-313498a4faab",
+              "clue": "__ stick, transfers data to electronic devices",
+              "answer": "usb",
+              "normalized": "usb"
             },
             {
-              "id": "e93aaa21-d925-47a7-9fed-471bff6bbe48",
-              "clue": "Animated Western featuring a chameleon",
-              "answer": "rango",
-              "normalized": "rango"
+              "id": "6afcb6e3-d62d-4cfa-b139-62f8347b5fb5",
+              "clue": "Ready, willing and __, prepared to tackle a task",
+              "answer": "able",
+              "normalized": "able"
             },
             {
-              "id": "9c39e91e-753f-449d-b8e6-4a0aeee5b5b7",
-              "clue": "40 __, circus employees who haven't been away from home",
-              "answer": "milers",
-              "normalized": "milers"
+              "id": "2bb32705-dc51-4104-9f0f-eef98f14e742",
+              "clue": "Another word for a vascular murmur",
+              "answer": "bruit",
+              "normalized": "bruit"
             },
             {
-              "id": "f0131963-eb2b-4bd0-8dc2-a550858e317a",
-              "clue": "State of bliss in Hindu philosophy",
-              "answer": "ananda",
-              "normalized": "ananda"
+              "id": "7b135d28-efec-4e37-be51-5b5ddd976331",
+              "clue": "Coloured dot worn on the foreheads of Hindus",
+              "answer": "bindi",
+              "normalized": "bindi"
             },
             {
-              "id": "c7784d39-53e5-4ff3-898f-531d8613cca6",
-              "clue": "A small piece of partly burned coal or wood",
-              "answer": "cinder",
-              "normalized": "cinder"
+              "id": "84c30e96-fcfa-4f82-aca4-53ba39ba02fe",
+              "clue": "Description of breath while waiting",
+              "answer": "bated",
+              "normalized": "bated"
             },
             {
-              "id": "b697bc19-7293-414b-8e75-1943bb0e64c7",
-              "clue": "Vinayak's monstrous great-grandmother in Tumbbad",
-              "answer": "dadi",
-              "normalized": "dadi"
+              "id": "d2eb853f-f8cf-4ef5-8d80-38b3129b30e5",
+              "clue": "Utilise or employ",
+              "answer": "use",
+              "normalized": "use"
             },
             {
-              "id": "85ad1b3d-dcc2-4bae-b4c0-412b8756d542",
-              "clue": "Red-clad telekinetic ninja from Mortal Kombat",
-              "answer": "ermac",
-              "normalized": "ermac"
+              "id": "e72f4a38-cd64-4602-9026-4f9d37ace0e3",
+              "clue": "Linux distribution means “I am because of you”",
+              "answer": "ubuntu",
+              "normalized": "ubuntu"
             },
             {
-              "id": "8e662c45-cdea-4db2-8ed0-20d3fea2b773",
-              "clue": "The Yamuna Bridge connects to this area",
-              "answer": "naini",
-              "normalized": "naini"
+              "id": "8ee91b27-78d2-49bb-b700-37c03ee85542",
+              "clue": "Hair __, grippers to hold back tresses",
+              "answer": "slides",
+              "normalized": "slides"
             },
             {
-              "id": "902ce6eb-d944-4b3c-9c36-1458890400fd",
-              "clue": "The Luni River has this type of drainage",
-              "answer": "inland",
-              "normalized": "inland"
+              "id": "89b100bd-8ef0-4dc2-a758-7e18ef5a06b7",
+              "clue": "Occur, like woe",
+              "answer": "betide",
+              "normalized": "betide"
             },
             {
-              "id": "5e32948e-9452-4193-b0df-cf85f8f27d1d",
-              "clue": "Plan of discussion topics for a formal meeting",
-              "answer": "agenda",
-              "normalized": "agenda"
+              "id": "51277406-7d63-4681-922d-1dabe4c7086c",
+              "clue": "Long operatic song for a solo voice",
+              "answer": "aria",
+              "normalized": "aria"
             },
             {
-              "id": "dad0ac43-8219-4af9-a05e-56ddb3c5b8b4",
-              "clue": "Tied something with smooth rope",
-              "answer": "corded",
-              "normalized": "corded"
-            },
-            {
-              "id": "f8a04750-6cf1-4cca-bf21-f073265c79f9",
-              "clue": "Colourful garment worn in India",
-              "answer": "sari",
-              "normalized": "sari"
+              "id": "6c8a1e84-a9fd-4652-aeb5-1fe7778d8e2b",
+              "clue": "Infrastructure program of Duterte administration",
+              "answer": "bbb",
+              "normalized": "bbb"
             }
           ],
           "track": "PC|LenCinY2024M10D7F0V000"
@@ -266635,7 +266629,7 @@
             },
             {
               "id": "0a1bee62-93e6-4c87-a805-92d9b907d8d4",
-              "clue": "Paddle for rowing a boat or canoe",
+              "clue": "Mounted paddle for rowing a boat",
               "answer": "oar",
               "normalized": "oar"
             },
@@ -319251,7 +319245,7 @@
             },
             {
               "id": "0a1bee62-93e6-4c87-a805-92d9b907d8d4",
-              "clue": "Paddle for rowing a boat or canoe",
+              "clue": "Mounted paddle for rowing a boat",
               "answer": "oar",
               "normalized": "oar"
             },
@@ -393839,379 +393833,367 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-23",
+      "key": "2026-12-24",
       "year": 2026,
       "month": 12,
-      "day": 23,
+      "day": 24,
       "small": {
-        "puzzleId": "53058a2c-58fa-4a28-88cf-d63b179229a7",
+        "puzzleId": "4b332bda-a979-4082-b31a-364efc54470e",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "ebe16a14-0c8b-497f-a003-757cb7673874",
-            "clue": "Leading public broadcast service in the US",
-            "answer": "pbs",
-            "normalized": "pbs"
+            "id": "8f03acba-5578-4f72-9d3d-2219c8a8153c",
+            "clue": "Shipping term meaning \"delivered at place\"",
+            "answer": "dap",
+            "normalized": "dap"
           },
           {
-            "id": "e308517e-1b8d-42ee-961f-e182c3784fb1",
-            "clue": "To be very unwilling to do something",
-            "answer": "loath",
-            "normalized": "loath"
+            "id": "46b6ef0e-5e54-466c-9aef-9a6d58011f12",
+            "clue": "All-purpose flour for the Pathishapta batter",
+            "answer": "maida",
+            "normalized": "maida"
           },
           {
-            "id": "5a64b9fe-0733-44df-b261-7e05dd8429dd",
-            "clue": "Arjuna's spiritual father, the king of gods",
-            "answer": "indra",
-            "normalized": "indra"
+            "id": "d098cdb9-ce7f-43e3-8541-b53adea2b42f",
+            "clue": "Female singers below mezzo-sopranos",
+            "answer": "altos",
+            "normalized": "altos"
           },
           {
-            "id": "3afaa3cd-97ae-4f3d-8c71-7589c3258bb2",
-            "clue": "Digital India's citizen engagement portal",
-            "answer": "mygov",
-            "normalized": "mygov"
+            "id": "ee75f779-9b3f-4f98-a334-d62b8b50d860",
+            "clue": "AI writing tool from 2022 which sounds like writer",
+            "answer": "rytr",
+            "normalized": "rytr"
           },
           {
-            "id": "defa0978-48b8-41d2-9337-240f6f3c0d86",
-            "clue": "Piece of music that's also French for \"study\"",
-            "answer": "etude",
-            "normalized": "etude"
+            "id": "68384375-ad89-4274-bb4f-8e020a579cd9",
+            "clue": "DNA segment with coding for protein sequence",
+            "answer": "exon",
+            "normalized": "exon"
           },
           {
-            "id": "190721a9-e5b7-4ecf-b453-d51a38decca7",
-            "clue": "An assent in voting",
-            "answer": "aye",
-            "normalized": "aye"
+            "id": "49a567ac-684e-4711-81d8-2b256185db70",
+            "clue": "Purple blob-shaped Pokémon",
+            "answer": "ditto",
+            "normalized": "ditto"
           },
           {
-            "id": "875a3855-c19c-4839-9644-eeb0fcc5f674",
-            "clue": "Pokemon who looks like a baby horse on fire",
-            "answer": "ponyta",
-            "normalized": "ponyta"
+            "id": "a9079695-be13-4a15-8c30-25fd1072f964",
+            "clue": "Embellish, decorate",
+            "answer": "adorn",
+            "normalized": "adorn"
           },
           {
-            "id": "e95a5d21-ae42-496c-87db-9ddd72ec247d",
-            "clue": "2019 Billie Eilish hit; villain or enemy",
-            "answer": "bad guy",
-            "normalized": "badguy"
+            "id": "b52d8e08-0c1b-4b52-9d2b-3e635186f62f",
+            "clue": "A step in ballet",
+            "answer": "pas",
+            "normalized": "pas"
           },
           {
-            "id": "a96398f2-d20d-4620-a8bc-b74558899f6b",
-            "clue": "Took big steps",
-            "answer": "strode",
-            "normalized": "strode"
+            "id": "835e1cdf-7aca-4de3-8ef9-213cd663feec",
+            "clue": "A female horse",
+            "answer": "mare",
+            "normalized": "mare"
           },
           {
-            "id": "9cc6eaac-577f-4d8d-b457-899efc25b673",
-            "clue": "Citrus fruit that goes in a Mojito cocktail",
-            "answer": "lime",
-            "normalized": "lime"
-          },
-          {
-            "id": "61b6af78-9b06-4b56-80a8-dd2f855d49df",
-            "clue": "To possess, hold or own",
-            "answer": "have",
-            "normalized": "have"
+            "id": "e5d18991-7a80-4f25-aa57-67df772f585a",
+            "clue": "Main character in 2020 Half-Life video game",
+            "answer": "alyx",
+            "normalized": "alyx"
           }
         ],
-        "track": "PC|LenCinY2026M12D23F0V000"
+        "track": "PC|LenCinY2026M12D24F0V000"
       },
       "mid": {
-        "puzzleId": "bd650c20-d17c-494a-add7-ddabfdf6ca5b",
+        "puzzleId": "864ae502-0759-48e3-82d5-ec9784628e19",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "548670bf-a51c-48fe-99dc-5a6f6915642a",
-            "clue": "Long, narrative poem, such as The Odyssey",
-            "answer": "epic",
-            "normalized": "epic"
+            "id": "dc49996e-0171-43cd-8408-c5c93daa43bc",
+            "clue": "Having magnitude, but not direction",
+            "answer": "scalar",
+            "normalized": "scalar"
           },
           {
-            "id": "f9a82be1-ed46-4718-949b-67bda049cdce",
-            "clue": "Poisonous, liquid metal",
-            "answer": "mercury",
-            "normalized": "mercury"
+            "id": "4efce531-6cd9-489a-a0b4-340ebdbba504",
+            "clue": "Nothing __, things cannot get worse",
+            "answer": "to lose",
+            "normalized": "tolose"
           },
           {
-            "id": "7fec7bf5-96d3-40db-8d6c-c2cc6a248af8",
-            "clue": "The best things in life __, according to a saying",
-            "answer": "are free",
-            "normalized": "arefree"
+            "id": "df345c70-cd10-4ef5-82f6-4b667cd05d5b",
+            "clue": "A near miss, __ shave",
+            "answer": "a close",
+            "normalized": "aclose"
           },
           {
-            "id": "554a4683-a0ea-4a8e-8f56-bb867d891a0f",
-            "clue": "Well-known mental health institute in Ranchi",
-            "answer": "cip",
-            "normalized": "cip"
+            "id": "a121236a-9e50-45a1-bbae-6bdabcddeb94",
+            "clue": "Not an amateur golfer",
+            "answer": "pro",
+            "normalized": "pro"
           },
           {
-            "id": "439d8dfb-5a50-4645-93fa-27594879e863",
-            "clue": "Leave me alone",
-            "answer": "lma",
-            "normalized": "lma"
+            "id": "25638140-f53e-4e2f-9704-e37d96687b42",
+            "clue": "Golden-haired wife of Thor",
+            "answer": "sif",
+            "normalized": "sif"
           },
           {
-            "id": "826e4934-75cc-4e67-8d97-266e43d6c349",
-            "clue": "More exhilarating perfume",
-            "answer": "headier",
-            "normalized": "headier"
+            "id": "6c6a20c0-5882-4b15-a0fc-25ad88e75a74",
+            "clue": "Performs feelings theatrically",
+            "answer": "emotes",
+            "normalized": "emotes"
           },
           {
-            "id": "8fa875b9-e707-41a4-83b8-444600935975",
-            "clue": "Small daily tasks, e.g. posting letters",
-            "answer": "errands",
-            "normalized": "errands"
+            "id": "935078ec-c046-4c8d-8588-e59e7bff6c4a",
+            "clue": "Of soundest mind",
+            "answer": "sanest",
+            "normalized": "sanest"
           },
           {
-            "id": "189d683e-6427-4639-9537-44242173b3c4",
-            "clue": "Sharp in style and mood",
-            "answer": "edgy",
-            "normalized": "edgy"
+            "id": "84a461e7-08d0-4e69-a2df-13b3f98ca6e5",
+            "clue": "Starts, inceptions, commencements",
+            "answer": "onsets",
+            "normalized": "onsets"
           },
           {
-            "id": "5e9248ac-ac80-4497-8438-e2a24addfbea",
-            "clue": "More spooky",
-            "answer": "eerier",
-            "normalized": "eerier"
+            "id": "12ce8336-1ff5-4b37-8ddd-d4774731a0b3",
+            "clue": "Bowie song, he was waiting in the sky",
+            "answer": "starman",
+            "normalized": "starman"
           },
           {
-            "id": "cd337103-a451-4933-a309-f3b0c5e70192",
-            "clue": "Make plans in advance",
-            "answer": "prepare",
-            "normalized": "prepare"
+            "id": "5e16ddd2-a2ec-496e-bcd9-4edcc3f1b95f",
+            "clue": "Silk shells made by moths",
+            "answer": "cocoons",
+            "normalized": "cocoons"
           },
           {
-            "id": "4191889c-52c7-451a-b914-2c0085d285ec",
-            "clue": "Factory next to the Chennai Rail Museum in Chennai",
-            "answer": "icf",
-            "normalized": "icf"
+            "id": "b389b9ed-923a-4d90-b83f-c219464a65a2",
+            "clue": "Three-letter code for the Albanian lek",
+            "answer": "all",
+            "normalized": "all"
           },
           {
-            "id": "f025c6a2-196d-4d95-adea-61533ccad8b2",
-            "clue": "Creating ringlets in hair",
-            "answer": "curling",
-            "normalized": "curling"
+            "id": "73f88ffd-a781-4c2e-bed9-25bcd413d3a1",
+            "clue": "The least restrictive",
+            "answer": "loosest",
+            "normalized": "loosest"
           },
           {
-            "id": "d48c928f-d23e-4014-984e-737a94d309dd",
-            "clue": "Art medium of mashed-up paper or rags, papier-__",
-            "answer": "mache",
-            "normalized": "mache"
+            "id": "e6ff9284-2af5-40a0-8acc-828859d9608b",
+            "clue": "Aids or helps a person, like in basketball",
+            "answer": "assists",
+            "normalized": "assists"
           },
           {
-            "id": "e29af276-930e-444c-82a0-570863202c30",
-            "clue": "Medical treatment for aches and pains",
-            "answer": "remedy",
-            "normalized": "remedy"
+            "id": "0de0f22c-ef88-4142-96f1-109378bee402",
+            "clue": "Type of shark that lives near coral",
+            "answer": "reef",
+            "normalized": "reef"
           },
           {
-            "id": "d3cad327-ccb6-4ef2-850a-6b2b16e11e1c",
-            "clue": "Periods of 365 days",
-            "answer": "years",
-            "normalized": "years"
+            "id": "057109ad-2a61-4d94-a9a4-0b7dd1ab42f6",
+            "clue": "Currency of Cuba and the Dominican Republic",
+            "answer": "peso",
+            "normalized": "peso"
           },
           {
-            "id": "cc7ea254-90bd-4510-96b3-5be2f381e82e",
-            "clue": "Casual name for a father",
-            "answer": "dad",
-            "normalized": "dad"
+            "id": "916571a6-1bff-488f-bfbe-4c6f55bfe40c",
+            "clue": "Short-sleeved shirt",
+            "answer": "tee",
+            "normalized": "tee"
           }
         ],
-        "track": "PC|LenCinY2026M12D23F1V000"
+        "track": "PC|LenCinY2026M12D24F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-23",
+      "key": "2026-12-24",
       "year": 2026,
       "month": 12,
-      "day": 23,
+      "day": 24,
       "small": {
-        "puzzleId": "53058a2c-58fa-4a28-88cf-d63b179229a7",
+        "puzzleId": "4b332bda-a979-4082-b31a-364efc54470e",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "ebe16a14-0c8b-497f-a003-757cb7673874",
-            "clue": "Leading public broadcast service in the US",
-            "answer": "pbs",
-            "normalized": "pbs"
+            "id": "8f03acba-5578-4f72-9d3d-2219c8a8153c",
+            "clue": "Shipping term meaning \"delivered at place\"",
+            "answer": "dap",
+            "normalized": "dap"
           },
           {
-            "id": "e308517e-1b8d-42ee-961f-e182c3784fb1",
-            "clue": "To be very unwilling to do something",
-            "answer": "loath",
-            "normalized": "loath"
+            "id": "46b6ef0e-5e54-466c-9aef-9a6d58011f12",
+            "clue": "All-purpose flour for the Pathishapta batter",
+            "answer": "maida",
+            "normalized": "maida"
           },
           {
-            "id": "5a64b9fe-0733-44df-b261-7e05dd8429dd",
-            "clue": "Arjuna's spiritual father, the king of gods",
-            "answer": "indra",
-            "normalized": "indra"
+            "id": "d098cdb9-ce7f-43e3-8541-b53adea2b42f",
+            "clue": "Female singers below mezzo-sopranos",
+            "answer": "altos",
+            "normalized": "altos"
           },
           {
-            "id": "3afaa3cd-97ae-4f3d-8c71-7589c3258bb2",
-            "clue": "Digital India's citizen engagement portal",
-            "answer": "mygov",
-            "normalized": "mygov"
+            "id": "ee75f779-9b3f-4f98-a334-d62b8b50d860",
+            "clue": "AI writing tool from 2022 which sounds like writer",
+            "answer": "rytr",
+            "normalized": "rytr"
           },
           {
-            "id": "defa0978-48b8-41d2-9337-240f6f3c0d86",
-            "clue": "Piece of music that's also French for \"study\"",
-            "answer": "etude",
-            "normalized": "etude"
+            "id": "68384375-ad89-4274-bb4f-8e020a579cd9",
+            "clue": "DNA segment with coding for protein sequence",
+            "answer": "exon",
+            "normalized": "exon"
           },
           {
-            "id": "190721a9-e5b7-4ecf-b453-d51a38decca7",
-            "clue": "An assent in voting",
-            "answer": "aye",
-            "normalized": "aye"
+            "id": "49a567ac-684e-4711-81d8-2b256185db70",
+            "clue": "Purple blob-shaped Pokémon",
+            "answer": "ditto",
+            "normalized": "ditto"
           },
           {
-            "id": "875a3855-c19c-4839-9644-eeb0fcc5f674",
-            "clue": "Pokemon who looks like a baby horse on fire",
-            "answer": "ponyta",
-            "normalized": "ponyta"
+            "id": "a9079695-be13-4a15-8c30-25fd1072f964",
+            "clue": "Embellish, decorate",
+            "answer": "adorn",
+            "normalized": "adorn"
           },
           {
-            "id": "e95a5d21-ae42-496c-87db-9ddd72ec247d",
-            "clue": "2019 Billie Eilish hit; villain or enemy",
-            "answer": "bad guy",
-            "normalized": "badguy"
+            "id": "b52d8e08-0c1b-4b52-9d2b-3e635186f62f",
+            "clue": "A step in ballet",
+            "answer": "pas",
+            "normalized": "pas"
           },
           {
-            "id": "a96398f2-d20d-4620-a8bc-b74558899f6b",
-            "clue": "Took big steps",
-            "answer": "strode",
-            "normalized": "strode"
+            "id": "835e1cdf-7aca-4de3-8ef9-213cd663feec",
+            "clue": "A female horse",
+            "answer": "mare",
+            "normalized": "mare"
           },
           {
-            "id": "9cc6eaac-577f-4d8d-b457-899efc25b673",
-            "clue": "Citrus fruit that goes in a Mojito cocktail",
-            "answer": "lime",
-            "normalized": "lime"
-          },
-          {
-            "id": "61b6af78-9b06-4b56-80a8-dd2f855d49df",
-            "clue": "To possess, hold or own",
-            "answer": "have",
-            "normalized": "have"
+            "id": "e5d18991-7a80-4f25-aa57-67df772f585a",
+            "clue": "Main character in 2020 Half-Life video game",
+            "answer": "alyx",
+            "normalized": "alyx"
           }
         ],
-        "track": "PC|LenCinY2026M12D23F0V000"
+        "track": "PC|LenCinY2026M12D24F0V000"
       },
       "mid": {
-        "puzzleId": "bd650c20-d17c-494a-add7-ddabfdf6ca5b",
+        "puzzleId": "864ae502-0759-48e3-82d5-ec9784628e19",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "548670bf-a51c-48fe-99dc-5a6f6915642a",
-            "clue": "Long, narrative poem, such as The Odyssey",
-            "answer": "epic",
-            "normalized": "epic"
+            "id": "dc49996e-0171-43cd-8408-c5c93daa43bc",
+            "clue": "Having magnitude, but not direction",
+            "answer": "scalar",
+            "normalized": "scalar"
           },
           {
-            "id": "f9a82be1-ed46-4718-949b-67bda049cdce",
-            "clue": "Poisonous, liquid metal",
-            "answer": "mercury",
-            "normalized": "mercury"
+            "id": "4efce531-6cd9-489a-a0b4-340ebdbba504",
+            "clue": "Nothing __, things cannot get worse",
+            "answer": "to lose",
+            "normalized": "tolose"
           },
           {
-            "id": "7fec7bf5-96d3-40db-8d6c-c2cc6a248af8",
-            "clue": "The best things in life __, according to a saying",
-            "answer": "are free",
-            "normalized": "arefree"
+            "id": "df345c70-cd10-4ef5-82f6-4b667cd05d5b",
+            "clue": "A near miss, __ shave",
+            "answer": "a close",
+            "normalized": "aclose"
           },
           {
-            "id": "554a4683-a0ea-4a8e-8f56-bb867d891a0f",
-            "clue": "Well-known mental health institute in Ranchi",
-            "answer": "cip",
-            "normalized": "cip"
+            "id": "a121236a-9e50-45a1-bbae-6bdabcddeb94",
+            "clue": "Not an amateur golfer",
+            "answer": "pro",
+            "normalized": "pro"
           },
           {
-            "id": "439d8dfb-5a50-4645-93fa-27594879e863",
-            "clue": "Leave me alone",
-            "answer": "lma",
-            "normalized": "lma"
+            "id": "25638140-f53e-4e2f-9704-e37d96687b42",
+            "clue": "Golden-haired wife of Thor",
+            "answer": "sif",
+            "normalized": "sif"
           },
           {
-            "id": "826e4934-75cc-4e67-8d97-266e43d6c349",
-            "clue": "More exhilarating perfume",
-            "answer": "headier",
-            "normalized": "headier"
+            "id": "6c6a20c0-5882-4b15-a0fc-25ad88e75a74",
+            "clue": "Performs feelings theatrically",
+            "answer": "emotes",
+            "normalized": "emotes"
           },
           {
-            "id": "8fa875b9-e707-41a4-83b8-444600935975",
-            "clue": "Small daily tasks, e.g. posting letters",
-            "answer": "errands",
-            "normalized": "errands"
+            "id": "935078ec-c046-4c8d-8588-e59e7bff6c4a",
+            "clue": "Of soundest mind",
+            "answer": "sanest",
+            "normalized": "sanest"
           },
           {
-            "id": "189d683e-6427-4639-9537-44242173b3c4",
-            "clue": "Sharp in style and mood",
-            "answer": "edgy",
-            "normalized": "edgy"
+            "id": "84a461e7-08d0-4e69-a2df-13b3f98ca6e5",
+            "clue": "Starts, inceptions, commencements",
+            "answer": "onsets",
+            "normalized": "onsets"
           },
           {
-            "id": "5e9248ac-ac80-4497-8438-e2a24addfbea",
-            "clue": "More spooky",
-            "answer": "eerier",
-            "normalized": "eerier"
+            "id": "12ce8336-1ff5-4b37-8ddd-d4774731a0b3",
+            "clue": "Bowie song, he was waiting in the sky",
+            "answer": "starman",
+            "normalized": "starman"
           },
           {
-            "id": "cd337103-a451-4933-a309-f3b0c5e70192",
-            "clue": "Make plans in advance",
-            "answer": "prepare",
-            "normalized": "prepare"
+            "id": "5e16ddd2-a2ec-496e-bcd9-4edcc3f1b95f",
+            "clue": "Silk shells made by moths",
+            "answer": "cocoons",
+            "normalized": "cocoons"
           },
           {
-            "id": "4191889c-52c7-451a-b914-2c0085d285ec",
-            "clue": "Factory next to the Chennai Rail Museum in Chennai",
-            "answer": "icf",
-            "normalized": "icf"
+            "id": "b389b9ed-923a-4d90-b83f-c219464a65a2",
+            "clue": "Three-letter code for the Albanian lek",
+            "answer": "all",
+            "normalized": "all"
           },
           {
-            "id": "f025c6a2-196d-4d95-adea-61533ccad8b2",
-            "clue": "Creating ringlets in hair",
-            "answer": "curling",
-            "normalized": "curling"
+            "id": "73f88ffd-a781-4c2e-bed9-25bcd413d3a1",
+            "clue": "The least restrictive",
+            "answer": "loosest",
+            "normalized": "loosest"
           },
           {
-            "id": "d48c928f-d23e-4014-984e-737a94d309dd",
-            "clue": "Art medium of mashed-up paper or rags, papier-__",
-            "answer": "mache",
-            "normalized": "mache"
+            "id": "e6ff9284-2af5-40a0-8acc-828859d9608b",
+            "clue": "Aids or helps a person, like in basketball",
+            "answer": "assists",
+            "normalized": "assists"
           },
           {
-            "id": "e29af276-930e-444c-82a0-570863202c30",
-            "clue": "Medical treatment for aches and pains",
-            "answer": "remedy",
-            "normalized": "remedy"
+            "id": "0de0f22c-ef88-4142-96f1-109378bee402",
+            "clue": "Type of shark that lives near coral",
+            "answer": "reef",
+            "normalized": "reef"
           },
           {
-            "id": "d3cad327-ccb6-4ef2-850a-6b2b16e11e1c",
-            "clue": "Periods of 365 days",
-            "answer": "years",
-            "normalized": "years"
+            "id": "057109ad-2a61-4d94-a9a4-0b7dd1ab42f6",
+            "clue": "Currency of Cuba and the Dominican Republic",
+            "answer": "peso",
+            "normalized": "peso"
           },
           {
-            "id": "cc7ea254-90bd-4510-96b3-5be2f381e82e",
-            "clue": "Casual name for a father",
-            "answer": "dad",
-            "normalized": "dad"
+            "id": "916571a6-1bff-488f-bfbe-4c6f55bfe40c",
+            "clue": "Short-sleeved shirt",
+            "answer": "tee",
+            "normalized": "tee"
           }
         ],
-        "track": "PC|LenCinY2026M12D23F1V000"
+        "track": "PC|LenCinY2026M12D24F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394417,21 +394399,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "Jdu3ywN6E/lBLCgRjBnZilvpvh2Dv4HRg6r9RyUZcgjRYoZnD9GAk4u6TYkHTXiZTPiljMjGT76q0xi0CslUz6Xo0tD/yoeKTNnoDSfPZQbjbj1j3YseLdrPT2fToIDP8eg3XU7wSExV61zsHQBYoIxJIlYBdBcVZCIMoz7jQWPepzEJuxfpyfpWp4lJy5ZTtFlPgldEVEwWCEMKjNTONFPRrx4DR4IuMnMZeO3Jg/ahan9KqLLbVPykuI2W8zEhfbwv39DWFVXHOk0py7ejYPNNXetIq3vxcPC/90thF5s="
+        "IVrQ/GraLvpBpnu9cEDC6pZdzwBPVdH7FqYY+CGYbY/65bQzqzDW0fgfdgQbEXlvVcZyFpkfifyD8/WM9gftnugUbyvOvW7b6mFcKi5CGA8pH768cp9HMWk6GCEfdlkCD8m3Ry4DstyuMd29urSCOBPDEUQirPIAta8x/5rsAaY5W+qEa5rg1wldIA7ywuejCxAfadfwWBS5rUXdeOekojjfVjN4Z00Qgw3ufEAlhqrkhf+6rhWR7PLxIQBPZznGDnJMO+IcLkYK+xpReBr4caPG+wCsB5XKf9J3GHghv+s="
       ]
     },
     "decrypted": {
-      "Id": "7ee5b8b8-89c5-4906-944e-241718cb1499",
-      "Date": "2026-12-23T00:00:00Z",
+      "Id": "b75969c9-3195-4909-91ad-79c7bc5ec713",
+      "Date": "2026-12-24T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "bribe",
-      "NormalizedPassword": "bribe",
+      "Password": "drill",
+      "NormalizedPassword": "drill",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-23T04:54:26.4530000+05:30",
-    "hash": "c61037dc4eda1f792ee11c40bb66725e",
+    "dtu": "2026-12-24T04:50:26.0460000+05:30",
+    "hash": "013517d24240e5af5fe1bb75905f5adc",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
