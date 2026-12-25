@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T23:08:25.515Z",
+  "generatedAt": "2026-12-25T23:05:45.821Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 25
+    "day": 26
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 46
+        "QuantidadeDeFases": 48
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -273867,7 +273867,7 @@
             },
             {
               "id": "26124bb1-ca08-4543-acbf-0af952bc8b54",
-              "clue": "A style of slanted handwriting",
+              "clue": "A style of slanted type",
               "answer": "italic",
               "normalized": "italic"
             },
@@ -393833,355 +393833,343 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-25",
+      "key": "2026-12-26",
       "year": 2026,
       "month": 12,
-      "day": 25,
+      "day": 26,
       "small": {
-        "puzzleId": "c7c82729-5939-4bc8-b8f0-fed70ca72fac",
+        "puzzleId": "9af4e2ee-99a8-4d6a-8cca-1f72b7af2246",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "2dd1358f-604f-4a1d-8977-f5ddeb750af7",
-            "clue": "It might be scotch, duct, or masking",
-            "answer": "tape",
-            "normalized": "tape"
+            "id": "37288f1b-434a-432a-b522-e3f29c37f557",
+            "clue": "__ Effect, Bioware's sci-fi franchise",
+            "answer": "mass",
+            "normalized": "mass"
           },
           {
-            "id": "c1ea3273-b435-4bef-a78d-8a3579d5734f",
-            "clue": "Name of Jon Cryer's Two and a Half Men character",
-            "answer": "alan",
-            "normalized": "alan"
+            "id": "a3cf52b8-74f8-4bcb-b627-62b743a31b08",
+            "clue": "Political power or influence",
+            "answer": "clout",
+            "normalized": "clout"
           },
           {
-            "id": "8f82c561-2127-44da-bcc4-a2e4d6cf203d",
-            "clue": "Connector sockets for computer cables",
-            "answer": "ports",
-            "normalized": "ports"
+            "id": "a186e7be-271a-417e-a513-c0dd26c79153",
+            "clue": "Small pore in the epidermis of a stem or leaf",
+            "answer": "stoma",
+            "normalized": "stoma"
           },
           {
-            "id": "de7e8e7d-2e05-496c-9ea4-05bbdac07c96",
-            "clue": "Opening part of a piece of music",
-            "answer": "intro",
-            "normalized": "intro"
+            "id": "d5ef8ebf-212a-4bd1-b60c-7ae4a9753ae1",
+            "clue": "Slightly open",
+            "answer": "ajar",
+            "normalized": "ajar"
           },
           {
-            "id": "c12e69b6-f3bf-4e10-b43c-e08063b34b53",
-            "clue": "The type of centre Shiv is admitted to in High",
-            "answer": "rehab",
-            "normalized": "rehab"
+            "id": "85ce953b-f442-458a-a0d5-a0763111586b",
+            "clue": "Main ingredient for Appam batter",
+            "answer": "rice",
+            "normalized": "rice"
           },
           {
-            "id": "8a4c153b-ff3c-4f3f-a934-63ba760051bf",
-            "clue": "American writing style like MLA",
-            "answer": "apa",
-            "normalized": "apa"
+            "id": "ccb36487-f88a-4507-8714-dc31c0f95802",
+            "clue": "Masters of ceremonies, in short",
+            "answer": "mcs",
+            "normalized": "mcs"
           },
           {
-            "id": "c76d85dd-1f3c-4d60-bcb4-6f5f1acebc2e",
-            "clue": "Pig-like South American animal with a short trunk",
-            "answer": "tapir",
-            "normalized": "tapir"
+            "id": "a91a326e-d97e-4b4f-b4f5-acfaa8678a09",
+            "clue": "Where a priest or pastor stands to give communion",
+            "answer": "altar",
+            "normalized": "altar"
           },
           {
-            "id": "2235131d-75b5-4f77-9eff-873e4cd2b97d",
-            "clue": "By yourself or solo",
-            "answer": "alone",
-            "normalized": "alone"
+            "id": "88ba447b-2373-4823-8a8b-49eb0f0c7039",
+            "clue": "Semolina used to make Pani Puri puris",
+            "answer": "sooji",
+            "normalized": "sooji"
           },
           {
-            "id": "b86bad4e-927f-44e9-ad4b-d31aef262b86",
-            "clue": "Another name for Arjuna, son of Kunti",
-            "answer": "partha",
-            "normalized": "partha"
+            "id": "4b0b00aa-3bfb-41b0-a79a-2b75dfa7e607",
+            "clue": "Shrub used to tan leather and in the spice za'atar",
+            "answer": "sumac",
+            "normalized": "sumac"
           },
           {
-            "id": "a7baac09-e43f-46a7-adc5-1ea066f6582b",
-            "clue": "Snare, tempt",
-            "answer": "entrap",
-            "normalized": "entrap"
-          },
-          {
-            "id": "4987459e-e10b-4eed-a8fc-6265bbf630df",
-            "clue": "Thin Japanese buckwheat noodles",
-            "answer": "soba",
-            "normalized": "soba"
+            "id": "3567d66c-b166-4671-b510-0bb3dc0964b7",
+            "clue": "Unladen weight of a vehicle",
+            "answer": "tare",
+            "normalized": "tare"
           }
         ],
-        "track": "PC|LenCinY2026M12D25F0V000"
+        "track": "PC|LenCinY2026M12D26F0V000"
       },
       "mid": {
-        "puzzleId": "faf20267-b6f7-486e-b09e-886f0f27b5cd",
+        "puzzleId": "8d81da0d-ed32-404b-a9f9-89df98297024",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "815e907f-6115-45f6-a1a4-a5c4f3f6e510",
-            "clue": "French banking group, __ Paribas",
-            "answer": "bnp",
-            "normalized": "bnp"
+            "id": "0382e7c3-89ca-4c18-9e16-a0eaa75eb59a",
+            "clue": "Most pleasant, politest person",
+            "answer": "nicest",
+            "normalized": "nicest"
           },
           {
-            "id": "62e5d095-c808-4b64-a8ec-c55baf5e1d42",
-            "clue": "Lord __ is Lyra's father in His Dark Materials",
-            "answer": "asriel",
-            "normalized": "asriel"
+            "id": "f34e6ba5-ef1d-4922-99b3-7b3df52ade3a",
+            "clue": "Doting fan or admirer",
+            "answer": "adorer",
+            "normalized": "adorer"
           },
           {
-            "id": "5104b72c-ded5-4f7e-9d83-7d746f359bf8",
-            "clue": "Common insect that has hardened wings",
-            "answer": "beetle",
-            "normalized": "beetle"
+            "id": "8ab31cf1-6611-4d0a-8a77-bd564a8b0304",
+            "clue": "An entire set of DNA instructions",
+            "answer": "genome",
+            "normalized": "genome"
           },
           {
-            "id": "850dc37c-2bf1-4105-bead-b10bef50a0f0",
-            "clue": "Famous snack of Vadodara, the airport's city",
-            "answer": "sev usal",
-            "normalized": "sevusal"
+            "id": "f66b5a08-174b-4938-87b3-f81feba4e5e3",
+            "clue": "__ Ababa, capital city of Ethiopia",
+            "answer": "addis",
+            "normalized": "addis"
           },
           {
-            "id": "c183029a-7e10-4655-82ea-e7307170e1f6",
-            "clue": "Cocktail part Champagne, part orange juice",
-            "answer": "mimosa",
-            "normalized": "mimosa"
+            "id": "d1d32b9c-2265-4a54-9478-76f60e0c7725",
+            "clue": "Ballerina's shoe for balancing on their toes",
+            "answer": "pointe",
+            "normalized": "pointe"
           },
           {
-            "id": "dac11c96-fc64-4859-83c2-f0ffddab7164",
-            "clue": "Flattened out",
-            "answer": "evened",
-            "normalized": "evened"
+            "id": "d1f462a9-0d8e-4f54-a4b5-a4574c64feff",
+            "clue": "Recorded history, chronicles, archives",
+            "answer": "annals",
+            "normalized": "annals"
           },
           {
-            "id": "c67c22b9-f817-462a-b21d-7fc8f0cf5df6",
-            "clue": "Lair of a wild animal, especially a lion",
-            "answer": "den",
-            "normalized": "den"
+            "id": "7d3cf72c-71e4-498d-9daa-e7e993961865",
+            "clue": "Third __ burn, severe injury requiring skin grafts",
+            "answer": "degree",
+            "normalized": "degree"
           },
           {
-            "id": "df2b7363-9949-4367-8860-5a1364bb299a",
-            "clue": "A petroleum product used for waterproofing roofs",
-            "answer": "bitumen",
-            "normalized": "bitumen"
+            "id": "4cd5dc0e-f3ff-416b-bafa-e22d9f415a8c",
+            "clue": "The King Cobra is also called ___ Raj",
+            "answer": "nag",
+            "normalized": "nag"
           },
           {
-            "id": "85c99069-ac46-4f13-a61f-2170660ae606",
-            "clue": "Nickname for a score of 111 in cricket",
-            "answer": "nelson",
-            "normalized": "nelson"
+            "id": "02b7ef22-9502-4492-8930-6e856069832e",
+            "clue": "Lenovo range of tablets designed for home users",
+            "answer": "ideapad",
+            "normalized": "ideapad"
           },
           {
-            "id": "03ebc9ea-689f-49e0-92db-b64866fe3e07",
-            "clue": "I beg you; polite word after a request",
-            "answer": "please",
-            "normalized": "please"
+            "id": "3165029d-b6a0-4a90-9453-5db30e85ce7c",
+            "clue": "Accept or disregard wrongdoings",
+            "answer": "condone",
+            "normalized": "condone"
           },
           {
-            "id": "1b6478d6-f643-44a9-82c4-90cf216fc172",
-            "clue": "Braking system that stops a car from skidding",
-            "answer": "abs",
-            "normalized": "abs"
+            "id": "eb4169dc-59da-4af4-ac9e-fc30b4554ffa",
+            "clue": "Wearing away, grinding down, like a cliff's edge",
+            "answer": "eroding",
+            "normalized": "eroding"
           },
           {
-            "id": "2f41c563-bcf0-4235-bf94-885e500b651d",
-            "clue": "Appeared to be; presumed",
-            "answer": "seemed",
-            "normalized": "seemed"
+            "id": "41146195-6ff1-42cb-92ac-cff81f12c193",
+            "clue": "Small group or one-to-one tuition at university",
+            "answer": "seminar",
+            "normalized": "seminar"
           },
           {
-            "id": "bbb9c570-afb7-4230-aa5d-c01ac7011983",
-            "clue": "Bring back to life or consciousness",
-            "answer": "revive",
-            "normalized": "revive"
+            "id": "72ac948d-bce5-4a6f-b8ec-abf922e5b1e4",
+            "clue": "Temporary table supported by sloping tower legs",
+            "answer": "trestle",
+            "normalized": "trestle"
           },
           {
-            "id": "3b4e42fd-ae13-4b3d-a360-938d97d06568",
-            "clue": "Male youth, young boy",
-            "answer": "lad",
-            "normalized": "lad"
+            "id": "c3eb9218-573b-41fe-ad72-bb965e2a0cb4",
+            "clue": "Direction halfway between east and southeast",
+            "answer": "ese",
+            "normalized": "ese"
           }
         ],
-        "track": "PC|LenCinY2026M12D25F1V000"
+        "track": "PC|LenCinY2026M12D26F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-25",
+      "key": "2026-12-26",
       "year": 2026,
       "month": 12,
-      "day": 25,
+      "day": 26,
       "small": {
-        "puzzleId": "c7c82729-5939-4bc8-b8f0-fed70ca72fac",
+        "puzzleId": "9af4e2ee-99a8-4d6a-8cca-1f72b7af2246",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "2dd1358f-604f-4a1d-8977-f5ddeb750af7",
-            "clue": "It might be scotch, duct, or masking",
-            "answer": "tape",
-            "normalized": "tape"
+            "id": "37288f1b-434a-432a-b522-e3f29c37f557",
+            "clue": "__ Effect, Bioware's sci-fi franchise",
+            "answer": "mass",
+            "normalized": "mass"
           },
           {
-            "id": "c1ea3273-b435-4bef-a78d-8a3579d5734f",
-            "clue": "Name of Jon Cryer's Two and a Half Men character",
-            "answer": "alan",
-            "normalized": "alan"
+            "id": "a3cf52b8-74f8-4bcb-b627-62b743a31b08",
+            "clue": "Political power or influence",
+            "answer": "clout",
+            "normalized": "clout"
           },
           {
-            "id": "8f82c561-2127-44da-bcc4-a2e4d6cf203d",
-            "clue": "Connector sockets for computer cables",
-            "answer": "ports",
-            "normalized": "ports"
+            "id": "a186e7be-271a-417e-a513-c0dd26c79153",
+            "clue": "Small pore in the epidermis of a stem or leaf",
+            "answer": "stoma",
+            "normalized": "stoma"
           },
           {
-            "id": "de7e8e7d-2e05-496c-9ea4-05bbdac07c96",
-            "clue": "Opening part of a piece of music",
-            "answer": "intro",
-            "normalized": "intro"
+            "id": "d5ef8ebf-212a-4bd1-b60c-7ae4a9753ae1",
+            "clue": "Slightly open",
+            "answer": "ajar",
+            "normalized": "ajar"
           },
           {
-            "id": "c12e69b6-f3bf-4e10-b43c-e08063b34b53",
-            "clue": "The type of centre Shiv is admitted to in High",
-            "answer": "rehab",
-            "normalized": "rehab"
+            "id": "85ce953b-f442-458a-a0d5-a0763111586b",
+            "clue": "Main ingredient for Appam batter",
+            "answer": "rice",
+            "normalized": "rice"
           },
           {
-            "id": "8a4c153b-ff3c-4f3f-a934-63ba760051bf",
-            "clue": "American writing style like MLA",
-            "answer": "apa",
-            "normalized": "apa"
+            "id": "ccb36487-f88a-4507-8714-dc31c0f95802",
+            "clue": "Masters of ceremonies, in short",
+            "answer": "mcs",
+            "normalized": "mcs"
           },
           {
-            "id": "c76d85dd-1f3c-4d60-bcb4-6f5f1acebc2e",
-            "clue": "Pig-like South American animal with a short trunk",
-            "answer": "tapir",
-            "normalized": "tapir"
+            "id": "a91a326e-d97e-4b4f-b4f5-acfaa8678a09",
+            "clue": "Where a priest or pastor stands to give communion",
+            "answer": "altar",
+            "normalized": "altar"
           },
           {
-            "id": "2235131d-75b5-4f77-9eff-873e4cd2b97d",
-            "clue": "By yourself or solo",
-            "answer": "alone",
-            "normalized": "alone"
+            "id": "88ba447b-2373-4823-8a8b-49eb0f0c7039",
+            "clue": "Semolina used to make Pani Puri puris",
+            "answer": "sooji",
+            "normalized": "sooji"
           },
           {
-            "id": "b86bad4e-927f-44e9-ad4b-d31aef262b86",
-            "clue": "Another name for Arjuna, son of Kunti",
-            "answer": "partha",
-            "normalized": "partha"
+            "id": "4b0b00aa-3bfb-41b0-a79a-2b75dfa7e607",
+            "clue": "Shrub used to tan leather and in the spice za'atar",
+            "answer": "sumac",
+            "normalized": "sumac"
           },
           {
-            "id": "a7baac09-e43f-46a7-adc5-1ea066f6582b",
-            "clue": "Snare, tempt",
-            "answer": "entrap",
-            "normalized": "entrap"
-          },
-          {
-            "id": "4987459e-e10b-4eed-a8fc-6265bbf630df",
-            "clue": "Thin Japanese buckwheat noodles",
-            "answer": "soba",
-            "normalized": "soba"
+            "id": "3567d66c-b166-4671-b510-0bb3dc0964b7",
+            "clue": "Unladen weight of a vehicle",
+            "answer": "tare",
+            "normalized": "tare"
           }
         ],
-        "track": "PC|LenCinY2026M12D25F0V000"
+        "track": "PC|LenCinY2026M12D26F0V000"
       },
       "mid": {
-        "puzzleId": "faf20267-b6f7-486e-b09e-886f0f27b5cd",
+        "puzzleId": "8d81da0d-ed32-404b-a9f9-89df98297024",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "815e907f-6115-45f6-a1a4-a5c4f3f6e510",
-            "clue": "French banking group, __ Paribas",
-            "answer": "bnp",
-            "normalized": "bnp"
+            "id": "0382e7c3-89ca-4c18-9e16-a0eaa75eb59a",
+            "clue": "Most pleasant, politest person",
+            "answer": "nicest",
+            "normalized": "nicest"
           },
           {
-            "id": "62e5d095-c808-4b64-a8ec-c55baf5e1d42",
-            "clue": "Lord __ is Lyra's father in His Dark Materials",
-            "answer": "asriel",
-            "normalized": "asriel"
+            "id": "f34e6ba5-ef1d-4922-99b3-7b3df52ade3a",
+            "clue": "Doting fan or admirer",
+            "answer": "adorer",
+            "normalized": "adorer"
           },
           {
-            "id": "5104b72c-ded5-4f7e-9d83-7d746f359bf8",
-            "clue": "Common insect that has hardened wings",
-            "answer": "beetle",
-            "normalized": "beetle"
+            "id": "8ab31cf1-6611-4d0a-8a77-bd564a8b0304",
+            "clue": "An entire set of DNA instructions",
+            "answer": "genome",
+            "normalized": "genome"
           },
           {
-            "id": "850dc37c-2bf1-4105-bead-b10bef50a0f0",
-            "clue": "Famous snack of Vadodara, the airport's city",
-            "answer": "sev usal",
-            "normalized": "sevusal"
+            "id": "f66b5a08-174b-4938-87b3-f81feba4e5e3",
+            "clue": "__ Ababa, capital city of Ethiopia",
+            "answer": "addis",
+            "normalized": "addis"
           },
           {
-            "id": "c183029a-7e10-4655-82ea-e7307170e1f6",
-            "clue": "Cocktail part Champagne, part orange juice",
-            "answer": "mimosa",
-            "normalized": "mimosa"
+            "id": "d1d32b9c-2265-4a54-9478-76f60e0c7725",
+            "clue": "Ballerina's shoe for balancing on their toes",
+            "answer": "pointe",
+            "normalized": "pointe"
           },
           {
-            "id": "dac11c96-fc64-4859-83c2-f0ffddab7164",
-            "clue": "Flattened out",
-            "answer": "evened",
-            "normalized": "evened"
+            "id": "d1f462a9-0d8e-4f54-a4b5-a4574c64feff",
+            "clue": "Recorded history, chronicles, archives",
+            "answer": "annals",
+            "normalized": "annals"
           },
           {
-            "id": "c67c22b9-f817-462a-b21d-7fc8f0cf5df6",
-            "clue": "Lair of a wild animal, especially a lion",
-            "answer": "den",
-            "normalized": "den"
+            "id": "7d3cf72c-71e4-498d-9daa-e7e993961865",
+            "clue": "Third __ burn, severe injury requiring skin grafts",
+            "answer": "degree",
+            "normalized": "degree"
           },
           {
-            "id": "df2b7363-9949-4367-8860-5a1364bb299a",
-            "clue": "A petroleum product used for waterproofing roofs",
-            "answer": "bitumen",
-            "normalized": "bitumen"
+            "id": "4cd5dc0e-f3ff-416b-bafa-e22d9f415a8c",
+            "clue": "The King Cobra is also called ___ Raj",
+            "answer": "nag",
+            "normalized": "nag"
           },
           {
-            "id": "85c99069-ac46-4f13-a61f-2170660ae606",
-            "clue": "Nickname for a score of 111 in cricket",
-            "answer": "nelson",
-            "normalized": "nelson"
+            "id": "02b7ef22-9502-4492-8930-6e856069832e",
+            "clue": "Lenovo range of tablets designed for home users",
+            "answer": "ideapad",
+            "normalized": "ideapad"
           },
           {
-            "id": "03ebc9ea-689f-49e0-92db-b64866fe3e07",
-            "clue": "I beg you; polite word after a request",
-            "answer": "please",
-            "normalized": "please"
+            "id": "3165029d-b6a0-4a90-9453-5db30e85ce7c",
+            "clue": "Accept or disregard wrongdoings",
+            "answer": "condone",
+            "normalized": "condone"
           },
           {
-            "id": "1b6478d6-f643-44a9-82c4-90cf216fc172",
-            "clue": "Braking system that stops a car from skidding",
-            "answer": "abs",
-            "normalized": "abs"
+            "id": "eb4169dc-59da-4af4-ac9e-fc30b4554ffa",
+            "clue": "Wearing away, grinding down, like a cliff's edge",
+            "answer": "eroding",
+            "normalized": "eroding"
           },
           {
-            "id": "2f41c563-bcf0-4235-bf94-885e500b651d",
-            "clue": "Appeared to be; presumed",
-            "answer": "seemed",
-            "normalized": "seemed"
+            "id": "41146195-6ff1-42cb-92ac-cff81f12c193",
+            "clue": "Small group or one-to-one tuition at university",
+            "answer": "seminar",
+            "normalized": "seminar"
           },
           {
-            "id": "bbb9c570-afb7-4230-aa5d-c01ac7011983",
-            "clue": "Bring back to life or consciousness",
-            "answer": "revive",
-            "normalized": "revive"
+            "id": "72ac948d-bce5-4a6f-b8ec-abf922e5b1e4",
+            "clue": "Temporary table supported by sloping tower legs",
+            "answer": "trestle",
+            "normalized": "trestle"
           },
           {
-            "id": "3b4e42fd-ae13-4b3d-a360-938d97d06568",
-            "clue": "Male youth, young boy",
-            "answer": "lad",
-            "normalized": "lad"
+            "id": "c3eb9218-573b-41fe-ad72-bb965e2a0cb4",
+            "clue": "Direction halfway between east and southeast",
+            "answer": "ese",
+            "normalized": "ese"
           }
         ],
-        "track": "PC|LenCinY2026M12D25F1V000"
+        "track": "PC|LenCinY2026M12D26F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394387,21 +394375,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "ZdnEhV0SmTseRPQSkXdML5W/WJRZxJojxCBgtomVyBEAzS+m97e98RSvC1hNH1UOVp+WuzMYXinyXCXm/Pz4yfAkwJ95skn3tfKnD+5XvfQsujzPBQSqWvI6gy1DqOFbYemdTiQt0en/OvGk4dXc6er8zUT4HivyvOE9VzoJa2OwCB3Vhp5XRPfDqUC26qIiZ5nU2biFtAA6Pyt0DuYFG0ZwEsUPPWkTdGoPX1FdyqkJgYpSfJkDMvFkd/90YpRRfUs04K5Z5AaXxInhILZsb/BRDVQUCiR4NdeEPau/RmQ="
+        "48MQfr1x7YdQJKXcAJT+QXITuJGu755i43gJXV79u0ToCim9QKRTAOEq7zH3tY0CJSYiZKs4OiOYkM8h12nGBGSGYl2Q+NfnO2q9jgRO/XqFVuo0YCW8M7VBeaeZkNheOQ8A6XYtfcAfYQ8aTh40rvNPGOsQ6oclSTOUcVsqa98nu+zh3QttzBjjXOvVSmKsxyb7xudaB4WIurAI9F1DOh1MnDzsiUr7F0o3ADlYTUD9nZCSxFxD/Zg9sAjcudOpgpWgWDaTfQbRslyQfkrKXicY6e1eJ2IUSo17wPluvHo="
       ]
     },
     "decrypted": {
-      "Id": "77df8255-fa60-4715-9e70-ed1600dfb3f1",
-      "Date": "2026-12-25T00:00:00Z",
+      "Id": "7bbe6ea7-133f-43f8-a562-35169fd3304e",
+      "Date": "2026-12-26T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "carol",
-      "NormalizedPassword": "carol",
+      "Password": "finch",
+      "NormalizedPassword": "finch",
       "MaxGuesses": 6,
-      "Version": 1,
+      "Version": 2,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-25T04:38:25.5150000+05:30",
-    "hash": "1c4ed9fbc1a27146901cebfbc5bc389c",
+    "dtu": "2026-12-26T04:35:45.8210000+05:30",
+    "hash": "c9ef93a6c7bdb60e0aa6b104bbef9a91",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
