@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T23:05:45.821Z",
+  "generatedAt": "2026-12-26T22:12:09.893Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 26
+    "day": 27
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 48
+        "QuantidadeDeFases": 50
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -34261,83 +34261,83 @@
         "month": 7,
         "day": 2,
         "small": {
-          "puzzleId": "82feaa66-6b24-4532-8119-f761888eeef3",
+          "puzzleId": "8b6fcb8c-ce9e-423b-9cd7-e0d98ef3de22",
           "fase": 0,
           "size": 1,
           "status": 1,
           "version": 0,
           "answers": [
             {
-              "id": "b0af6e68-c584-4473-9362-ae66adf1797a",
-              "clue": "Student organisation active on National Youth Day",
-              "answer": "nss",
-              "normalized": "nss"
+              "id": "7a7af97b-49cd-443a-8b10-4df30fd67617",
+              "clue": "Cricket body that owns Feroz Shah Kotla Ground",
+              "answer": "ddca",
+              "normalized": "ddca"
             },
             {
-              "id": "5b45fd56-61de-4fff-85d0-7edb19d6b513",
-              "clue": "Company that owns Facebook, Instagram, WhatsApp",
-              "answer": "meta",
-              "normalized": "meta"
+              "id": "8cfa00ba-5392-414a-93e1-ff2ee9da472b",
+              "clue": "Sesame, vegetable and olive liquids for cooking",
+              "answer": "oils",
+              "normalized": "oils"
             },
             {
-              "id": "39a467da-5616-47dc-9050-f808c525934d",
-              "clue": "The wood in Macbeth",
-              "answer": "birnam",
-              "normalized": "birnam"
+              "id": "25945153-2ff7-43af-8800-0c3f2096d043",
+              "clue": "Founder of the Foo Fighters, Dave",
+              "answer": "grohl",
+              "normalized": "grohl"
             },
             {
-              "id": "3d6db74d-fce3-4b97-b8fa-287731a2445d",
-              "clue": "Burj __, towering sail-shaped hotel in Dubai",
-              "answer": "al arab",
-              "normalized": "alarab"
+              "id": "f85f1a62-ad98-416d-a3d9-5895347104b4",
+              "clue": "Ankle bone between the tibia and calcaneus",
+              "answer": "talus",
+              "normalized": "talus"
             },
             {
-              "id": "78aab79c-6e7b-49a6-bfc7-3ae7d68c1d22",
-              "clue": "Three squared",
-              "answer": "nine",
-              "normalized": "nine"
+              "id": "74be1f35-ed52-4fa4-9483-5d3263a41794",
+              "clue": "A short name for money",
+              "answer": "cash",
+              "normalized": "cash"
             },
             {
-              "id": "bda7e8f6-0b05-45f0-9834-c029916a45ed",
-              "clue": "Domesticated relative of the Indian Wolf",
+              "id": "befaf893-1cb7-4a1f-bd67-7a4b3ab8ea93",
+              "clue": "Film for which Jagjit Singh composed music",
+              "answer": "arth",
+              "normalized": "arth"
+            },
+            {
+              "id": "0125dd9e-df65-45ff-a56b-48fc35d86e03",
+              "clue": "A canine",
               "answer": "dog",
               "normalized": "dog"
             },
             {
-              "id": "6e9d353d-48f3-40c2-b176-096d7f659134",
-              "clue": "__ Gaiman, author of Coraline and Good Omens",
-              "answer": "neil",
-              "normalized": "neil"
+              "id": "111c6148-ff78-45ee-8254-62968a2b641e",
+              "clue": "You can't make a mud pie without this",
+              "answer": "dirt",
+              "normalized": "dirt"
             },
             {
-              "id": "4aa59b93-192b-4e70-a3db-4c84936a1092",
-              "clue": "Maroon someone with no way back home",
-              "answer": "strand",
-              "normalized": "strand"
+              "id": "a87b4b4a-0163-4d98-ae74-25a16e0d5464",
+              "clue": "End part of the gut in birds, fishes, reptiles",
+              "answer": "cloaca",
+              "normalized": "cloaca"
             },
             {
-              "id": "9440f012-08f5-434d-8c50-9bdb57ef7af4",
-              "clue": "Company that created Hello Kitty and her friends",
-              "answer": "sanrio",
-              "normalized": "sanrio"
+              "id": "5bf6d6e3-26e3-4e55-b58b-d16cbed0f4f4",
+              "clue": "Finely cut stone",
+              "answer": "ashlar",
+              "normalized": "ashlar"
             },
             {
-              "id": "bc40b372-eb6f-403c-aac1-12843eb51acf",
-              "clue": "Graduate degree focused on business management",
-              "answer": "mba",
-              "normalized": "mba"
+              "id": "b062401a-a14b-4c8b-a226-28f53ae17427",
+              "clue": "Deadly sin of desire",
+              "answer": "lust",
+              "normalized": "lust"
             },
             {
-              "id": "3829c0e4-2762-414f-ba60-410913f285ec",
-              "clue": "Titular Avatar in The Last Airbender",
-              "answer": "aang",
-              "normalized": "aang"
-            },
-            {
-              "id": "c9b6f3d3-7ac4-4a1c-8312-b2e4da3a8396",
-              "clue": "Lowest award of the Order of the British Empire",
-              "answer": "mbe",
-              "normalized": "mbe"
+              "id": "9f79b733-e860-4c10-bc81-d1d3bdc008bd",
+              "clue": "Noise made to quieten someone",
+              "answer": "shh",
+              "normalized": "shh"
             }
           ],
           "track": "PC|LenCinY2026M7D2F0V000"
@@ -88601,7 +88601,7 @@
             },
             {
               "id": "0ebb1319-15fd-4cd2-a3f8-10326f6c25a6",
-              "clue": "Sacrificial platform",
+              "clue": "Ceremonial offering table",
               "answer": "altar",
               "normalized": "altar"
             },
@@ -356443,7 +356443,7 @@
             },
             {
               "id": "0ebb1319-15fd-4cd2-a3f8-10326f6c25a6",
-              "clue": "Sacrificial platform",
+              "clue": "Ceremonial offering table",
               "answer": "altar",
               "normalized": "altar"
             },
@@ -380187,95 +380187,95 @@
           "track": "PC|LenCinY2021M5D15F0V000"
         },
         "mid": {
-          "puzzleId": "cef0e085-7d3d-4129-85c2-2097296d2021",
+          "puzzleId": "35f808ce-e93d-4237-8c20-ef8dd91871fe",
           "fase": 1,
           "size": 2,
           "status": 1,
           "version": 0,
           "answers": [
             {
-              "id": "54359445-d267-4537-996f-cccbc2459206",
-              "clue": "A river that flows into Pulicat Lake",
-              "answer": "arani",
-              "normalized": "arani"
+              "id": "d2d5c820-068c-4163-846d-7ebffdf6d93d",
+              "clue": "__ A Sketch, children's toy with a drawing screen",
+              "answer": "etch",
+              "normalized": "etch"
             },
             {
-              "id": "d66c19dd-c79e-4eea-8f5b-c004c4fc02ec",
-              "clue": "Flat wool hat first worn by the French",
-              "answer": "beret",
-              "normalized": "beret"
+              "id": "60791211-4aef-43c9-977a-a86fa3b518bb",
+              "clue": "Poetic laments recited during Muharram",
+              "answer": "noha",
+              "normalized": "noha"
             },
             {
-              "id": "6a529f3d-5131-4e10-b818-86ba8f5281ae",
-              "clue": "American code system for text in a computer",
-              "answer": "ascii",
-              "normalized": "ascii"
+              "id": "36a4e6d1-4f93-42f4-9058-3200a120e6d2",
+              "clue": "Music technique of quick changes between two notes",
+              "answer": "trills",
+              "normalized": "trills"
             },
             {
-              "id": "902879d4-36de-4a89-8f3b-2924d7eaa7a7",
-              "clue": "Book an Ola cab for many hours with this option",
-              "answer": "rentals",
-              "normalized": "rentals"
+              "id": "93389698-3ffd-4d1d-8f27-eeed3217acd1",
+              "clue": "__ of Swing, 80s track by Dire Straits",
+              "answer": "sultans",
+              "normalized": "sultans"
             },
             {
-              "id": "13fe0466-fd46-4146-ad0e-a5ea301b3c67",
-              "clue": "Past tense of undo",
-              "answer": "undid",
-              "normalized": "undid"
+              "id": "0918fee5-ce5f-4d33-a9ce-96acf4e795fd",
+              "clue": "Meat substitute made with wheat gluten",
+              "answer": "seitan",
+              "normalized": "seitan"
             },
             {
-              "id": "94e7999f-251a-4262-a13b-9e91fb43f810",
-              "clue": "Forehead, nose, and chin area",
-              "answer": "t-zone",
-              "normalized": "tzone"
+              "id": "1bc5ad36-4696-439c-aa5c-ca5281711d1b",
+              "clue": "Fifth Roman emperor, adopted son of Claudius",
+              "answer": "nero",
+              "normalized": "nero"
             },
             {
-              "id": "60c5c15d-93fd-4f57-bc5c-96ea24687006",
-              "clue": "Examples include Like a Prayer and When Doves Cry",
-              "answer": "songs",
-              "normalized": "songs"
+              "id": "4cccbb84-8588-41be-973d-a27b2b0c252a",
+              "clue": "From an acorn it __ to a mighty oak",
+              "answer": "grew",
+              "normalized": "grew"
             },
             {
-              "id": "65bd2f8b-b225-4b31-806a-7eb4da4f07d2",
-              "clue": "Leave, desert someone",
-              "answer": "abandon",
-              "normalized": "abandon"
+              "id": "1f64f85d-9d04-465e-ba59-1d8ab457584b",
+              "clue": "Tolkien's race of tree-like beings",
+              "answer": "ents",
+              "normalized": "ents"
             },
             {
-              "id": "47960951-67f0-4072-9ba3-4f9ee9c365cd",
-              "clue": "Taking it easy, not rushing around",
-              "answer": "resting",
-              "normalized": "resting"
+              "id": "3a34bfa0-a9ca-4a3e-8ff1-3299f49dff7c",
+              "clue": "Geometric shape of a donut",
+              "answer": "torus",
+              "normalized": "torus"
             },
             {
-              "id": "3caad2aa-ba58-47aa-9a20-d702321a8fad",
-              "clue": "Coin-operated games are found in these places",
-              "answer": "arcades",
-              "normalized": "arcades"
+              "id": "dda39c4a-de4e-4f84-8feb-1eec5136204f",
+              "clue": "Long thin country west of Bolivia and Argentina",
+              "answer": "chile",
+              "normalized": "chile"
             },
             {
-              "id": "6e9d353d-48f3-40c2-b176-096d7f659134",
-              "clue": "__ Gaiman, author of Coraline and Good Omens",
-              "answer": "neil",
-              "normalized": "neil"
+              "id": "9b47b8ff-df68-4603-89cc-6270b55cddcd",
+              "clue": "Stopping, ceasing",
+              "answer": "halting",
+              "normalized": "halting"
             },
             {
-              "id": "417ec153-a2a7-4369-bad9-28d5f3121fd0",
-              "clue": "Suffix used in medicine to name inflammations",
-              "answer": "itis",
-              "normalized": "itis"
+              "id": "2bfaf46b-785c-4358-bf2c-3c00ddea13e3",
+              "clue": "Not now, but in the future",
+              "answer": "later",
+              "normalized": "later"
             },
             {
-              "id": "e6e4fe4d-c080-490a-83f1-d0bc85f24f85",
-              "clue": "Grooves or ditches worn in paths or roads",
-              "answer": "ruts",
-              "normalized": "ruts"
+              "id": "abb0bb91-b2a6-42e4-8daf-43d864aec010",
+              "clue": "Catch in a trap",
+              "answer": "snare",
+              "normalized": "snare"
             },
             {
-              "id": "cba20bf5-aca4-45f8-8483-8b84bfcca309",
-              "clue": "First name of motor racing entrepreneur Ferrari",
-              "answer": "enzo",
-              "normalized": "enzo"
+              "id": "cb2d422c-787d-47e7-aa7f-07df1c03a416",
+              "clue": "Jon __, Game of Thrones character",
+              "answer": "snow",
+              "normalized": "snow"
             }
           ],
           "track": "PC|LenCinY2021M5D15F1V000"
@@ -393833,343 +393833,367 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-26",
+      "key": "2026-12-27",
       "year": 2026,
       "month": 12,
-      "day": 26,
+      "day": 27,
       "small": {
-        "puzzleId": "9af4e2ee-99a8-4d6a-8cca-1f72b7af2246",
+        "puzzleId": "cb0cf76a-5497-4452-afa3-9eb3e5969a54",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "37288f1b-434a-432a-b522-e3f29c37f557",
-            "clue": "__ Effect, Bioware's sci-fi franchise",
-            "answer": "mass",
-            "normalized": "mass"
+            "id": "3460291c-5de6-4e71-9db5-dc4e03c5043b",
+            "clue": "Gratuities given for good service",
+            "answer": "tips",
+            "normalized": "tips"
           },
           {
-            "id": "a3cf52b8-74f8-4bcb-b627-62b743a31b08",
-            "clue": "Political power or influence",
-            "answer": "clout",
-            "normalized": "clout"
+            "id": "119267d0-8ad5-4cc0-a711-3c7ca4119fc1",
+            "clue": "Shortened word for a big business",
+            "answer": "corp",
+            "normalized": "corp"
           },
           {
-            "id": "a186e7be-271a-417e-a513-c0dd26c79153",
-            "clue": "Small pore in the epidermis of a stem or leaf",
-            "answer": "stoma",
-            "normalized": "stoma"
+            "id": "ce21c176-ef14-4352-b14a-54fe7f88a2cb",
+            "clue": "Mixes by swishing a spoon around",
+            "answer": "stirs",
+            "normalized": "stirs"
           },
           {
-            "id": "d5ef8ebf-212a-4bd1-b60c-7ae4a9753ae1",
-            "clue": "Slightly open",
-            "answer": "ajar",
-            "normalized": "ajar"
+            "id": "d6296d41-a0b0-416b-aaaf-cb9578f66918",
+            "clue": "Word said at the end of a Christian prayer",
+            "answer": "amen",
+            "normalized": "amen"
           },
           {
-            "id": "85ce953b-f442-458a-a0d5-a0763111586b",
-            "clue": "Main ingredient for Appam batter",
-            "answer": "rice",
-            "normalized": "rice"
+            "id": "705e100c-4105-4b91-9837-c2ea46276da7",
+            "clue": "Water Pokemon who becomes Dewgong",
+            "answer": "seel",
+            "normalized": "seel"
           },
           {
-            "id": "ccb36487-f88a-4507-8714-dc31c0f95802",
-            "clue": "Masters of ceremonies, in short",
-            "answer": "mcs",
-            "normalized": "mcs"
+            "id": "2d55accb-bacf-47e3-b3db-27678350168f",
+            "clue": "Tata Group's massive IT services company",
+            "answer": "tcs",
+            "normalized": "tcs"
           },
           {
-            "id": "a91a326e-d97e-4b4f-b4f5-acfaa8678a09",
-            "clue": "Where a priest or pastor stands to give communion",
-            "answer": "altar",
-            "normalized": "altar"
+            "id": "85307591-681f-4ee2-84f0-c1f602f08c11",
+            "clue": "\"I\"s in Greek",
+            "answer": "iotas",
+            "normalized": "iotas"
           },
           {
-            "id": "88ba447b-2373-4823-8a8b-49eb0f0c7039",
-            "clue": "Semolina used to make Pani Puri puris",
-            "answer": "sooji",
-            "normalized": "sooji"
+            "id": "a2c1bce2-b498-4f74-a9bc-cc7b496ea872",
+            "clue": "Word seen before number and after Optimus",
+            "answer": "prime",
+            "normalized": "prime"
           },
           {
-            "id": "4b0b00aa-3bfb-41b0-a79a-2b75dfa7e607",
-            "clue": "Shrub used to tan leather and in the spice za'atar",
-            "answer": "sumac",
-            "normalized": "sumac"
+            "id": "70215f38-4cfb-42eb-a747-b0115671ee1f",
+            "clue": "Shopping trip involving lots of spending",
+            "answer": "spree",
+            "normalized": "spree"
           },
           {
-            "id": "3567d66c-b166-4671-b510-0bb3dc0964b7",
-            "clue": "Unladen weight of a vehicle",
-            "answer": "tare",
-            "normalized": "tare"
+            "id": "bf513f58-bdf9-4a46-aec8-654e496525a8",
+            "clue": "Saturday Night Live, in short",
+            "answer": "snl",
+            "normalized": "snl"
           }
         ],
-        "track": "PC|LenCinY2026M12D26F0V000"
+        "track": "PC|LenCinY2026M12D27F0V000"
       },
       "mid": {
-        "puzzleId": "8d81da0d-ed32-404b-a9f9-89df98297024",
+        "puzzleId": "88e5a9fd-1576-4f91-8199-c7f9fed1caf7",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "0382e7c3-89ca-4c18-9e16-a0eaa75eb59a",
-            "clue": "Most pleasant, politest person",
-            "answer": "nicest",
-            "normalized": "nicest"
+            "id": "eaa49752-613a-4c57-a445-34dff38ce00b",
+            "clue": "An eighth of a circle",
+            "answer": "octant",
+            "normalized": "octant"
           },
           {
-            "id": "f34e6ba5-ef1d-4922-99b3-7b3df52ade3a",
-            "clue": "Doting fan or admirer",
-            "answer": "adorer",
-            "normalized": "adorer"
+            "id": "286d4dd6-5985-4e59-beff-3fb55857f0d4",
+            "clue": "Preponing the trip means we leave ___",
+            "answer": "sooner",
+            "normalized": "sooner"
           },
           {
-            "id": "8ab31cf1-6611-4d0a-8a77-bd564a8b0304",
-            "clue": "An entire set of DNA instructions",
-            "answer": "genome",
-            "normalized": "genome"
+            "id": "578081bb-25e9-41a4-90ea-af1647f30dc7",
+            "clue": "Matted, tangled hair",
+            "answer": "knotted",
+            "normalized": "knotted"
           },
           {
-            "id": "f66b5a08-174b-4938-87b3-f81feba4e5e3",
-            "clue": "__ Ababa, capital city of Ethiopia",
-            "answer": "addis",
-            "normalized": "addis"
+            "id": "bc2226c2-feeb-4e18-9adf-5fafc5821e3c",
+            "clue": "Australian Football League, in short",
+            "answer": "afl",
+            "normalized": "afl"
           },
           {
-            "id": "d1d32b9c-2265-4a54-9478-76f60e0c7725",
-            "clue": "Ballerina's shoe for balancing on their toes",
-            "answer": "pointe",
-            "normalized": "pointe"
+            "id": "891f31b7-ca61-4150-bad3-627ede62ff38",
+            "clue": "Abbreviation for regular business operations",
+            "answer": "bau",
+            "normalized": "bau"
           },
           {
-            "id": "d1f462a9-0d8e-4f54-a4b5-a4574c64feff",
-            "clue": "Recorded history, chronicles, archives",
-            "answer": "annals",
-            "normalized": "annals"
+            "id": "5f24a069-62c8-45cf-8b1a-9b1a4ba4aab8",
+            "clue": "To replace products that sold out",
+            "answer": "restock",
+            "normalized": "restock"
           },
           {
-            "id": "7d3cf72c-71e4-498d-9daa-e7e993961865",
-            "clue": "Third __ burn, severe injury requiring skin grafts",
-            "answer": "degree",
-            "normalized": "degree"
+            "id": "ab6a7895-1cce-4517-b0d5-7c0ef1577a29",
+            "clue": "Reapply the undersides of a shoe",
+            "answer": "resole",
+            "normalized": "resole"
           },
           {
-            "id": "4cd5dc0e-f3ff-416b-bafa-e22d9f415a8c",
-            "clue": "The King Cobra is also called ___ Raj",
-            "answer": "nag",
-            "normalized": "nag"
+            "id": "371c4a61-f7e0-4cd5-af52-977cb7bcd208",
+            "clue": "Thin posts driven through the hearts of vampires",
+            "answer": "stakes",
+            "normalized": "stakes"
           },
           {
-            "id": "02b7ef22-9502-4492-8930-6e856069832e",
-            "clue": "Lenovo range of tablets designed for home users",
-            "answer": "ideapad",
-            "normalized": "ideapad"
+            "id": "d624f3ee-91a7-41e7-8104-b71bd4ffaa90",
+            "clue": "First name of title character in Schindler's List",
+            "answer": "oskar",
+            "normalized": "oskar"
           },
           {
-            "id": "3165029d-b6a0-4a90-9453-5db30e85ce7c",
-            "clue": "Accept or disregard wrongdoings",
-            "answer": "condone",
-            "normalized": "condone"
+            "id": "e2c79ef2-fa64-4295-a718-8aca850631c2",
+            "clue": "Bestows or grants a title",
+            "answer": "confers",
+            "normalized": "confers"
           },
           {
-            "id": "eb4169dc-59da-4af4-ac9e-fc30b4554ffa",
-            "clue": "Wearing away, grinding down, like a cliff's edge",
-            "answer": "eroding",
-            "normalized": "eroding"
+            "id": "c76649ba-788c-46ec-a1ad-c7dc85d6dcf9",
+            "clue": "Group of pliers, wrenches, screwdrivers",
+            "answer": "tool set",
+            "normalized": "toolset"
           },
           {
-            "id": "41146195-6ff1-42cb-92ac-cff81f12c193",
-            "clue": "Small group or one-to-one tuition at university",
-            "answer": "seminar",
-            "normalized": "seminar"
+            "id": "2d3ddda4-3807-42da-a4c8-2d13cedb2b5b",
+            "clue": "Carpenter, fire, bullet or pharaoh",
+            "answer": "ant",
+            "normalized": "ant"
           },
           {
-            "id": "72ac948d-bce5-4a6f-b8ec-abf922e5b1e4",
-            "clue": "Temporary table supported by sloping tower legs",
-            "answer": "trestle",
-            "normalized": "trestle"
+            "id": "79c49dbe-7a8a-4f88-9873-5105e99b7d43",
+            "clue": "Simple and light laptop from around 2007-2012",
+            "answer": "netbook",
+            "normalized": "netbook"
           },
           {
-            "id": "c3eb9218-573b-41fe-ad72-bb965e2a0cb4",
-            "clue": "Direction halfway between east and southeast",
-            "answer": "ese",
-            "normalized": "ese"
+            "id": "94a0171f-a5cc-4948-862d-d4444b37834a",
+            "clue": "Harry Potter's preferred type of tart",
+            "answer": "treacle",
+            "normalized": "treacle"
+          },
+          {
+            "id": "6d07a83c-fc58-4b9a-9efc-a02e9190f547",
+            "clue": "Male counterparts to duchesses",
+            "answer": "dukes",
+            "normalized": "dukes"
+          },
+          {
+            "id": "aa9d38d2-f048-4616-a3d6-e7ac17fcfab1",
+            "clue": "US agency tasked with security at airports",
+            "answer": "tsa",
+            "normalized": "tsa"
           }
         ],
-        "track": "PC|LenCinY2026M12D26F1V000"
+        "track": "PC|LenCinY2026M12D27F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-26",
+      "key": "2026-12-27",
       "year": 2026,
       "month": 12,
-      "day": 26,
+      "day": 27,
       "small": {
-        "puzzleId": "9af4e2ee-99a8-4d6a-8cca-1f72b7af2246",
+        "puzzleId": "cb0cf76a-5497-4452-afa3-9eb3e5969a54",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "37288f1b-434a-432a-b522-e3f29c37f557",
-            "clue": "__ Effect, Bioware's sci-fi franchise",
-            "answer": "mass",
-            "normalized": "mass"
+            "id": "3460291c-5de6-4e71-9db5-dc4e03c5043b",
+            "clue": "Gratuities given for good service",
+            "answer": "tips",
+            "normalized": "tips"
           },
           {
-            "id": "a3cf52b8-74f8-4bcb-b627-62b743a31b08",
-            "clue": "Political power or influence",
-            "answer": "clout",
-            "normalized": "clout"
+            "id": "119267d0-8ad5-4cc0-a711-3c7ca4119fc1",
+            "clue": "Shortened word for a big business",
+            "answer": "corp",
+            "normalized": "corp"
           },
           {
-            "id": "a186e7be-271a-417e-a513-c0dd26c79153",
-            "clue": "Small pore in the epidermis of a stem or leaf",
-            "answer": "stoma",
-            "normalized": "stoma"
+            "id": "ce21c176-ef14-4352-b14a-54fe7f88a2cb",
+            "clue": "Mixes by swishing a spoon around",
+            "answer": "stirs",
+            "normalized": "stirs"
           },
           {
-            "id": "d5ef8ebf-212a-4bd1-b60c-7ae4a9753ae1",
-            "clue": "Slightly open",
-            "answer": "ajar",
-            "normalized": "ajar"
+            "id": "d6296d41-a0b0-416b-aaaf-cb9578f66918",
+            "clue": "Word said at the end of a Christian prayer",
+            "answer": "amen",
+            "normalized": "amen"
           },
           {
-            "id": "85ce953b-f442-458a-a0d5-a0763111586b",
-            "clue": "Main ingredient for Appam batter",
-            "answer": "rice",
-            "normalized": "rice"
+            "id": "705e100c-4105-4b91-9837-c2ea46276da7",
+            "clue": "Water Pokemon who becomes Dewgong",
+            "answer": "seel",
+            "normalized": "seel"
           },
           {
-            "id": "ccb36487-f88a-4507-8714-dc31c0f95802",
-            "clue": "Masters of ceremonies, in short",
-            "answer": "mcs",
-            "normalized": "mcs"
+            "id": "2d55accb-bacf-47e3-b3db-27678350168f",
+            "clue": "Tata Group's massive IT services company",
+            "answer": "tcs",
+            "normalized": "tcs"
           },
           {
-            "id": "a91a326e-d97e-4b4f-b4f5-acfaa8678a09",
-            "clue": "Where a priest or pastor stands to give communion",
-            "answer": "altar",
-            "normalized": "altar"
+            "id": "85307591-681f-4ee2-84f0-c1f602f08c11",
+            "clue": "\"I\"s in Greek",
+            "answer": "iotas",
+            "normalized": "iotas"
           },
           {
-            "id": "88ba447b-2373-4823-8a8b-49eb0f0c7039",
-            "clue": "Semolina used to make Pani Puri puris",
-            "answer": "sooji",
-            "normalized": "sooji"
+            "id": "a2c1bce2-b498-4f74-a9bc-cc7b496ea872",
+            "clue": "Word seen before number and after Optimus",
+            "answer": "prime",
+            "normalized": "prime"
           },
           {
-            "id": "4b0b00aa-3bfb-41b0-a79a-2b75dfa7e607",
-            "clue": "Shrub used to tan leather and in the spice za'atar",
-            "answer": "sumac",
-            "normalized": "sumac"
+            "id": "70215f38-4cfb-42eb-a747-b0115671ee1f",
+            "clue": "Shopping trip involving lots of spending",
+            "answer": "spree",
+            "normalized": "spree"
           },
           {
-            "id": "3567d66c-b166-4671-b510-0bb3dc0964b7",
-            "clue": "Unladen weight of a vehicle",
-            "answer": "tare",
-            "normalized": "tare"
+            "id": "bf513f58-bdf9-4a46-aec8-654e496525a8",
+            "clue": "Saturday Night Live, in short",
+            "answer": "snl",
+            "normalized": "snl"
           }
         ],
-        "track": "PC|LenCinY2026M12D26F0V000"
+        "track": "PC|LenCinY2026M12D27F0V000"
       },
       "mid": {
-        "puzzleId": "8d81da0d-ed32-404b-a9f9-89df98297024",
+        "puzzleId": "88e5a9fd-1576-4f91-8199-c7f9fed1caf7",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "0382e7c3-89ca-4c18-9e16-a0eaa75eb59a",
-            "clue": "Most pleasant, politest person",
-            "answer": "nicest",
-            "normalized": "nicest"
+            "id": "eaa49752-613a-4c57-a445-34dff38ce00b",
+            "clue": "An eighth of a circle",
+            "answer": "octant",
+            "normalized": "octant"
           },
           {
-            "id": "f34e6ba5-ef1d-4922-99b3-7b3df52ade3a",
-            "clue": "Doting fan or admirer",
-            "answer": "adorer",
-            "normalized": "adorer"
+            "id": "286d4dd6-5985-4e59-beff-3fb55857f0d4",
+            "clue": "Preponing the trip means we leave ___",
+            "answer": "sooner",
+            "normalized": "sooner"
           },
           {
-            "id": "8ab31cf1-6611-4d0a-8a77-bd564a8b0304",
-            "clue": "An entire set of DNA instructions",
-            "answer": "genome",
-            "normalized": "genome"
+            "id": "578081bb-25e9-41a4-90ea-af1647f30dc7",
+            "clue": "Matted, tangled hair",
+            "answer": "knotted",
+            "normalized": "knotted"
           },
           {
-            "id": "f66b5a08-174b-4938-87b3-f81feba4e5e3",
-            "clue": "__ Ababa, capital city of Ethiopia",
-            "answer": "addis",
-            "normalized": "addis"
+            "id": "bc2226c2-feeb-4e18-9adf-5fafc5821e3c",
+            "clue": "Australian Football League, in short",
+            "answer": "afl",
+            "normalized": "afl"
           },
           {
-            "id": "d1d32b9c-2265-4a54-9478-76f60e0c7725",
-            "clue": "Ballerina's shoe for balancing on their toes",
-            "answer": "pointe",
-            "normalized": "pointe"
+            "id": "891f31b7-ca61-4150-bad3-627ede62ff38",
+            "clue": "Abbreviation for regular business operations",
+            "answer": "bau",
+            "normalized": "bau"
           },
           {
-            "id": "d1f462a9-0d8e-4f54-a4b5-a4574c64feff",
-            "clue": "Recorded history, chronicles, archives",
-            "answer": "annals",
-            "normalized": "annals"
+            "id": "5f24a069-62c8-45cf-8b1a-9b1a4ba4aab8",
+            "clue": "To replace products that sold out",
+            "answer": "restock",
+            "normalized": "restock"
           },
           {
-            "id": "7d3cf72c-71e4-498d-9daa-e7e993961865",
-            "clue": "Third __ burn, severe injury requiring skin grafts",
-            "answer": "degree",
-            "normalized": "degree"
+            "id": "ab6a7895-1cce-4517-b0d5-7c0ef1577a29",
+            "clue": "Reapply the undersides of a shoe",
+            "answer": "resole",
+            "normalized": "resole"
           },
           {
-            "id": "4cd5dc0e-f3ff-416b-bafa-e22d9f415a8c",
-            "clue": "The King Cobra is also called ___ Raj",
-            "answer": "nag",
-            "normalized": "nag"
+            "id": "371c4a61-f7e0-4cd5-af52-977cb7bcd208",
+            "clue": "Thin posts driven through the hearts of vampires",
+            "answer": "stakes",
+            "normalized": "stakes"
           },
           {
-            "id": "02b7ef22-9502-4492-8930-6e856069832e",
-            "clue": "Lenovo range of tablets designed for home users",
-            "answer": "ideapad",
-            "normalized": "ideapad"
+            "id": "d624f3ee-91a7-41e7-8104-b71bd4ffaa90",
+            "clue": "First name of title character in Schindler's List",
+            "answer": "oskar",
+            "normalized": "oskar"
           },
           {
-            "id": "3165029d-b6a0-4a90-9453-5db30e85ce7c",
-            "clue": "Accept or disregard wrongdoings",
-            "answer": "condone",
-            "normalized": "condone"
+            "id": "e2c79ef2-fa64-4295-a718-8aca850631c2",
+            "clue": "Bestows or grants a title",
+            "answer": "confers",
+            "normalized": "confers"
           },
           {
-            "id": "eb4169dc-59da-4af4-ac9e-fc30b4554ffa",
-            "clue": "Wearing away, grinding down, like a cliff's edge",
-            "answer": "eroding",
-            "normalized": "eroding"
+            "id": "c76649ba-788c-46ec-a1ad-c7dc85d6dcf9",
+            "clue": "Group of pliers, wrenches, screwdrivers",
+            "answer": "tool set",
+            "normalized": "toolset"
           },
           {
-            "id": "41146195-6ff1-42cb-92ac-cff81f12c193",
-            "clue": "Small group or one-to-one tuition at university",
-            "answer": "seminar",
-            "normalized": "seminar"
+            "id": "2d3ddda4-3807-42da-a4c8-2d13cedb2b5b",
+            "clue": "Carpenter, fire, bullet or pharaoh",
+            "answer": "ant",
+            "normalized": "ant"
           },
           {
-            "id": "72ac948d-bce5-4a6f-b8ec-abf922e5b1e4",
-            "clue": "Temporary table supported by sloping tower legs",
-            "answer": "trestle",
-            "normalized": "trestle"
+            "id": "79c49dbe-7a8a-4f88-9873-5105e99b7d43",
+            "clue": "Simple and light laptop from around 2007-2012",
+            "answer": "netbook",
+            "normalized": "netbook"
           },
           {
-            "id": "c3eb9218-573b-41fe-ad72-bb965e2a0cb4",
-            "clue": "Direction halfway between east and southeast",
-            "answer": "ese",
-            "normalized": "ese"
+            "id": "94a0171f-a5cc-4948-862d-d4444b37834a",
+            "clue": "Harry Potter's preferred type of tart",
+            "answer": "treacle",
+            "normalized": "treacle"
+          },
+          {
+            "id": "6d07a83c-fc58-4b9a-9efc-a02e9190f547",
+            "clue": "Male counterparts to duchesses",
+            "answer": "dukes",
+            "normalized": "dukes"
+          },
+          {
+            "id": "aa9d38d2-f048-4616-a3d6-e7ac17fcfab1",
+            "clue": "US agency tasked with security at airports",
+            "answer": "tsa",
+            "normalized": "tsa"
           }
         ],
-        "track": "PC|LenCinY2026M12D26F1V000"
+        "track": "PC|LenCinY2026M12D27F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394375,21 +394399,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "48MQfr1x7YdQJKXcAJT+QXITuJGu755i43gJXV79u0ToCim9QKRTAOEq7zH3tY0CJSYiZKs4OiOYkM8h12nGBGSGYl2Q+NfnO2q9jgRO/XqFVuo0YCW8M7VBeaeZkNheOQ8A6XYtfcAfYQ8aTh40rvNPGOsQ6oclSTOUcVsqa98nu+zh3QttzBjjXOvVSmKsxyb7xudaB4WIurAI9F1DOh1MnDzsiUr7F0o3ADlYTUD9nZCSxFxD/Zg9sAjcudOpgpWgWDaTfQbRslyQfkrKXicY6e1eJ2IUSo17wPluvHo="
+        "OzQKnQI3G88GpFP6oUhwj2lM7ml2MKXgaxH4wzMzIvTTdB1WHD+q5f49ot43giYOX6IaFQo2eFsx92yLhSdzcbhgDpe2wc6m1ZlQxFEImiRNUoZkkyavfIIcP8Gn3UcaT6zPsAecZIJYJj2UrVaZgzgMZeP5JTihvwcEMdK2F+cwUMB7z9GmrWzQTEU2QQtaSiAvvtQFMPVlbPGR3hoKw1V7e0sXYJIz29RDmbjz07B43sX3CA0brEzYNTMDQe2BCE3rEkm+v3jYjIpQLJ39q46nrX6thWTBINNHGTSiC1U="
       ]
     },
     "decrypted": {
-      "Id": "7bbe6ea7-133f-43f8-a562-35169fd3304e",
-      "Date": "2026-12-26T00:00:00Z",
+      "Id": "7c54ad48-f130-4621-a8f9-ca69ebcc2771",
+      "Date": "2026-12-27T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "finch",
-      "NormalizedPassword": "finch",
+      "Password": "reply",
+      "NormalizedPassword": "reply",
       "MaxGuesses": 6,
-      "Version": 2,
+      "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-26T04:35:45.8210000+05:30",
-    "hash": "c9ef93a6c7bdb60e0aa6b104bbef9a91",
+    "dtu": "2026-12-27T03:42:09.8930000+05:30",
+    "hash": "424e6c1dbf7c8edbf5bc8e2fba35d2d1",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
