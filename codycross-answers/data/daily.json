@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T22:31:53.122Z",
+  "generatedAt": "2026-12-29T02:01:05.043Z",
   "today": {
     "year": 2026,
     "month": 12,
-    "day": 28
+    "day": 29
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 52
+        "QuantidadeDeFases": 56
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -3085,7 +3085,7 @@
           "answers": [
             {
               "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
-              "clue": "Initialism for database management systems",
+              "clue": "Initialism for database management system",
               "answer": "dbms",
               "normalized": "dbms"
             },
@@ -36501,7 +36501,7 @@
             },
             {
               "id": "49fd50d5-ff8a-4f93-a605-be3f7f01dbe0",
-              "clue": "Goes without food for religious reasons",
+              "clue": "Goes without food for medical reasons",
               "answer": "fasts",
               "normalized": "fasts"
             },
@@ -37275,7 +37275,7 @@
           "answers": [
             {
               "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
-              "clue": "Initialism for database management systems",
+              "clue": "Initialism for database management system",
               "answer": "dbms",
               "normalized": "dbms"
             },
@@ -41405,7 +41405,7 @@
             },
             {
               "id": "7217d123-ea2f-4831-a617-58fd093adefc",
-              "clue": "Garden tools for straightening lawn boundaries",
+              "clue": "Garden tools for trimming lawn boundaries",
               "answer": "edgers",
               "normalized": "edgers"
             },
@@ -44899,7 +44899,7 @@
           "answers": [
             {
               "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
-              "clue": "Initialism for database management systems",
+              "clue": "Initialism for database management system",
               "answer": "dbms",
               "normalized": "dbms"
             },
@@ -52229,7 +52229,7 @@
           "answers": [
             {
               "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
-              "clue": "Initialism for database management systems",
+              "clue": "Initialism for database management system",
               "answer": "dbms",
               "normalized": "dbms"
             },
@@ -92987,7 +92987,7 @@
           "answers": [
             {
               "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
-              "clue": "Initialism for database management systems",
+              "clue": "Initialism for database management system",
               "answer": "dbms",
               "normalized": "dbms"
             },
@@ -121497,7 +121497,7 @@
             },
             {
               "id": "7217d123-ea2f-4831-a617-58fd093adefc",
-              "clue": "Garden tools for straightening lawn boundaries",
+              "clue": "Garden tools for trimming lawn boundaries",
               "answer": "edgers",
               "normalized": "edgers"
             },
@@ -123257,7 +123257,7 @@
           "answers": [
             {
               "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
-              "clue": "Initialism for database management systems",
+              "clue": "Initialism for database management system",
               "answer": "dbms",
               "normalized": "dbms"
             },
@@ -161753,7 +161753,7 @@
             },
             {
               "id": "7217d123-ea2f-4831-a617-58fd093adefc",
-              "clue": "Garden tools for straightening lawn boundaries",
+              "clue": "Garden tools for trimming lawn boundaries",
               "answer": "edgers",
               "normalized": "edgers"
             },
@@ -177207,7 +177207,7 @@
           "answers": [
             {
               "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
-              "clue": "Initialism for database management systems",
+              "clue": "Initialism for database management system",
               "answer": "dbms",
               "normalized": "dbms"
             },
@@ -197593,7 +197593,7 @@
           "answers": [
             {
               "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
-              "clue": "Initialism for database management systems",
+              "clue": "Initialism for database management system",
               "answer": "dbms",
               "normalized": "dbms"
             },
@@ -257749,7 +257749,7 @@
             },
             {
               "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
-              "clue": "Initialism for database management systems",
+              "clue": "Initialism for database management system",
               "answer": "dbms",
               "normalized": "dbms"
             },
@@ -273767,7 +273767,7 @@
             },
             {
               "id": "28e05406-be45-4ec1-897b-1ad67b48954d",
-              "clue": "Three-lettered soccer chant",
+              "clue": "Three-letter football chant",
               "answer": "ole",
               "normalized": "ole"
             },
@@ -289293,7 +289293,7 @@
           "answers": [
             {
               "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
-              "clue": "Initialism for database management systems",
+              "clue": "Initialism for database management system",
               "answer": "dbms",
               "normalized": "dbms"
             },
@@ -290533,7 +290533,7 @@
             },
             {
               "id": "aea72621-5c33-4bbb-bce5-3b644201bc2a",
-              "clue": "Alphabetic sequence, ar __ tee",
+              "clue": "Alphabetic sequence, \"ar, __, tee\"",
               "answer": "ess",
               "normalized": "ess"
             },
@@ -356443,7 +356443,7 @@
             },
             {
               "id": "0ebb1319-15fd-4cd2-a3f8-10326f6c25a6",
-              "clue": "Sacrificial platform",
+              "clue": "Ceremonial offering table",
               "answer": "altar",
               "normalized": "altar"
             },
@@ -356777,7 +356777,7 @@
           "answers": [
             {
               "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
-              "clue": "Initialism for database management systems",
+              "clue": "Initialism for database management system",
               "answer": "dbms",
               "normalized": "dbms"
             },
@@ -384219,7 +384219,7 @@
           "answers": [
             {
               "id": "ce31da9a-62eb-4a2e-9fe6-4ba08e9ea759",
-              "clue": "Initialism for database management systems",
+              "clue": "Initialism for database management system",
               "answer": "dbms",
               "normalized": "dbms"
             },
@@ -393833,403 +393833,367 @@
       }
     ],
     "todayEntry": {
-      "key": "2026-12-28",
+      "key": "2026-12-29",
       "year": 2026,
       "month": 12,
-      "day": 28,
+      "day": 29,
       "small": {
-        "puzzleId": "56fcbb15-a598-4fee-b2b4-6ba4400a7a4d",
+        "puzzleId": "91d056c9-a0af-44d9-be72-097c4b7528b0",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "8a8bea18-8e39-4d53-86c8-1e9d07af35be",
-            "clue": "Cleopatra was familiar with these Egyptian cobras",
-            "answer": "asps",
-            "normalized": "asps"
+            "id": "ec06070d-7d79-464a-ae5a-46229411025a",
+            "clue": "At the earliest opportunity",
+            "answer": "asap",
+            "normalized": "asap"
           },
           {
-            "id": "8cc4f3cf-05d3-4b92-81d5-a2fc374407b0",
-            "clue": "Dwarf planet in an asteroid belt near Mars",
-            "answer": "ceres",
-            "normalized": "ceres"
+            "id": "c969bd74-136e-4dc8-8bd5-d6e19f611d57",
+            "clue": "Devdas's childhood love, not Chandramukhi",
+            "answer": "paro",
+            "normalized": "paro"
           },
           {
-            "id": "6b4b49bb-8c98-416a-a2eb-ad0d626e44db",
-            "clue": "Where Lucifer fell from",
-            "answer": "heaven",
-            "normalized": "heaven"
+            "id": "f2b0634d-bfcd-4f9b-a136-c5f2280c0c42",
+            "clue": "IIMB's one-year MBA for professionals",
+            "answer": "epgp",
+            "normalized": "epgp"
           },
           {
-            "id": "1e33f703-9ad8-4c42-876d-1c952e3f2f6b",
-            "clue": "Counsel, nugget of wisdom",
-            "answer": "advice",
-            "normalized": "advice"
+            "id": "14b5f315-88a2-4c3b-84ff-be53c50e71e2",
+            "clue": "Strait between India and Sri Lanka",
+            "answer": "palk",
+            "normalized": "palk"
           },
           {
-            "id": "f58c2faa-0fb1-48b8-91b1-71d414b77c4a",
-            "clue": "Grim __, personification of death with a scythe",
-            "answer": "reaper",
-            "normalized": "reaper"
+            "id": "5a943656-c50e-42be-aaf7-c10596765b45",
+            "clue": "Call Me By Your Name character played by Chalamet",
+            "answer": "elio",
+            "normalized": "elio"
           },
           {
-            "id": "5cbf60a2-3309-4781-8210-5f0c5b06bfa1",
-            "clue": "Comic book judge from Mega-City One",
-            "answer": "dredd",
-            "normalized": "dredd"
+            "id": "49621813-666b-475c-86c8-ba42ee438585",
+            "clue": "Name of the Flintstones' pet",
+            "answer": "dino",
+            "normalized": "dino"
           },
           {
-            "id": "09289f4c-40fb-4918-9911-e02289ebc0b0",
-            "clue": "Son of Zeus and Hera in Greek mythology",
-            "answer": "ares",
-            "normalized": "ares"
+            "id": "049564f4-315a-477d-905c-61352c7255d2",
+            "clue": "Imitate a simian",
+            "answer": "ape",
+            "normalized": "ape"
           },
           {
-            "id": "c8cce960-4a19-403e-bc5c-f6c31bc1b29c",
-            "clue": "Preserved and tangy dish made from a vegetable",
-            "answer": "achar",
-            "normalized": "achar"
+            "id": "ce3d0886-52ab-4cbe-a8d9-22531d140b5f",
+            "clue": "Weakened, drained of power",
+            "answer": "sapped",
+            "normalized": "sapped"
           },
           {
-            "id": "22d7e07d-3665-48e3-87ab-4fc9756e4eda",
-            "clue": "Ranked as a stronger player in a tennis tournament",
-            "answer": "seeded",
-            "normalized": "seeded"
+            "id": "529e7567-7ff8-47c0-88fa-810cea59e2dd",
+            "clue": "Great Tibetan sheep found in Hemis National Park",
+            "answer": "argali",
+            "normalized": "argali"
           },
           {
-            "id": "e7db113a-619e-42a4-9314-eaa4837f9c11",
-            "clue": "River that originates near Kalsubai",
-            "answer": "pravara",
-            "normalized": "pravara"
+            "id": "e58cda6a-8f87-48fa-8f32-39012868d6ff",
+            "clue": "Plain French fabric of woven cotton",
+            "answer": "poplin",
+            "normalized": "poplin"
           },
           {
-            "id": "1b85f12a-8769-45d4-90e0-dedd00ad7fe6",
-            "clue": "Snake-like Pokemon who's in a feud with Zangoose",
-            "answer": "seviper",
-            "normalized": "seviper"
-          },
-          {
-            "id": "53c48c37-9137-454e-83c1-625389ddbc6d",
-            "clue": "To withdraw from an organisation; political",
-            "answer": "secede",
-            "normalized": "secede"
-          },
-          {
-            "id": "207c96f6-0661-48cd-8212-7ea0e3388a77",
-            "clue": "Smart students who supposedly lack social skills",
-            "answer": "nerds",
-            "normalized": "nerds"
+            "id": "dd155cad-72f0-4d46-9558-0faed5a5d22f",
+            "clue": "Photographer and 1970s-80s actor Stark",
+            "answer": "koo",
+            "normalized": "koo"
           }
         ],
-        "track": "PC|LenCinY2026M12D28F0V000"
+        "track": "PC|LenCinY2026M12D29F0V000"
       },
       "mid": {
-        "puzzleId": "f755afe0-3fa9-4dad-9359-b44ab2662eb1",
+        "puzzleId": "abb19bfc-f000-4cca-a2a4-e3972cf217e0",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "39595c15-ccf7-4ac7-a2e0-130588333744",
-            "clue": "Leather straps gripped tightly by a horse rider",
-            "answer": "reins",
-            "normalized": "reins"
+            "id": "3568dba6-4c08-4578-ae2a-1b2c70cafab4",
+            "clue": "1940s jazz music associated with Charlie Parker",
+            "answer": "bebop",
+            "normalized": "bebop"
           },
           {
-            "id": "69c5c3a1-4389-4eb6-974f-6f07060c0b59",
-            "clue": "Nut that is used to make marzipan",
-            "answer": "almond",
-            "normalized": "almond"
+            "id": "5bb71528-7324-4d6c-b9cd-404465e763f6",
+            "clue": "Brazilian star who played for Chennaiyin FC",
+            "answer": "elano",
+            "normalized": "elano"
           },
           {
-            "id": "93aebba0-7678-49a8-8f3f-b9686408b697",
-            "clue": "Groups of two",
-            "answer": "in pairs",
-            "normalized": "inpairs"
+            "id": "7b135d28-efec-4e37-be51-5b5ddd976331",
+            "clue": "Coloured dot worn on the foreheads of Hindus",
+            "answer": "bindi",
+            "normalized": "bindi"
           },
           {
-            "id": "39d05248-da1b-4bf7-889a-34a2a35bf6cd",
-            "clue": "Fleur de __, prized hand-harvested French sea salt",
-            "answer": "sel",
-            "normalized": "sel"
+            "id": "3aad2205-f47b-4df4-b679-64fd1b4b4868",
+            "clue": "Looking sceptically at something",
+            "answer": "askance",
+            "normalized": "askance"
           },
           {
-            "id": "b08fb2ba-d7da-48b9-9542-c571fff61e79",
-            "clue": "Central intelligence agency, initialism",
-            "answer": "cia",
-            "normalized": "cia"
+            "id": "9c14248e-4611-4b73-9645-4e74cc3d6f0b",
+            "clue": "Broke the rules",
+            "answer": "cheated",
+            "normalized": "cheated"
           },
           {
-            "id": "70dae917-1a87-40b0-8cdf-9f2f9f9f5465",
-            "clue": "A travel document that is sent by email",
-            "answer": "e ticket",
-            "normalized": "eticket"
+            "id": "650a2d6f-84e5-4a3c-aecf-30ed768b5684",
+            "clue": "Racing sport with small four-wheeled cars",
+            "answer": "karting",
+            "normalized": "karting"
           },
           {
-            "id": "4252de4a-3d74-4052-9352-a0449f1ed3bf",
-            "clue": "Mother __, nun who won the Nobel Peace Prize",
-            "answer": "teresa",
-            "normalized": "teresa"
+            "id": "caeaabe2-4ae5-4d95-afce-9abd925774c5",
+            "clue": "Jump in ballet",
+            "answer": "jete",
+            "normalized": "jete"
           },
           {
-            "id": "b88a317a-47f5-4cfd-bd9b-b63d72b3136e",
-            "clue": "Short, simple song or poem",
-            "answer": "ditty",
-            "normalized": "ditty"
+            "id": "e6277751-4df8-46d8-9167-f343ac6db449",
+            "clue": "Dwarf planet with a moon called Dysnomia",
+            "answer": "eris",
+            "normalized": "eris"
           },
           {
-            "id": "fe39906d-95db-4b06-a256-72924bc54a5e",
-            "clue": "Salary increase",
-            "answer": "raise",
-            "normalized": "raise"
+            "id": "c38a0a62-5fd8-4f89-b9d7-e971bf3c7d02",
+            "clue": "The Terminator's promise at end of film, \"I'll __\"",
+            "answer": "be back",
+            "normalized": "beback"
           },
           {
-            "id": "8aeb6327-383d-475b-a8ed-8df980b35a83",
-            "clue": "L'Oréal's strong hairspray in a golden can",
-            "answer": "elnett",
-            "normalized": "elnett"
+            "id": "590b98d1-bc41-47da-a796-6420561556c6",
+            "clue": "Son of Shaphat and disciple of Elijah",
+            "answer": "elisha",
+            "normalized": "elisha"
           },
           {
-            "id": "1c24a822-5f72-43a7-893a-6baae43ec74c",
-            "clue": "Implicit, unsaid",
-            "answer": "implied",
-            "normalized": "implied"
+            "id": "241afe74-451f-481d-9fad-ba68ff408cad",
+            "clue": "Job held by father in Mary Poppins books",
+            "answer": "banker",
+            "normalized": "banker"
           },
           {
-            "id": "5c10d7a6-fdd5-4fb3-9a45-db37cf684f7c",
-            "clue": "Net Operating Assets in business speak",
-            "answer": "noa",
-            "normalized": "noa"
+            "id": "508bd555-ee7d-428b-9d54-4ddcd4303f6a",
+            "clue": "Author of The English Patient, Michael",
+            "answer": "ondaatje",
+            "normalized": "ondaatje"
           },
           {
-            "id": "b2bc1e98-ac73-4ba9-bc75-f6f6104cdf1a",
-            "clue": "Lemony __, All the Wrong Questions character",
-            "answer": "snicket",
-            "normalized": "snicket"
+            "id": "3e7eb1bf-150f-484e-96fc-a17835833d9f",
+            "clue": "Sharper, more tapered",
+            "answer": "pointier",
+            "normalized": "pointier"
           },
           {
-            "id": "0b4e4395-4639-4e0c-9a4d-490bc60b66bc",
-            "clue": "The least wet",
-            "answer": "driest",
-            "normalized": "driest"
+            "id": "a1c59064-4c5f-40c7-9136-34a21bf87fe0",
+            "clue": "The unit prefix for one hundredth",
+            "answer": "centi",
+            "normalized": "centi"
           },
           {
-            "id": "31cd6955-9678-4bc9-a00b-2803041c08d5",
-            "clue": "Skewered meat with peanut sauce in Asian cuisine",
-            "answer": "satay",
-            "normalized": "satay"
-          },
-          {
-            "id": "ca13be2d-09eb-4c62-a9ea-d848131761da",
-            "clue": "Costa Rica's 3-letter ISO code",
-            "answer": "cri",
-            "normalized": "cri"
+            "id": "d9b5212b-8da3-475f-b54a-4b20c6d21dc0",
+            "clue": "Segments joining two vertices in a polygon",
+            "answer": "edges",
+            "normalized": "edges"
           }
         ],
-        "track": "PC|LenCinY2026M12D28F1V000"
+        "track": "PC|LenCinY2026M12D29F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2026-12-28",
+      "key": "2026-12-29",
       "year": 2026,
       "month": 12,
-      "day": 28,
+      "day": 29,
       "small": {
-        "puzzleId": "56fcbb15-a598-4fee-b2b4-6ba4400a7a4d",
+        "puzzleId": "91d056c9-a0af-44d9-be72-097c4b7528b0",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "8a8bea18-8e39-4d53-86c8-1e9d07af35be",
-            "clue": "Cleopatra was familiar with these Egyptian cobras",
-            "answer": "asps",
-            "normalized": "asps"
+            "id": "ec06070d-7d79-464a-ae5a-46229411025a",
+            "clue": "At the earliest opportunity",
+            "answer": "asap",
+            "normalized": "asap"
           },
           {
-            "id": "8cc4f3cf-05d3-4b92-81d5-a2fc374407b0",
-            "clue": "Dwarf planet in an asteroid belt near Mars",
-            "answer": "ceres",
-            "normalized": "ceres"
+            "id": "c969bd74-136e-4dc8-8bd5-d6e19f611d57",
+            "clue": "Devdas's childhood love, not Chandramukhi",
+            "answer": "paro",
+            "normalized": "paro"
           },
           {
-            "id": "6b4b49bb-8c98-416a-a2eb-ad0d626e44db",
-            "clue": "Where Lucifer fell from",
-            "answer": "heaven",
-            "normalized": "heaven"
+            "id": "f2b0634d-bfcd-4f9b-a136-c5f2280c0c42",
+            "clue": "IIMB's one-year MBA for professionals",
+            "answer": "epgp",
+            "normalized": "epgp"
           },
           {
-            "id": "1e33f703-9ad8-4c42-876d-1c952e3f2f6b",
-            "clue": "Counsel, nugget of wisdom",
-            "answer": "advice",
-            "normalized": "advice"
+            "id": "14b5f315-88a2-4c3b-84ff-be53c50e71e2",
+            "clue": "Strait between India and Sri Lanka",
+            "answer": "palk",
+            "normalized": "palk"
           },
           {
-            "id": "f58c2faa-0fb1-48b8-91b1-71d414b77c4a",
-            "clue": "Grim __, personification of death with a scythe",
-            "answer": "reaper",
-            "normalized": "reaper"
+            "id": "5a943656-c50e-42be-aaf7-c10596765b45",
+            "clue": "Call Me By Your Name character played by Chalamet",
+            "answer": "elio",
+            "normalized": "elio"
           },
           {
-            "id": "5cbf60a2-3309-4781-8210-5f0c5b06bfa1",
-            "clue": "Comic book judge from Mega-City One",
-            "answer": "dredd",
-            "normalized": "dredd"
+            "id": "49621813-666b-475c-86c8-ba42ee438585",
+            "clue": "Name of the Flintstones' pet",
+            "answer": "dino",
+            "normalized": "dino"
           },
           {
-            "id": "09289f4c-40fb-4918-9911-e02289ebc0b0",
-            "clue": "Son of Zeus and Hera in Greek mythology",
-            "answer": "ares",
-            "normalized": "ares"
+            "id": "049564f4-315a-477d-905c-61352c7255d2",
+            "clue": "Imitate a simian",
+            "answer": "ape",
+            "normalized": "ape"
           },
           {
-            "id": "c8cce960-4a19-403e-bc5c-f6c31bc1b29c",
-            "clue": "Preserved and tangy dish made from a vegetable",
-            "answer": "achar",
-            "normalized": "achar"
+            "id": "ce3d0886-52ab-4cbe-a8d9-22531d140b5f",
+            "clue": "Weakened, drained of power",
+            "answer": "sapped",
+            "normalized": "sapped"
           },
           {
-            "id": "22d7e07d-3665-48e3-87ab-4fc9756e4eda",
-            "clue": "Ranked as a stronger player in a tennis tournament",
-            "answer": "seeded",
-            "normalized": "seeded"
+            "id": "529e7567-7ff8-47c0-88fa-810cea59e2dd",
+            "clue": "Great Tibetan sheep found in Hemis National Park",
+            "answer": "argali",
+            "normalized": "argali"
           },
           {
-            "id": "e7db113a-619e-42a4-9314-eaa4837f9c11",
-            "clue": "River that originates near Kalsubai",
-            "answer": "pravara",
-            "normalized": "pravara"
+            "id": "e58cda6a-8f87-48fa-8f32-39012868d6ff",
+            "clue": "Plain French fabric of woven cotton",
+            "answer": "poplin",
+            "normalized": "poplin"
           },
           {
-            "id": "1b85f12a-8769-45d4-90e0-dedd00ad7fe6",
-            "clue": "Snake-like Pokemon who's in a feud with Zangoose",
-            "answer": "seviper",
-            "normalized": "seviper"
-          },
-          {
-            "id": "53c48c37-9137-454e-83c1-625389ddbc6d",
-            "clue": "To withdraw from an organisation; political",
-            "answer": "secede",
-            "normalized": "secede"
-          },
-          {
-            "id": "207c96f6-0661-48cd-8212-7ea0e3388a77",
-            "clue": "Smart students who supposedly lack social skills",
-            "answer": "nerds",
-            "normalized": "nerds"
+            "id": "dd155cad-72f0-4d46-9558-0faed5a5d22f",
+            "clue": "Photographer and 1970s-80s actor Stark",
+            "answer": "koo",
+            "normalized": "koo"
           }
         ],
-        "track": "PC|LenCinY2026M12D28F0V000"
+        "track": "PC|LenCinY2026M12D29F0V000"
       },
       "mid": {
-        "puzzleId": "f755afe0-3fa9-4dad-9359-b44ab2662eb1",
+        "puzzleId": "abb19bfc-f000-4cca-a2a4-e3972cf217e0",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "39595c15-ccf7-4ac7-a2e0-130588333744",
-            "clue": "Leather straps gripped tightly by a horse rider",
-            "answer": "reins",
-            "normalized": "reins"
+            "id": "3568dba6-4c08-4578-ae2a-1b2c70cafab4",
+            "clue": "1940s jazz music associated with Charlie Parker",
+            "answer": "bebop",
+            "normalized": "bebop"
           },
           {
-            "id": "69c5c3a1-4389-4eb6-974f-6f07060c0b59",
-            "clue": "Nut that is used to make marzipan",
-            "answer": "almond",
-            "normalized": "almond"
+            "id": "5bb71528-7324-4d6c-b9cd-404465e763f6",
+            "clue": "Brazilian star who played for Chennaiyin FC",
+            "answer": "elano",
+            "normalized": "elano"
           },
           {
-            "id": "93aebba0-7678-49a8-8f3f-b9686408b697",
-            "clue": "Groups of two",
-            "answer": "in pairs",
-            "normalized": "inpairs"
+            "id": "7b135d28-efec-4e37-be51-5b5ddd976331",
+            "clue": "Coloured dot worn on the foreheads of Hindus",
+            "answer": "bindi",
+            "normalized": "bindi"
           },
           {
-            "id": "39d05248-da1b-4bf7-889a-34a2a35bf6cd",
-            "clue": "Fleur de __, prized hand-harvested French sea salt",
-            "answer": "sel",
-            "normalized": "sel"
+            "id": "3aad2205-f47b-4df4-b679-64fd1b4b4868",
+            "clue": "Looking sceptically at something",
+            "answer": "askance",
+            "normalized": "askance"
           },
           {
-            "id": "b08fb2ba-d7da-48b9-9542-c571fff61e79",
-            "clue": "Central intelligence agency, initialism",
-            "answer": "cia",
-            "normalized": "cia"
+            "id": "9c14248e-4611-4b73-9645-4e74cc3d6f0b",
+            "clue": "Broke the rules",
+            "answer": "cheated",
+            "normalized": "cheated"
           },
           {
-            "id": "70dae917-1a87-40b0-8cdf-9f2f9f9f5465",
-            "clue": "A travel document that is sent by email",
-            "answer": "e ticket",
-            "normalized": "eticket"
+            "id": "650a2d6f-84e5-4a3c-aecf-30ed768b5684",
+            "clue": "Racing sport with small four-wheeled cars",
+            "answer": "karting",
+            "normalized": "karting"
           },
           {
-            "id": "4252de4a-3d74-4052-9352-a0449f1ed3bf",
-            "clue": "Mother __, nun who won the Nobel Peace Prize",
-            "answer": "teresa",
-            "normalized": "teresa"
+            "id": "caeaabe2-4ae5-4d95-afce-9abd925774c5",
+            "clue": "Jump in ballet",
+            "answer": "jete",
+            "normalized": "jete"
           },
           {
-            "id": "b88a317a-47f5-4cfd-bd9b-b63d72b3136e",
-            "clue": "Short, simple song or poem",
-            "answer": "ditty",
-            "normalized": "ditty"
+            "id": "e6277751-4df8-46d8-9167-f343ac6db449",
+            "clue": "Dwarf planet with a moon called Dysnomia",
+            "answer": "eris",
+            "normalized": "eris"
           },
           {
-            "id": "fe39906d-95db-4b06-a256-72924bc54a5e",
-            "clue": "Salary increase",
-            "answer": "raise",
-            "normalized": "raise"
+            "id": "c38a0a62-5fd8-4f89-b9d7-e971bf3c7d02",
+            "clue": "The Terminator's promise at end of film, \"I'll __\"",
+            "answer": "be back",
+            "normalized": "beback"
           },
           {
-            "id": "8aeb6327-383d-475b-a8ed-8df980b35a83",
-            "clue": "L'Oréal's strong hairspray in a golden can",
-            "answer": "elnett",
-            "normalized": "elnett"
+            "id": "590b98d1-bc41-47da-a796-6420561556c6",
+            "clue": "Son of Shaphat and disciple of Elijah",
+            "answer": "elisha",
+            "normalized": "elisha"
           },
           {
-            "id": "1c24a822-5f72-43a7-893a-6baae43ec74c",
-            "clue": "Implicit, unsaid",
-            "answer": "implied",
-            "normalized": "implied"
+            "id": "241afe74-451f-481d-9fad-ba68ff408cad",
+            "clue": "Job held by father in Mary Poppins books",
+            "answer": "banker",
+            "normalized": "banker"
           },
           {
-            "id": "5c10d7a6-fdd5-4fb3-9a45-db37cf684f7c",
-            "clue": "Net Operating Assets in business speak",
-            "answer": "noa",
-            "normalized": "noa"
+            "id": "508bd555-ee7d-428b-9d54-4ddcd4303f6a",
+            "clue": "Author of The English Patient, Michael",
+            "answer": "ondaatje",
+            "normalized": "ondaatje"
           },
           {
-            "id": "b2bc1e98-ac73-4ba9-bc75-f6f6104cdf1a",
-            "clue": "Lemony __, All the Wrong Questions character",
-            "answer": "snicket",
-            "normalized": "snicket"
+            "id": "3e7eb1bf-150f-484e-96fc-a17835833d9f",
+            "clue": "Sharper, more tapered",
+            "answer": "pointier",
+            "normalized": "pointier"
           },
           {
-            "id": "0b4e4395-4639-4e0c-9a4d-490bc60b66bc",
-            "clue": "The least wet",
-            "answer": "driest",
-            "normalized": "driest"
+            "id": "a1c59064-4c5f-40c7-9136-34a21bf87fe0",
+            "clue": "The unit prefix for one hundredth",
+            "answer": "centi",
+            "normalized": "centi"
           },
           {
-            "id": "31cd6955-9678-4bc9-a00b-2803041c08d5",
-            "clue": "Skewered meat with peanut sauce in Asian cuisine",
-            "answer": "satay",
-            "normalized": "satay"
-          },
-          {
-            "id": "ca13be2d-09eb-4c62-a9ea-d848131761da",
-            "clue": "Costa Rica's 3-letter ISO code",
-            "answer": "cri",
-            "normalized": "cri"
+            "id": "d9b5212b-8da3-475f-b54a-4b20c6d21dc0",
+            "clue": "Segments joining two vertices in a polygon",
+            "answer": "edges",
+            "normalized": "edges"
           }
         ],
-        "track": "PC|LenCinY2026M12D28F1V000"
+        "track": "PC|LenCinY2026M12D29F1V000"
       }
     },
     "latestAvailableEntry": {
@@ -394435,21 +394399,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "bSIk6YcrhIQlIULyWuvJg0Wv8pK0/Frbf086PI+JuLvpRGsKFfjd/nrnecSpFwTmuNmcWGg9YcaG1bJN9tmVyQj4rG40uSLNUjk55IVJNzqnHBlMEbNcASXXex4bc3Y2cgntM17wT6fZILu23JYT44YDz/tQSkjZ2XwEwgUU1crDCNMEM5hU14ksUh21EhtiNi70Gh2OSo5RR9NKZRyuAdbCnItxrg2S3TBhff3RA+YG0+BYWcyQ+cm04xV45B/Klov3lEkyT2AfIzqzUOYyLzHvGbd5AezSVe0W/+jUc74="
+        "YEiY6E0qFIq2P67CeVjNnUBLbTFmVcYi30eTinmrg8vPJVUov9yIIQpz+YbZ6WnUBBxWcME8wK2GaLtVSY283uXUMqrrXGMn1MBcy/pxL9KXoi4G+crpRRRx1GXx8ApZhgN4ATxu8hE5pH4kn/6uKJXJ9bQN2EKSw8sSbbvN5ZtYysTtKZCM4LryUsdZRrRchCNij1AB9EYDMdVKTbuFmc8ZoIYRc/xbq+GN2/XFrczA/FKcayFDYwFNDMOZOgieKoVfoOT0VynJ3EzrugkXhNmbkAEm0ICX4fPHEE4hYtQ="
       ]
     },
     "decrypted": {
-      "Id": "a276a60e-2609-487f-9ff7-e81663a8eae2",
-      "Date": "2026-12-28T00:00:00Z",
+      "Id": "ae7bb96f-7eed-4cf6-9c0f-6ce74a2f6d41",
+      "Date": "2026-12-29T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "sheen",
-      "NormalizedPassword": "sheen",
+      "Password": "otter",
+      "NormalizedPassword": "otter",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2026-12-28T04:01:53.1220000+05:30",
-    "hash": "4d8be3296ca661305c0262b1925afb45",
+    "dtu": "2026-12-29T07:31:05.0430000+05:30",
+    "hash": "36ae59296a654c1194bcba8532c537ff",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
