@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T23:47:47.962Z",
+  "generatedAt": "2027-01-01T23:55:18.200Z",
   "today": {
     "year": 2027,
     "month": 1,
-    "day": 1
+    "day": 2
   },
   "crossword": {
     "archive": [
@@ -11,7 +11,7 @@
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
         "Year": 2026,
         "Month": 12,
-        "QuantidadeDeFases": 60
+        "QuantidadeDeFases": 62
       },
       {
         "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
@@ -430,185 +430,179 @@
     ],
     "archiveEntries": [
       {
-        "key": "2027-01-01",
+        "key": "2027-01-02",
         "year": 2027,
         "month": 1,
-        "day": 1,
+        "day": 2,
         "small": {
-          "puzzleId": "PC|LenCinY2027M1D1F0V000",
+          "puzzleId": "PC|LenCinY2027M1D2F0V000",
           "fase": 0,
           "size": 1,
           "status": 1,
           "version": 0,
           "answers": [
             {
-              "id": "e4101621-5a6b-4ba0-8a89-0462ecb801fd",
-              "clue": "Autism spectrum disorder, abbr.",
-              "answer": "asd",
-              "normalized": "asd"
+              "id": "1f53ce8d-d38e-43ee-9852-73847d1d41ba",
+              "clue": "Run-down urban area",
+              "answer": "slum",
+              "normalized": "slum"
             },
             {
-              "id": "14dffa21-3c53-43c8-adcc-a407969e4732",
-              "clue": "The __, hobbit-inhabited area of Middle-earth",
-              "answer": "shire",
-              "normalized": "shire"
+              "id": "c569d7d1-cd9e-427a-9479-971b480db15e",
+              "clue": "Singer Braxton and novelist Morrison",
+              "answer": "toni",
+              "normalized": "toni"
             },
             {
-              "id": "a35f56e8-b024-48a0-86d2-1f06e8929e38",
-              "clue": "Palindromic water vessel",
-              "answer": "kayak",
-              "normalized": "kayak"
+              "id": "d7ce0e18-ffd7-4fe6-a678-d0c19c1175b4",
+              "clue": "First name of Turner Prize-winning sculptor Kapoor",
+              "answer": "anish",
+              "normalized": "anish"
             },
             {
-              "id": "22e80e74-4b82-4007-a547-c6953ea6cb37",
-              "clue": "Actor West or former Aussie cricketer Warne",
-              "answer": "shane",
-              "normalized": "shane"
+              "id": "872684fe-5a06-4646-a455-67177049f795",
+              "clue": "Wash or swim",
+              "answer": "bathe",
+              "normalized": "bathe"
             },
             {
-              "id": "05f86fd2-ba2c-4b33-b8b8-4381367c746b",
-              "clue": "Vicious; Ice Age sloth",
-              "answer": "sid",
-              "normalized": "sid"
+              "id": "daee7f7e-7dcd-4b40-a0b1-53f8d62a71e3",
+              "clue": "Before, poetically",
+              "answer": "ere",
+              "normalized": "ere"
             },
             {
-              "id": "1976beef-0d2a-4b26-aa2b-7f6dd5137d2a",
-              "clue": "Poses a question",
-              "answer": "asks",
-              "normalized": "asks"
+              "id": "ed34a4c7-3aa3-414f-8a6a-1d0d31303ab5",
+              "clue": "__ es Salaam, largest city in Tanzania",
+              "answer": "dar",
+              "normalized": "dar"
             },
             {
-              "id": "07e64042-ff9c-497f-9381-2dbcd3603062",
-              "clue": "Title given to emperors and kings of Persia",
-              "answer": "shah",
-              "normalized": "shah"
+              "id": "77cb0346-b73a-42bc-99bc-d9d80be7bf5e",
+              "clue": "A thrusting movement with a sharp object",
+              "answer": "stab",
+              "normalized": "stab"
             },
             {
-              "id": "c1874772-a64d-429a-a7bb-0628e2ae0651",
-              "clue": "Small lamps lit for Navratri puja",
-              "answer": "diyas",
-              "normalized": "diyas"
+              "id": "cd30aa9a-e7fd-4381-8700-69b14bcf50ce",
+              "clue": "A bonus point in Atya Patya is called this",
+              "answer": "lona",
+              "normalized": "lona"
             },
             {
-              "id": "087f9fc5-0ea4-4021-9335-1597deb6287f",
-              "clue": "The main character's name in the film Queen",
-              "answer": "rani",
-              "normalized": "rani"
+              "id": "d566bf3b-cd47-4eb6-9d67-bed0f4014c30",
+              "clue": "People with a common purpose or goal are this",
+              "answer": "united",
+              "normalized": "united"
             },
             {
-              "id": "91dde041-4a1e-4492-a528-a6757ee93d5e",
-              "clue": "Made provisions last longer, __ out",
-              "answer": "eked",
-              "normalized": "eked"
+              "id": "115796e0-01b5-4604-b10b-b8d7b8c881a0",
+              "clue": "The family name in the series Gullak",
+              "answer": "mishra",
+              "normalized": "mishra"
+            },
+            {
+              "id": "4c3f40cd-3c79-41ef-9dc8-e74c73e70064",
+              "clue": "Jordan's love interest in Rockstar",
+              "answer": "heer",
+              "normalized": "heer"
             }
           ],
-          "track": "PC|LenCinY2027M1D1F0V000"
+          "track": "PC|LenCinY2027M1D2F0V000"
         },
         "mid": {
-          "puzzleId": "PC|LenCinY2027M1D1F1V000",
+          "puzzleId": "PC|LenCinY2027M1D2F1V000",
           "fase": 1,
           "size": 2,
           "status": 1,
           "version": 0,
           "answers": [
             {
-              "id": "c77a145b-d031-4c82-8eea-bee2aca43408",
-              "clue": "Flat round objects, like frisbees",
-              "answer": "discs",
-              "normalized": "discs"
+              "id": "30ae440e-6280-46ab-821f-b66e9ab04b45",
+              "clue": "Bodily fluid found in some acne or infected areas",
+              "answer": "pus",
+              "normalized": "pus"
             },
             {
-              "id": "27f4a2b1-969c-4cd2-85fd-09bf1fe98ada",
-              "clue": "Rahel's twin brother in 'The God of Small Things'",
-              "answer": "estha",
-              "normalized": "estha"
+              "id": "55a5cd21-ef62-4a67-a713-03149cf8f813",
+              "clue": "Amount consumed or absorbed, like with calories",
+              "answer": "intake",
+              "normalized": "intake"
             },
             {
-              "id": "1ab3eb54-31b6-4451-bc5d-380b7e3aa177",
-              "clue": "The film that was Nana Patekar's directorial debut",
-              "answer": "prahaar",
-              "normalized": "prahaar"
+              "id": "f3a78e74-799e-4a2a-9881-159ff0444b4a",
+              "clue": "One who delights, anagram of relapse",
+              "answer": "pleaser",
+              "normalized": "pleaser"
             },
             {
-              "id": "43603fd0-6b1e-49d1-b3d2-96c34ab52a4a",
-              "clue": "Currency code for the Yemeni rial",
-              "answer": "yer",
-              "normalized": "yer"
+              "id": "6092eb83-43d6-444f-b813-e68a3298f3a2",
+              "clue": "To knock together loudly or unpleasantly",
+              "answer": "clatter",
+              "normalized": "clatter"
             },
             {
-              "id": "17a839f2-3809-42c1-a5b0-d49f4fa3b36e",
-              "clue": "German-American drummer of Green Day, __ Cool",
-              "answer": "tre",
-              "normalized": "tre"
+              "id": "09ce3ac0-d132-4ed7-bfe6-fe71a15b8cde",
+              "clue": "E.g. two songs blended together",
+              "answer": "mash ups",
+              "normalized": "mashups"
             },
             {
-              "id": "f5d1dc8f-9465-4237-b247-49481a8bb197",
-              "clue": "Providing relief to those in need of a break",
-              "answer": "respite",
-              "normalized": "respite"
+              "id": "58a7942b-a141-4fe9-ad3a-e76372a2a6aa",
+              "clue": "To make or produce something",
+              "answer": "create",
+              "normalized": "create"
             },
             {
-              "id": "1e788179-55fb-4eb7-97fe-9c0bd479ca18",
-              "clue": "World's first general purpose electronic computer",
-              "answer": "eniac",
-              "normalized": "eniac"
+              "id": "039c2676-fed2-4f81-94ab-a97fe23673b8",
+              "clue": "Acronym for Mars exploration rover",
+              "answer": "mer",
+              "normalized": "mer"
             },
             {
-              "id": "9a955834-37fe-4291-a95c-b9a2c9830ac8",
-              "clue": "South Asian garments draped around the body",
-              "answer": "saris",
-              "normalized": "saris"
+              "id": "5a8c4623-9113-4d30-a247-a3e3264ac93b",
+              "clue": "The 'Khamb' in Mallakhamb means this",
+              "answer": "pillar",
+              "normalized": "pillar"
             },
             {
-              "id": "2cb02167-4fae-433b-8699-943a6123a986",
-              "clue": "Customary salutation for business letter to a man",
-              "answer": "dear sir",
-              "normalized": "dearsir"
+              "id": "ee59166d-a895-4ec6-a804-30825f71483a",
+              "clue": "Discomfort",
+              "answer": "unease",
+              "normalized": "unease"
             },
             {
-              "id": "d22da8fe-e68c-4ac8-aac0-f9d6c9aa406d",
-              "clue": "Informal suffix meaning \"approximately\"",
-              "answer": "ish",
-              "normalized": "ish"
+              "id": "0186f14c-4e71-4ad8-903f-dc92111e7ae9",
+              "clue": "Jason __, English, famous for his action films",
+              "answer": "statham",
+              "normalized": "statham"
             },
             {
-              "id": "61d71088-01bc-45d3-a36c-a8de3675dd5f",
-              "clue": "Study of bodies and forces in equilibrium",
-              "answer": "statics",
-              "normalized": "statics"
+              "id": "2e42ba7a-4bb1-432a-a430-2ad1308f27d5",
+              "clue": "Having keen insight or observation",
+              "answer": "astute",
+              "normalized": "astute"
             },
             {
-              "id": "dfa3ba08-855e-4a5b-ae05-147d9c253c60",
-              "clue": "A graph or diagram",
-              "answer": "chart",
-              "normalized": "chart"
+              "id": "b508e6d3-aae1-4a91-af7a-7276789f41df",
+              "clue": "Quidditch position played by Ron Weasley",
+              "answer": "keeper",
+              "normalized": "keeper"
             },
             {
-              "id": "166f6643-d356-4e26-b8f2-ad43a53ecdb5",
-              "clue": "Traditional garment coloured by a dyer",
-              "answer": "saree",
-              "normalized": "saree"
+              "id": "f43d0177-db39-44a5-8614-28224ffa127d",
+              "clue": "Makes a mistake",
+              "answer": "errs",
+              "normalized": "errs"
             },
             {
-              "id": "d8c55c19-589b-4883-be54-b1617300e26e",
-              "clue": "Funerary fires",
-              "answer": "pyres",
-              "normalized": "pyres"
-            },
-            {
-              "id": "f69ea507-3413-4270-9ea9-5708c04f5a68",
-              "clue": "The female lead opposite Rocky in K.G.F: Chapter 1",
-              "answer": "reena",
-              "normalized": "reena"
-            },
-            {
-              "id": "4ebdada1-d338-41b1-8b66-3c02c1874c07",
-              "clue": "Abbreviation for polyamide-imide",
-              "answer": "pai",
-              "normalized": "pai"
+              "id": "77005d7c-b097-4e7d-9a93-5638ccaec916",
+              "clue": "Pune Metro's northern terminal in Pimpri",
+              "answer": "pcmc",
+              "normalized": "pcmc"
             }
           ],
-          "track": "PC|LenCinY2027M1D1F1V000"
+          "track": "PC|LenCinY2027M1D2F1V000"
         }
       },
       {
@@ -394015,549 +394009,531 @@
       }
     ],
     "todayEntry": {
-      "key": "2027-01-01",
+      "key": "2027-01-02",
       "year": 2027,
       "month": 1,
-      "day": 1,
+      "day": 2,
       "small": {
-        "puzzleId": "PC|LenCinY2027M1D1F0V000",
+        "puzzleId": "PC|LenCinY2027M1D2F0V000",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "e4101621-5a6b-4ba0-8a89-0462ecb801fd",
-            "clue": "Autism spectrum disorder, abbr.",
-            "answer": "asd",
-            "normalized": "asd"
+            "id": "1f53ce8d-d38e-43ee-9852-73847d1d41ba",
+            "clue": "Run-down urban area",
+            "answer": "slum",
+            "normalized": "slum"
           },
           {
-            "id": "14dffa21-3c53-43c8-adcc-a407969e4732",
-            "clue": "The __, hobbit-inhabited area of Middle-earth",
-            "answer": "shire",
-            "normalized": "shire"
+            "id": "c569d7d1-cd9e-427a-9479-971b480db15e",
+            "clue": "Singer Braxton and novelist Morrison",
+            "answer": "toni",
+            "normalized": "toni"
           },
           {
-            "id": "a35f56e8-b024-48a0-86d2-1f06e8929e38",
-            "clue": "Palindromic water vessel",
-            "answer": "kayak",
-            "normalized": "kayak"
+            "id": "d7ce0e18-ffd7-4fe6-a678-d0c19c1175b4",
+            "clue": "First name of Turner Prize-winning sculptor Kapoor",
+            "answer": "anish",
+            "normalized": "anish"
           },
           {
-            "id": "22e80e74-4b82-4007-a547-c6953ea6cb37",
-            "clue": "Actor West or former Aussie cricketer Warne",
-            "answer": "shane",
-            "normalized": "shane"
+            "id": "872684fe-5a06-4646-a455-67177049f795",
+            "clue": "Wash or swim",
+            "answer": "bathe",
+            "normalized": "bathe"
           },
           {
-            "id": "05f86fd2-ba2c-4b33-b8b8-4381367c746b",
-            "clue": "Vicious; Ice Age sloth",
-            "answer": "sid",
-            "normalized": "sid"
+            "id": "daee7f7e-7dcd-4b40-a0b1-53f8d62a71e3",
+            "clue": "Before, poetically",
+            "answer": "ere",
+            "normalized": "ere"
           },
           {
-            "id": "1976beef-0d2a-4b26-aa2b-7f6dd5137d2a",
-            "clue": "Poses a question",
-            "answer": "asks",
-            "normalized": "asks"
+            "id": "ed34a4c7-3aa3-414f-8a6a-1d0d31303ab5",
+            "clue": "__ es Salaam, largest city in Tanzania",
+            "answer": "dar",
+            "normalized": "dar"
           },
           {
-            "id": "07e64042-ff9c-497f-9381-2dbcd3603062",
-            "clue": "Title given to emperors and kings of Persia",
-            "answer": "shah",
-            "normalized": "shah"
+            "id": "77cb0346-b73a-42bc-99bc-d9d80be7bf5e",
+            "clue": "A thrusting movement with a sharp object",
+            "answer": "stab",
+            "normalized": "stab"
           },
           {
-            "id": "c1874772-a64d-429a-a7bb-0628e2ae0651",
-            "clue": "Small lamps lit for Navratri puja",
-            "answer": "diyas",
-            "normalized": "diyas"
+            "id": "cd30aa9a-e7fd-4381-8700-69b14bcf50ce",
+            "clue": "A bonus point in Atya Patya is called this",
+            "answer": "lona",
+            "normalized": "lona"
           },
           {
-            "id": "087f9fc5-0ea4-4021-9335-1597deb6287f",
-            "clue": "The main character's name in the film Queen",
-            "answer": "rani",
-            "normalized": "rani"
+            "id": "d566bf3b-cd47-4eb6-9d67-bed0f4014c30",
+            "clue": "People with a common purpose or goal are this",
+            "answer": "united",
+            "normalized": "united"
           },
           {
-            "id": "91dde041-4a1e-4492-a528-a6757ee93d5e",
-            "clue": "Made provisions last longer, __ out",
-            "answer": "eked",
-            "normalized": "eked"
+            "id": "115796e0-01b5-4604-b10b-b8d7b8c881a0",
+            "clue": "The family name in the series Gullak",
+            "answer": "mishra",
+            "normalized": "mishra"
+          },
+          {
+            "id": "4c3f40cd-3c79-41ef-9dc8-e74c73e70064",
+            "clue": "Jordan's love interest in Rockstar",
+            "answer": "heer",
+            "normalized": "heer"
           }
         ],
-        "track": "PC|LenCinY2027M1D1F0V000"
+        "track": "PC|LenCinY2027M1D2F0V000"
       },
       "mid": {
-        "puzzleId": "PC|LenCinY2027M1D1F1V000",
+        "puzzleId": "PC|LenCinY2027M1D2F1V000",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "c77a145b-d031-4c82-8eea-bee2aca43408",
-            "clue": "Flat round objects, like frisbees",
-            "answer": "discs",
-            "normalized": "discs"
+            "id": "30ae440e-6280-46ab-821f-b66e9ab04b45",
+            "clue": "Bodily fluid found in some acne or infected areas",
+            "answer": "pus",
+            "normalized": "pus"
           },
           {
-            "id": "27f4a2b1-969c-4cd2-85fd-09bf1fe98ada",
-            "clue": "Rahel's twin brother in 'The God of Small Things'",
-            "answer": "estha",
-            "normalized": "estha"
+            "id": "55a5cd21-ef62-4a67-a713-03149cf8f813",
+            "clue": "Amount consumed or absorbed, like with calories",
+            "answer": "intake",
+            "normalized": "intake"
           },
           {
-            "id": "1ab3eb54-31b6-4451-bc5d-380b7e3aa177",
-            "clue": "The film that was Nana Patekar's directorial debut",
-            "answer": "prahaar",
-            "normalized": "prahaar"
+            "id": "f3a78e74-799e-4a2a-9881-159ff0444b4a",
+            "clue": "One who delights, anagram of relapse",
+            "answer": "pleaser",
+            "normalized": "pleaser"
           },
           {
-            "id": "43603fd0-6b1e-49d1-b3d2-96c34ab52a4a",
-            "clue": "Currency code for the Yemeni rial",
-            "answer": "yer",
-            "normalized": "yer"
+            "id": "6092eb83-43d6-444f-b813-e68a3298f3a2",
+            "clue": "To knock together loudly or unpleasantly",
+            "answer": "clatter",
+            "normalized": "clatter"
           },
           {
-            "id": "17a839f2-3809-42c1-a5b0-d49f4fa3b36e",
-            "clue": "German-American drummer of Green Day, __ Cool",
-            "answer": "tre",
-            "normalized": "tre"
+            "id": "09ce3ac0-d132-4ed7-bfe6-fe71a15b8cde",
+            "clue": "E.g. two songs blended together",
+            "answer": "mash ups",
+            "normalized": "mashups"
           },
           {
-            "id": "f5d1dc8f-9465-4237-b247-49481a8bb197",
-            "clue": "Providing relief to those in need of a break",
-            "answer": "respite",
-            "normalized": "respite"
+            "id": "58a7942b-a141-4fe9-ad3a-e76372a2a6aa",
+            "clue": "To make or produce something",
+            "answer": "create",
+            "normalized": "create"
           },
           {
-            "id": "1e788179-55fb-4eb7-97fe-9c0bd479ca18",
-            "clue": "World's first general purpose electronic computer",
-            "answer": "eniac",
-            "normalized": "eniac"
+            "id": "039c2676-fed2-4f81-94ab-a97fe23673b8",
+            "clue": "Acronym for Mars exploration rover",
+            "answer": "mer",
+            "normalized": "mer"
           },
           {
-            "id": "9a955834-37fe-4291-a95c-b9a2c9830ac8",
-            "clue": "South Asian garments draped around the body",
-            "answer": "saris",
-            "normalized": "saris"
+            "id": "5a8c4623-9113-4d30-a247-a3e3264ac93b",
+            "clue": "The 'Khamb' in Mallakhamb means this",
+            "answer": "pillar",
+            "normalized": "pillar"
           },
           {
-            "id": "2cb02167-4fae-433b-8699-943a6123a986",
-            "clue": "Customary salutation for business letter to a man",
-            "answer": "dear sir",
-            "normalized": "dearsir"
+            "id": "ee59166d-a895-4ec6-a804-30825f71483a",
+            "clue": "Discomfort",
+            "answer": "unease",
+            "normalized": "unease"
           },
           {
-            "id": "d22da8fe-e68c-4ac8-aac0-f9d6c9aa406d",
-            "clue": "Informal suffix meaning \"approximately\"",
-            "answer": "ish",
-            "normalized": "ish"
+            "id": "0186f14c-4e71-4ad8-903f-dc92111e7ae9",
+            "clue": "Jason __, English, famous for his action films",
+            "answer": "statham",
+            "normalized": "statham"
           },
           {
-            "id": "61d71088-01bc-45d3-a36c-a8de3675dd5f",
-            "clue": "Study of bodies and forces in equilibrium",
-            "answer": "statics",
-            "normalized": "statics"
+            "id": "2e42ba7a-4bb1-432a-a430-2ad1308f27d5",
+            "clue": "Having keen insight or observation",
+            "answer": "astute",
+            "normalized": "astute"
           },
           {
-            "id": "dfa3ba08-855e-4a5b-ae05-147d9c253c60",
-            "clue": "A graph or diagram",
-            "answer": "chart",
-            "normalized": "chart"
+            "id": "b508e6d3-aae1-4a91-af7a-7276789f41df",
+            "clue": "Quidditch position played by Ron Weasley",
+            "answer": "keeper",
+            "normalized": "keeper"
           },
           {
-            "id": "166f6643-d356-4e26-b8f2-ad43a53ecdb5",
-            "clue": "Traditional garment coloured by a dyer",
-            "answer": "saree",
-            "normalized": "saree"
+            "id": "f43d0177-db39-44a5-8614-28224ffa127d",
+            "clue": "Makes a mistake",
+            "answer": "errs",
+            "normalized": "errs"
           },
           {
-            "id": "d8c55c19-589b-4883-be54-b1617300e26e",
-            "clue": "Funerary fires",
-            "answer": "pyres",
-            "normalized": "pyres"
-          },
-          {
-            "id": "f69ea507-3413-4270-9ea9-5708c04f5a68",
-            "clue": "The female lead opposite Rocky in K.G.F: Chapter 1",
-            "answer": "reena",
-            "normalized": "reena"
-          },
-          {
-            "id": "4ebdada1-d338-41b1-8b66-3c02c1874c07",
-            "clue": "Abbreviation for polyamide-imide",
-            "answer": "pai",
-            "normalized": "pai"
+            "id": "77005d7c-b097-4e7d-9a93-5638ccaec916",
+            "clue": "Pune Metro's northern terminal in Pimpri",
+            "answer": "pcmc",
+            "normalized": "pcmc"
           }
         ],
-        "track": "PC|LenCinY2027M1D1F1V000"
+        "track": "PC|LenCinY2027M1D2F1V000"
       }
     },
     "browsingEntry": {
-      "key": "2027-01-01",
+      "key": "2027-01-02",
       "year": 2027,
       "month": 1,
-      "day": 1,
+      "day": 2,
       "small": {
-        "puzzleId": "PC|LenCinY2027M1D1F0V000",
+        "puzzleId": "PC|LenCinY2027M1D2F0V000",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "e4101621-5a6b-4ba0-8a89-0462ecb801fd",
-            "clue": "Autism spectrum disorder, abbr.",
-            "answer": "asd",
-            "normalized": "asd"
+            "id": "1f53ce8d-d38e-43ee-9852-73847d1d41ba",
+            "clue": "Run-down urban area",
+            "answer": "slum",
+            "normalized": "slum"
           },
           {
-            "id": "14dffa21-3c53-43c8-adcc-a407969e4732",
-            "clue": "The __, hobbit-inhabited area of Middle-earth",
-            "answer": "shire",
-            "normalized": "shire"
+            "id": "c569d7d1-cd9e-427a-9479-971b480db15e",
+            "clue": "Singer Braxton and novelist Morrison",
+            "answer": "toni",
+            "normalized": "toni"
           },
           {
-            "id": "a35f56e8-b024-48a0-86d2-1f06e8929e38",
-            "clue": "Palindromic water vessel",
-            "answer": "kayak",
-            "normalized": "kayak"
+            "id": "d7ce0e18-ffd7-4fe6-a678-d0c19c1175b4",
+            "clue": "First name of Turner Prize-winning sculptor Kapoor",
+            "answer": "anish",
+            "normalized": "anish"
           },
           {
-            "id": "22e80e74-4b82-4007-a547-c6953ea6cb37",
-            "clue": "Actor West or former Aussie cricketer Warne",
-            "answer": "shane",
-            "normalized": "shane"
+            "id": "872684fe-5a06-4646-a455-67177049f795",
+            "clue": "Wash or swim",
+            "answer": "bathe",
+            "normalized": "bathe"
           },
           {
-            "id": "05f86fd2-ba2c-4b33-b8b8-4381367c746b",
-            "clue": "Vicious; Ice Age sloth",
-            "answer": "sid",
-            "normalized": "sid"
+            "id": "daee7f7e-7dcd-4b40-a0b1-53f8d62a71e3",
+            "clue": "Before, poetically",
+            "answer": "ere",
+            "normalized": "ere"
           },
           {
-            "id": "1976beef-0d2a-4b26-aa2b-7f6dd5137d2a",
-            "clue": "Poses a question",
-            "answer": "asks",
-            "normalized": "asks"
+            "id": "ed34a4c7-3aa3-414f-8a6a-1d0d31303ab5",
+            "clue": "__ es Salaam, largest city in Tanzania",
+            "answer": "dar",
+            "normalized": "dar"
           },
           {
-            "id": "07e64042-ff9c-497f-9381-2dbcd3603062",
-            "clue": "Title given to emperors and kings of Persia",
-            "answer": "shah",
-            "normalized": "shah"
+            "id": "77cb0346-b73a-42bc-99bc-d9d80be7bf5e",
+            "clue": "A thrusting movement with a sharp object",
+            "answer": "stab",
+            "normalized": "stab"
           },
           {
-            "id": "c1874772-a64d-429a-a7bb-0628e2ae0651",
-            "clue": "Small lamps lit for Navratri puja",
-            "answer": "diyas",
-            "normalized": "diyas"
+            "id": "cd30aa9a-e7fd-4381-8700-69b14bcf50ce",
+            "clue": "A bonus point in Atya Patya is called this",
+            "answer": "lona",
+            "normalized": "lona"
           },
           {
-            "id": "087f9fc5-0ea4-4021-9335-1597deb6287f",
-            "clue": "The main character's name in the film Queen",
-            "answer": "rani",
-            "normalized": "rani"
+            "id": "d566bf3b-cd47-4eb6-9d67-bed0f4014c30",
+            "clue": "People with a common purpose or goal are this",
+            "answer": "united",
+            "normalized": "united"
           },
           {
-            "id": "91dde041-4a1e-4492-a528-a6757ee93d5e",
-            "clue": "Made provisions last longer, __ out",
-            "answer": "eked",
-            "normalized": "eked"
+            "id": "115796e0-01b5-4604-b10b-b8d7b8c881a0",
+            "clue": "The family name in the series Gullak",
+            "answer": "mishra",
+            "normalized": "mishra"
+          },
+          {
+            "id": "4c3f40cd-3c79-41ef-9dc8-e74c73e70064",
+            "clue": "Jordan's love interest in Rockstar",
+            "answer": "heer",
+            "normalized": "heer"
           }
         ],
-        "track": "PC|LenCinY2027M1D1F0V000"
+        "track": "PC|LenCinY2027M1D2F0V000"
       },
       "mid": {
-        "puzzleId": "PC|LenCinY2027M1D1F1V000",
+        "puzzleId": "PC|LenCinY2027M1D2F1V000",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "c77a145b-d031-4c82-8eea-bee2aca43408",
-            "clue": "Flat round objects, like frisbees",
-            "answer": "discs",
-            "normalized": "discs"
+            "id": "30ae440e-6280-46ab-821f-b66e9ab04b45",
+            "clue": "Bodily fluid found in some acne or infected areas",
+            "answer": "pus",
+            "normalized": "pus"
           },
           {
-            "id": "27f4a2b1-969c-4cd2-85fd-09bf1fe98ada",
-            "clue": "Rahel's twin brother in 'The God of Small Things'",
-            "answer": "estha",
-            "normalized": "estha"
+            "id": "55a5cd21-ef62-4a67-a713-03149cf8f813",
+            "clue": "Amount consumed or absorbed, like with calories",
+            "answer": "intake",
+            "normalized": "intake"
           },
           {
-            "id": "1ab3eb54-31b6-4451-bc5d-380b7e3aa177",
-            "clue": "The film that was Nana Patekar's directorial debut",
-            "answer": "prahaar",
-            "normalized": "prahaar"
+            "id": "f3a78e74-799e-4a2a-9881-159ff0444b4a",
+            "clue": "One who delights, anagram of relapse",
+            "answer": "pleaser",
+            "normalized": "pleaser"
           },
           {
-            "id": "43603fd0-6b1e-49d1-b3d2-96c34ab52a4a",
-            "clue": "Currency code for the Yemeni rial",
-            "answer": "yer",
-            "normalized": "yer"
+            "id": "6092eb83-43d6-444f-b813-e68a3298f3a2",
+            "clue": "To knock together loudly or unpleasantly",
+            "answer": "clatter",
+            "normalized": "clatter"
           },
           {
-            "id": "17a839f2-3809-42c1-a5b0-d49f4fa3b36e",
-            "clue": "German-American drummer of Green Day, __ Cool",
-            "answer": "tre",
-            "normalized": "tre"
+            "id": "09ce3ac0-d132-4ed7-bfe6-fe71a15b8cde",
+            "clue": "E.g. two songs blended together",
+            "answer": "mash ups",
+            "normalized": "mashups"
           },
           {
-            "id": "f5d1dc8f-9465-4237-b247-49481a8bb197",
-            "clue": "Providing relief to those in need of a break",
-            "answer": "respite",
-            "normalized": "respite"
+            "id": "58a7942b-a141-4fe9-ad3a-e76372a2a6aa",
+            "clue": "To make or produce something",
+            "answer": "create",
+            "normalized": "create"
           },
           {
-            "id": "1e788179-55fb-4eb7-97fe-9c0bd479ca18",
-            "clue": "World's first general purpose electronic computer",
-            "answer": "eniac",
-            "normalized": "eniac"
+            "id": "039c2676-fed2-4f81-94ab-a97fe23673b8",
+            "clue": "Acronym for Mars exploration rover",
+            "answer": "mer",
+            "normalized": "mer"
           },
           {
-            "id": "9a955834-37fe-4291-a95c-b9a2c9830ac8",
-            "clue": "South Asian garments draped around the body",
-            "answer": "saris",
-            "normalized": "saris"
+            "id": "5a8c4623-9113-4d30-a247-a3e3264ac93b",
+            "clue": "The 'Khamb' in Mallakhamb means this",
+            "answer": "pillar",
+            "normalized": "pillar"
           },
           {
-            "id": "2cb02167-4fae-433b-8699-943a6123a986",
-            "clue": "Customary salutation for business letter to a man",
-            "answer": "dear sir",
-            "normalized": "dearsir"
+            "id": "ee59166d-a895-4ec6-a804-30825f71483a",
+            "clue": "Discomfort",
+            "answer": "unease",
+            "normalized": "unease"
           },
           {
-            "id": "d22da8fe-e68c-4ac8-aac0-f9d6c9aa406d",
-            "clue": "Informal suffix meaning \"approximately\"",
-            "answer": "ish",
-            "normalized": "ish"
+            "id": "0186f14c-4e71-4ad8-903f-dc92111e7ae9",
+            "clue": "Jason __, English, famous for his action films",
+            "answer": "statham",
+            "normalized": "statham"
           },
           {
-            "id": "61d71088-01bc-45d3-a36c-a8de3675dd5f",
-            "clue": "Study of bodies and forces in equilibrium",
-            "answer": "statics",
-            "normalized": "statics"
+            "id": "2e42ba7a-4bb1-432a-a430-2ad1308f27d5",
+            "clue": "Having keen insight or observation",
+            "answer": "astute",
+            "normalized": "astute"
           },
           {
-            "id": "dfa3ba08-855e-4a5b-ae05-147d9c253c60",
-            "clue": "A graph or diagram",
-            "answer": "chart",
-            "normalized": "chart"
+            "id": "b508e6d3-aae1-4a91-af7a-7276789f41df",
+            "clue": "Quidditch position played by Ron Weasley",
+            "answer": "keeper",
+            "normalized": "keeper"
           },
           {
-            "id": "166f6643-d356-4e26-b8f2-ad43a53ecdb5",
-            "clue": "Traditional garment coloured by a dyer",
-            "answer": "saree",
-            "normalized": "saree"
+            "id": "f43d0177-db39-44a5-8614-28224ffa127d",
+            "clue": "Makes a mistake",
+            "answer": "errs",
+            "normalized": "errs"
           },
           {
-            "id": "d8c55c19-589b-4883-be54-b1617300e26e",
-            "clue": "Funerary fires",
-            "answer": "pyres",
-            "normalized": "pyres"
-          },
-          {
-            "id": "f69ea507-3413-4270-9ea9-5708c04f5a68",
-            "clue": "The female lead opposite Rocky in K.G.F: Chapter 1",
-            "answer": "reena",
-            "normalized": "reena"
-          },
-          {
-            "id": "4ebdada1-d338-41b1-8b66-3c02c1874c07",
-            "clue": "Abbreviation for polyamide-imide",
-            "answer": "pai",
-            "normalized": "pai"
+            "id": "77005d7c-b097-4e7d-9a93-5638ccaec916",
+            "clue": "Pune Metro's northern terminal in Pimpri",
+            "answer": "pcmc",
+            "normalized": "pcmc"
           }
         ],
-        "track": "PC|LenCinY2027M1D1F1V000"
+        "track": "PC|LenCinY2027M1D2F1V000"
       }
     },
     "latestAvailableEntry": {
-      "key": "2027-01-01",
+      "key": "2027-01-02",
       "year": 2027,
       "month": 1,
-      "day": 1,
+      "day": 2,
       "small": {
-        "puzzleId": "PC|LenCinY2027M1D1F0V000",
+        "puzzleId": "PC|LenCinY2027M1D2F0V000",
         "fase": 0,
         "size": 1,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "e4101621-5a6b-4ba0-8a89-0462ecb801fd",
-            "clue": "Autism spectrum disorder, abbr.",
-            "answer": "asd",
-            "normalized": "asd"
+            "id": "1f53ce8d-d38e-43ee-9852-73847d1d41ba",
+            "clue": "Run-down urban area",
+            "answer": "slum",
+            "normalized": "slum"
           },
           {
-            "id": "14dffa21-3c53-43c8-adcc-a407969e4732",
-            "clue": "The __, hobbit-inhabited area of Middle-earth",
-            "answer": "shire",
-            "normalized": "shire"
+            "id": "c569d7d1-cd9e-427a-9479-971b480db15e",
+            "clue": "Singer Braxton and novelist Morrison",
+            "answer": "toni",
+            "normalized": "toni"
           },
           {
-            "id": "a35f56e8-b024-48a0-86d2-1f06e8929e38",
-            "clue": "Palindromic water vessel",
-            "answer": "kayak",
-            "normalized": "kayak"
+            "id": "d7ce0e18-ffd7-4fe6-a678-d0c19c1175b4",
+            "clue": "First name of Turner Prize-winning sculptor Kapoor",
+            "answer": "anish",
+            "normalized": "anish"
           },
           {
-            "id": "22e80e74-4b82-4007-a547-c6953ea6cb37",
-            "clue": "Actor West or former Aussie cricketer Warne",
-            "answer": "shane",
-            "normalized": "shane"
+            "id": "872684fe-5a06-4646-a455-67177049f795",
+            "clue": "Wash or swim",
+            "answer": "bathe",
+            "normalized": "bathe"
           },
           {
-            "id": "05f86fd2-ba2c-4b33-b8b8-4381367c746b",
-            "clue": "Vicious; Ice Age sloth",
-            "answer": "sid",
-            "normalized": "sid"
+            "id": "daee7f7e-7dcd-4b40-a0b1-53f8d62a71e3",
+            "clue": "Before, poetically",
+            "answer": "ere",
+            "normalized": "ere"
           },
           {
-            "id": "1976beef-0d2a-4b26-aa2b-7f6dd5137d2a",
-            "clue": "Poses a question",
-            "answer": "asks",
-            "normalized": "asks"
+            "id": "ed34a4c7-3aa3-414f-8a6a-1d0d31303ab5",
+            "clue": "__ es Salaam, largest city in Tanzania",
+            "answer": "dar",
+            "normalized": "dar"
           },
           {
-            "id": "07e64042-ff9c-497f-9381-2dbcd3603062",
-            "clue": "Title given to emperors and kings of Persia",
-            "answer": "shah",
-            "normalized": "shah"
+            "id": "77cb0346-b73a-42bc-99bc-d9d80be7bf5e",
+            "clue": "A thrusting movement with a sharp object",
+            "answer": "stab",
+            "normalized": "stab"
           },
           {
-            "id": "c1874772-a64d-429a-a7bb-0628e2ae0651",
-            "clue": "Small lamps lit for Navratri puja",
-            "answer": "diyas",
-            "normalized": "diyas"
+            "id": "cd30aa9a-e7fd-4381-8700-69b14bcf50ce",
+            "clue": "A bonus point in Atya Patya is called this",
+            "answer": "lona",
+            "normalized": "lona"
           },
           {
-            "id": "087f9fc5-0ea4-4021-9335-1597deb6287f",
-            "clue": "The main character's name in the film Queen",
-            "answer": "rani",
-            "normalized": "rani"
+            "id": "d566bf3b-cd47-4eb6-9d67-bed0f4014c30",
+            "clue": "People with a common purpose or goal are this",
+            "answer": "united",
+            "normalized": "united"
           },
           {
-            "id": "91dde041-4a1e-4492-a528-a6757ee93d5e",
-            "clue": "Made provisions last longer, __ out",
-            "answer": "eked",
-            "normalized": "eked"
+            "id": "115796e0-01b5-4604-b10b-b8d7b8c881a0",
+            "clue": "The family name in the series Gullak",
+            "answer": "mishra",
+            "normalized": "mishra"
+          },
+          {
+            "id": "4c3f40cd-3c79-41ef-9dc8-e74c73e70064",
+            "clue": "Jordan's love interest in Rockstar",
+            "answer": "heer",
+            "normalized": "heer"
           }
         ],
-        "track": "PC|LenCinY2027M1D1F0V000"
+        "track": "PC|LenCinY2027M1D2F0V000"
       },
       "mid": {
-        "puzzleId": "PC|LenCinY2027M1D1F1V000",
+        "puzzleId": "PC|LenCinY2027M1D2F1V000",
         "fase": 1,
         "size": 2,
         "status": 1,
         "version": 0,
         "answers": [
           {
-            "id": "c77a145b-d031-4c82-8eea-bee2aca43408",
-            "clue": "Flat round objects, like frisbees",
-            "answer": "discs",
-            "normalized": "discs"
+            "id": "30ae440e-6280-46ab-821f-b66e9ab04b45",
+            "clue": "Bodily fluid found in some acne or infected areas",
+            "answer": "pus",
+            "normalized": "pus"
           },
           {
-            "id": "27f4a2b1-969c-4cd2-85fd-09bf1fe98ada",
-            "clue": "Rahel's twin brother in 'The God of Small Things'",
-            "answer": "estha",
-            "normalized": "estha"
+            "id": "55a5cd21-ef62-4a67-a713-03149cf8f813",
+            "clue": "Amount consumed or absorbed, like with calories",
+            "answer": "intake",
+            "normalized": "intake"
           },
           {
-            "id": "1ab3eb54-31b6-4451-bc5d-380b7e3aa177",
-            "clue": "The film that was Nana Patekar's directorial debut",
-            "answer": "prahaar",
-            "normalized": "prahaar"
+            "id": "f3a78e74-799e-4a2a-9881-159ff0444b4a",
+            "clue": "One who delights, anagram of relapse",
+            "answer": "pleaser",
+            "normalized": "pleaser"
           },
           {
-            "id": "43603fd0-6b1e-49d1-b3d2-96c34ab52a4a",
-            "clue": "Currency code for the Yemeni rial",
-            "answer": "yer",
-            "normalized": "yer"
+            "id": "6092eb83-43d6-444f-b813-e68a3298f3a2",
+            "clue": "To knock together loudly or unpleasantly",
+            "answer": "clatter",
+            "normalized": "clatter"
           },
           {
-            "id": "17a839f2-3809-42c1-a5b0-d49f4fa3b36e",
-            "clue": "German-American drummer of Green Day, __ Cool",
-            "answer": "tre",
-            "normalized": "tre"
+            "id": "09ce3ac0-d132-4ed7-bfe6-fe71a15b8cde",
+            "clue": "E.g. two songs blended together",
+            "answer": "mash ups",
+            "normalized": "mashups"
           },
           {
-            "id": "f5d1dc8f-9465-4237-b247-49481a8bb197",
-            "clue": "Providing relief to those in need of a break",
-            "answer": "respite",
-            "normalized": "respite"
+            "id": "58a7942b-a141-4fe9-ad3a-e76372a2a6aa",
+            "clue": "To make or produce something",
+            "answer": "create",
+            "normalized": "create"
           },
           {
-            "id": "1e788179-55fb-4eb7-97fe-9c0bd479ca18",
-            "clue": "World's first general purpose electronic computer",
-            "answer": "eniac",
-            "normalized": "eniac"
+            "id": "039c2676-fed2-4f81-94ab-a97fe23673b8",
+            "clue": "Acronym for Mars exploration rover",
+            "answer": "mer",
+            "normalized": "mer"
           },
           {
-            "id": "9a955834-37fe-4291-a95c-b9a2c9830ac8",
-            "clue": "South Asian garments draped around the body",
-            "answer": "saris",
-            "normalized": "saris"
+            "id": "5a8c4623-9113-4d30-a247-a3e3264ac93b",
+            "clue": "The 'Khamb' in Mallakhamb means this",
+            "answer": "pillar",
+            "normalized": "pillar"
           },
           {
-            "id": "2cb02167-4fae-433b-8699-943a6123a986",
-            "clue": "Customary salutation for business letter to a man",
-            "answer": "dear sir",
-            "normalized": "dearsir"
+            "id": "ee59166d-a895-4ec6-a804-30825f71483a",
+            "clue": "Discomfort",
+            "answer": "unease",
+            "normalized": "unease"
           },
           {
-            "id": "d22da8fe-e68c-4ac8-aac0-f9d6c9aa406d",
-            "clue": "Informal suffix meaning \"approximately\"",
-            "answer": "ish",
-            "normalized": "ish"
+            "id": "0186f14c-4e71-4ad8-903f-dc92111e7ae9",
+            "clue": "Jason __, English, famous for his action films",
+            "answer": "statham",
+            "normalized": "statham"
           },
           {
-            "id": "61d71088-01bc-45d3-a36c-a8de3675dd5f",
-            "clue": "Study of bodies and forces in equilibrium",
-            "answer": "statics",
-            "normalized": "statics"
+            "id": "2e42ba7a-4bb1-432a-a430-2ad1308f27d5",
+            "clue": "Having keen insight or observation",
+            "answer": "astute",
+            "normalized": "astute"
           },
           {
-            "id": "dfa3ba08-855e-4a5b-ae05-147d9c253c60",
-            "clue": "A graph or diagram",
-            "answer": "chart",
-            "normalized": "chart"
+            "id": "b508e6d3-aae1-4a91-af7a-7276789f41df",
+            "clue": "Quidditch position played by Ron Weasley",
+            "answer": "keeper",
+            "normalized": "keeper"
           },
           {
-            "id": "166f6643-d356-4e26-b8f2-ad43a53ecdb5",
-            "clue": "Traditional garment coloured by a dyer",
-            "answer": "saree",
-            "normalized": "saree"
+            "id": "f43d0177-db39-44a5-8614-28224ffa127d",
+            "clue": "Makes a mistake",
+            "answer": "errs",
+            "normalized": "errs"
           },
           {
-            "id": "d8c55c19-589b-4883-be54-b1617300e26e",
-            "clue": "Funerary fires",
-            "answer": "pyres",
-            "normalized": "pyres"
-          },
-          {
-            "id": "f69ea507-3413-4270-9ea9-5708c04f5a68",
-            "clue": "The female lead opposite Rocky in K.G.F: Chapter 1",
-            "answer": "reena",
-            "normalized": "reena"
-          },
-          {
-            "id": "4ebdada1-d338-41b1-8b66-3c02c1874c07",
-            "clue": "Abbreviation for polyamide-imide",
-            "answer": "pai",
-            "normalized": "pai"
+            "id": "77005d7c-b097-4e7d-9a93-5638ccaec916",
+            "clue": "Pune Metro's northern terminal in Pimpri",
+            "answer": "pcmc",
+            "normalized": "pcmc"
           }
         ],
-        "track": "PC|LenCinY2027M1D1F1V000"
+        "track": "PC|LenCinY2027M1D2F1V000"
       }
     },
     "todayPublished": true
@@ -394569,21 +394545,21 @@
       "Message": "",
       "Msg": "",
       "Records": [
-        "+uPOK6KddaQoOP7Pybm1xyjigt55l2RjpKGHrz8qg1P8VZDR3FQwnkdwasHZ31wvaG+8pJSH0FYn77UAUNPAOlKQj4/ou99u3q1564W8/lX87R5S9AwM+rxZZnkqBVzptZPmG2c3IHUS+kVsagW4HfnhaPxMuCqrvNlBEd3o7BIRpU8g55cLtKQL8zVrXVppuQG2bSq9AVgPcUO1REoV5LmNDfQSxHGG2A1Q0RuF2zsgk9hODECbsz95bzNVL2xo75yZixseU2tpuC+W29bIUtCxd244GjlE1FrD/gj3e38="
+        "LwUhUUXA+EW4h2VNHpwF2KvZbX4arlApfQ4xH/AGzCJ3sS41Q8VpjdPGRzkOm8xrsLdR1bsWXENpLuGMcuc5TKFeo/olZp7jjM4MY+kX59Va6reSKAK6slgoJB7AllNwEq6bdcjh58mlk4SlRjUnCf+M6z2Zf/U6/gUEVzo7UDfC2UyCazIJs4eGNOM+rNFW6g2TRt9wGEM1k9ggX3KBzekR9lOFefcb7gFXeNcy07xIwRk4ItThwa31SUOm4Q6QuD1UCkd70JRyodAnJexbVYmlOB49Ey11qDZxQM/m1SU="
       ]
     },
     "decrypted": {
-      "Id": "a095236f-a24e-45b1-85b8-51b34642c1ef",
-      "Date": "2027-01-01T00:00:00Z",
+      "Id": "ef6e03bd-2ee2-4786-9d0f-3ea94db1dd48",
+      "Date": "2027-01-02T00:00:00Z",
       "Language": "1aca585a-8e15-3029-89a0-54aa078acec2",
-      "Password": "begin",
-      "NormalizedPassword": "begin",
+      "Password": "jolly",
+      "NormalizedPassword": "jolly",
       "MaxGuesses": 6,
       "Version": 1,
       "MustUpdateApp": false
     },
-    "dtu": "2027-01-01T05:17:47.9620000+05:30",
-    "hash": "2c7d91850d465ad7b2c37e267003e805",
+    "dtu": "2027-01-02T05:25:18.2000000+05:30",
+    "hash": "220df9e9d30a773b71971bc5009831f3",
     "token": "218d45d6-921c-4964-a07f-59155f40a081"
   }
 }
